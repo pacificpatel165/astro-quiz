@@ -1,0 +1,66 @@
+import os
+from flask import Flask
+from flask_sqlalchemy import SQLAlchemy
+from flask_login import LoginManager
+from flask_wtf import CSRFProtect
+
+from config import Config
+
+db = SQLAlchemy()
+login_manager = LoginManager()
+csrf = CSRFProtect()
+
+
+def create_app(config_class=Config):
+    app = Flask(__name__, instance_relative_config=True)
+    app.config.from_object(config_class)
+
+    # Make sure instance/ folder exists (for local SQLite file)
+    os.makedirs(app.instance_path, exist_ok=True)
+
+    db.init_app(app)
+    csrf.init_app(app)
+
+    login_manager.init_app(app)
+    login_manager.login_view = "auth.login"
+    login_manager.login_message = "Please log in to access this page."
+    login_manager.login_message_category = "info"
+
+    from app import models
+
+    # Automatically create any missing tables on startup.
+    # NOTE: this only ADDS tables/columns that don't exist yet - it will
+    # NOT alter an existing table if you change a model later. In that
+    # case, simplest fix for a dev project: delete instance/astro_quiz.db
+    # and restart, and it will be recreated fresh from models.py.
+    with app.app_context():
+        db.create_all()
+
+    @login_manager.user_loader
+    def load_user(user_id):
+        return models.User.query.get(int(user_id))
+
+    # Register blueprints
+    from app.auth.routes import auth_bp
+    from app.admin.routes import admin_bp
+    from app.quiz.routes import quiz_bp
+    from app.progress.routes import progress_bp
+
+    app.register_blueprint(auth_bp)
+    app.register_blueprint(admin_bp)
+    app.register_blueprint(quiz_bp)
+    app.register_blueprint(progress_bp)
+
+    # Simple root route -> redirect based on login/role
+    from flask import redirect, url_for
+    from flask_login import current_user
+
+    @app.route("/")
+    def index():
+        if not current_user.is_authenticated:
+            return redirect(url_for("auth.login"))
+        if current_user.role == "admin":
+            return redirect(url_for("admin.dashboard"))
+        return redirect(url_for("quiz.choose_topic"))
+
+    return app

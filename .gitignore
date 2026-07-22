@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+instance/
+venv/
+.venv/
+*.db
+.vscode/
+migrations/__pycache__/
+
+# Windows NTFS "downloaded from internet" metadata (only appears if working under /mnt/c)
+*:Zone.Identifier
+*Zone.Identifier
