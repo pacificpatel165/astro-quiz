@@ -5,6 +5,7 @@ from flask_login import login_required, current_user
 from app import db
 from app.models import User
 from app.admin.forms import CreateStudentForm
+from app.progress.service import get_progress_summary
 
 admin_bp = Blueprint("admin", __name__, url_prefix="/admin")
 
@@ -52,3 +53,12 @@ def create_student():
         return redirect(url_for("admin.dashboard"))
 
     return render_template("admin/create_student.html", form=form)
+
+
+@admin_bp.route("/students/<int:student_id>/progress")
+@login_required
+@admin_required
+def student_progress(student_id):
+    student = User.query.filter_by(id=student_id, role="student").first_or_404()
+    summary = get_progress_summary(student.id)
+    return render_template("progress/dashboard.html", summary=summary, student=student, admin_view=True)

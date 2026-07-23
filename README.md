@@ -9,10 +9,12 @@ A simple, free-hosted flashcard/quiz web app for CBSE Class 11 & 12 students to 
 | Step | Feature | Status |
 |---|---|---|
 | 1 | Project scaffold, DB models, Auth (admin/student login), Admin creates students | ✅ Done |
-| 2 | Seed real Astronomy/Trigonometry questions | 🔜 Next |
-| 3 | Flashcard quiz engine (topic picker → MCQ → hint → explanation panel) | 🔜 Pending |
-| 4 | Student progress dashboard | 🔜 Pending |
-| 5 | Docker + Render + Neon deployment | 🔜 Pending |
+| 2 | — | (merged into Step 1) |
+| 3 | — | (merged into Step 1) |
+| 4 | Seed real Astronomy/Trigonometry questions | 🔜 Next |
+| 5 | Flashcard quiz engine (topic picker → MCQ → hint → explanation panel) | 🔜 Pending |
+| 6 | Student progress dashboard | 🔜 Pending |
+| 7 | Docker + Render + Neon deployment | 🔜 Pending |
 
 ---
 
@@ -27,7 +29,6 @@ A simple, free-hosted flashcard/quiz web app for CBSE Class 11 & 12 students to 
 | Frontend | Jinja2 templates + Bootstrap 5 |
 | Package manager | **uv** (not pip) |
 | Hosting target | Render.com (free tier) |
-
 
 > **Note on database setup:** Tables are created automatically on app startup via `db.create_all()` inside the app factory — there is no separate migration step to run. This is intentionally simple for early development. If a model changes later and you hit a schema mismatch, the fix is: delete `instance/astro_quiz.db` and restart the app to rebuild it fresh.
 

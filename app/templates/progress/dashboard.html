@@ -1,6 +1,93 @@
 {% extends "base.html" %}
-{% block title %}Progress{% endblock %}
+{% block title %}My Progress{% endblock %}
 {% block content %}
-<h3>Progress Dashboard</h3>
-<p class="text-muted">Coming in Step 6.</p>
+<h3 class="mb-4">{{ "My Progress" if not admin_view else student.name + "'s Progress" }}</h3>
+
+{% if summary.total_attempts == 0 %}
+<div class="alert alert-info">
+    No completed quizzes yet. {% if not admin_view %}<a href="{{ url_for('quiz.choose_topic') }}">Take your first quiz →</a>{% endif %}
+</div>
+{% else %}
+
+<!-- Overall stats -->
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Quizzes Completed</div>
+                <div class="display-6">{{ summary.total_attempts }}</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Questions Answered</div>
+                <div class="display-6">{{ summary.total_questions }}</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Overall Accuracy</div>
+                <div class="display-6
+                    {% if summary.overall_accuracy >= 70 %}text-success
+                    {% elif summary.overall_accuracy >= 40 %}text-warning
+                    {% else %}text-danger{% endif %}">
+                    {{ summary.overall_accuracy }}%
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Per-topic breakdown -->
+<div class="card shadow-sm mb-4">
+    <div class="card-header"><strong>Performance by Topic</strong> <span class="text-muted small">(weakest first)</span></div>
+    <div class="card-body">
+        {% for t in summary.topic_breakdown %}
+        <div class="mb-3 {% if not loop.last %}pb-3 border-bottom{% endif %}">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+                <div>
+                    <strong>{{ t.topic.name }}</strong>
+                    {% if t.is_weak %}<span class="badge bg-danger ms-2">Needs Practice</span>{% endif %}
+                    <div class="text-muted small">{{ t.attempts }} attempt(s) &middot; {{ t.correct }}/{{ t.questions }} correct</div>
+                </div>
+                <div class="fw-semibold">{{ t.accuracy }}%</div>
+            </div>
+            <div class="progress" style="height: 8px;">
+                <div class="progress-bar
+                    {% if t.accuracy >= 70 %}bg-success
+                    {% elif t.accuracy >= 40 %}bg-warning
+                    {% else %}bg-danger{% endif %}"
+                    role="progressbar" style="width: {{ t.accuracy }}%;"></div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<!-- Attempt history -->
+<div class="card shadow-sm">
+    <div class="card-header"><strong>Attempt History</strong></div>
+    <div class="table-responsive">
+        <table class="table table-hover mb-0">
+            <thead>
+                <tr><th>Date</th><th>Topic</th><th>Score</th><th>Accuracy</th></tr>
+            </thead>
+            <tbody>
+                {% for a in summary.attempt_history %}
+                <tr>
+                    <td>{{ a.completed_at.strftime('%d-%b-%Y %H:%M') }}</td>
+                    <td>{{ a.topic.name }}</td>
+                    <td>{{ a.score }} / {{ a.total_questions }}</td>
+                    <td>{{ a.accuracy_pct }}%</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endif %}
 {% endblock %}

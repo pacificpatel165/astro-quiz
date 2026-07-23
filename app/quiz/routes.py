@@ -1,16 +1,134 @@
-from flask import Blueprint, render_template
-from flask_login import login_required
+import random
 
-from app.models import Subject
+from flask import Blueprint, render_template, redirect, url_for, flash, request, abort, session
+from flask_login import login_required, current_user
+
+from app import db
+from app.models import Subject, Topic, Question, Option, QuizAttempt, AttemptAnswer
 
 quiz_bp = Blueprint("quiz", __name__, url_prefix="/quiz")
+
+
+def _session_key(attempt_id):
+    return f"quiz_attempt_{attempt_id}_question_ids"
 
 
 @quiz_bp.route("/topics")
 @login_required
 def choose_topic():
     subjects = Subject.query.all()
-    # NOTE: This is a placeholder view for Step 1 (scaffold).
-    # Full flashcard quiz engine (question selection, MCQ submit,
-    # hints, explanation panel) will be built in Step 5.
     return render_template("quiz/choose_topic.html", subjects=subjects)
+
+
+@quiz_bp.route("/start/<int:topic_id>")
+@login_required
+def start_quiz(topic_id):
+    topic = Topic.query.get_or_404(topic_id)
+
+    all_question_ids = [q.id for q in Question.query.filter_by(topic_id=topic.id).all()]
+    if not all_question_ids:
+        flash("This topic doesn't have any questions yet.", "warning")
+        return redirect(url_for("quiz.choose_topic"))
+
+    limit = 20  # serve at most 20, at least however many exist if fewer
+    selected_ids = random.sample(all_question_ids, min(limit, len(all_question_ids)))
+
+    attempt = QuizAttempt(
+        student_id=current_user.id,
+        topic_id=topic.id,
+        total_questions=len(selected_ids),
+        score=0,
+    )
+    db.session.add(attempt)
+    db.session.commit()
+
+    # Store the question order for this attempt in the session
+    session[_session_key(attempt.id)] = selected_ids
+
+    return redirect(url_for("quiz.show_question", attempt_id=attempt.id, index=1))
+
+
+@quiz_bp.route("/attempt/<int:attempt_id>/question/<int:index>", methods=["GET", "POST"])
+@login_required
+def show_question(attempt_id, index):
+    attempt = QuizAttempt.query.get_or_404(attempt_id)
+    if attempt.student_id != current_user.id:
+        abort(403)
+
+    question_ids = session.get(_session_key(attempt_id))
+    if not question_ids:
+        flash("Your quiz session expired. Please start again.", "warning")
+        return redirect(url_for("quiz.choose_topic"))
+
+    if index < 1 or index > len(question_ids):
+        return redirect(url_for("quiz.results", attempt_id=attempt_id))
+
+    question_id = question_ids[index - 1]
+    question = Question.query.get_or_404(question_id)
+
+    shuffled_options = list(question.options)
+    random.shuffle(shuffled_options)
+
+    existing_answer = AttemptAnswer.query.filter_by(
+        attempt_id=attempt_id, question_id=question_id
+    ).first()
+
+    # Handle answer submission
+    if request.method == "POST" and not existing_answer:
+        selected_option_id = request.form.get("selected_option_id")
+        if not selected_option_id:
+            flash("Please select an answer before submitting.", "warning")
+            return render_template(
+                "quiz/flashcard.html",
+                attempt=attempt,
+                question=question,
+                options=shuffled_options,
+                index=index,
+                total=len(question_ids),
+                answer=None,
+            )
+
+        selected_option = Option.query.get_or_404(int(selected_option_id))
+        is_correct = selected_option.is_correct
+
+        answer = AttemptAnswer(
+            attempt_id=attempt.id,
+            question_id=question.id,
+            selected_option_id=selected_option.id,
+            is_correct=is_correct,
+        )
+        db.session.add(answer)
+
+        if is_correct:
+            attempt.score += 1
+        db.session.commit()
+
+        existing_answer = answer
+
+    return render_template(
+        "quiz/flashcard.html",
+        attempt=attempt,
+        question=question,
+        options=shuffled_options,
+        index=index,
+        total=len(question_ids),
+        answer=existing_answer,
+    )
+
+
+@quiz_bp.route("/attempt/<int:attempt_id>/results")
+@login_required
+def results(attempt_id):
+    from datetime import datetime
+
+    attempt = QuizAttempt.query.get_or_404(attempt_id)
+    if attempt.student_id != current_user.id:
+        abort(403)
+
+    if not attempt.completed_at:
+        attempt.completed_at = datetime.utcnow()
+        db.session.commit()
+
+    session.pop(_session_key(attempt_id), None)
+
+    return render_template("quiz/results.html", attempt=attempt)

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Quiz Results{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <div class="card shadow-sm text-center">
+            <div class="card-body p-5">
+                <h3 class="mb-3">Quiz Complete! 🎉</h3>
+                <p class="text-muted mb-4">{{ attempt.topic.name }}</p>
+
+                <h1 class="display-4 mb-1">{{ attempt.score }} / {{ attempt.total_questions }}</h1>
+                <p class="text-muted mb-4">{{ attempt.accuracy_pct }}% accuracy</p>
+
+                <div class="progress mb-4" style="height: 12px;">
+                    <div class="progress-bar
+                        {% if attempt.accuracy_pct >= 70 %}bg-success
+                        {% elif attempt.accuracy_pct >= 40 %}bg-warning
+                        {% else %}bg-danger{% endif %}"
+                        role="progressbar" style="width: {{ attempt.accuracy_pct }}%;"></div>
+                </div>
+
+                <div class="d-flex justify-content-center gap-2">
+                    <a href="{{ url_for('quiz.choose_topic') }}" class="btn btn-primary">Try Another Topic</a>
+                    <a href="{{ url_for('quiz.start_quiz', topic_id=attempt.topic_id) }}" class="btn btn-outline-secondary">Retry This Topic</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

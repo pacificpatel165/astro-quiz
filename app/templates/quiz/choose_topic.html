@@ -2,18 +2,32 @@
 {% block title %}Choose Topic{% endblock %}
 {% block content %}
 <h3 class="mb-4">Choose a Subject / Topic</h3>
-<div class="alert alert-info">
-    This is a placeholder page confirming your student login works.
-    The full flashcard quiz (topic selection → 15-20 questions → hints →
-    explanations) will be built in Step 5.
-</div>
-{% if subjects %}
-<ul class="list-group">
-    {% for s in subjects %}
-    <li class="list-group-item">{{ s.name }}</li>
-    {% endfor %}
-</ul>
-{% else %}
-<p class="text-muted">No subjects seeded yet — that comes in Step 4.</p>
+
+{% if not subjects %}
+<p class="text-muted">No subjects available yet. Ask your admin to load the question bank.</p>
 {% endif %}
+
+{% for subject in subjects %}
+<div class="card shadow-sm mb-4">
+    <div class="card-header bg-dark text-white">
+        <strong>{{ subject.name }}</strong>
+    </div>
+    <div class="list-group list-group-flush">
+        {% for topic in subject.topics %}
+        <div class="list-group-item d-flex justify-content-between align-items-center">
+            <div>
+                <div class="fw-semibold">{{ topic.name }}</div>
+                <div class="text-muted small">Class {{ topic.class_level }} &middot; {{ topic.questions|length }} questions</div>
+                {% if topic.description %}
+                <div class="small mt-1">{{ topic.description }}</div>
+                {% endif %}
+            </div>
+            <a href="{{ url_for('quiz.start_quiz', topic_id=topic.id) }}" class="btn btn-primary">Start Quiz</a>
+        </div>
+        {% else %}
+        <div class="list-group-item text-muted">No topics yet for this subject.</div>
+        {% endfor %}
+    </div>
+</div>
+{% endfor %}
 {% endblock %}
