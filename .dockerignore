@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+instance/
+*.db
+.git/
+.gitignore
+.vscode/
+*.md
+*:Zone.Identifier
+*Zone.Identifier
+

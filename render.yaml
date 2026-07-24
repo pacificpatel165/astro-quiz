@@ -1,0 +1,17 @@
+# Render Blueprint - lets you deploy by connecting this repo to Render
+# and clicking "New +" -> "Blueprint" (instead of manually configuring
+# a Web Service through the dashboard).
+#
+# Docs: https://render.com/docs/blueprint-spec
+
+services:
+  - type: web
+    name: astro-quiz
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true   # Render auto-generates a secure random value
+      - key: DATABASE_URL
+        sync: false           # you'll paste your Neon connection string manually in the dashboard
