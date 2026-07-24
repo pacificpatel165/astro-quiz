@@ -15,3 +15,11 @@ services:
         generateValue: true   # Render auto-generates a secure random value
       - key: DATABASE_URL
         sync: false           # you'll paste your Neon connection string manually in the dashboard
+      - key: ADMIN_NAME
+        sync: false           # your name, used to create the first admin account automatically
+      - key: ADMIN_EMAIL
+        sync: false           # your admin login email
+      - key: ADMIN_PASSWORD
+        sync: false           # your admin login password
+      - key: AUTO_SEED
+        value: "true"         # loads the Astronomy question bank automatically on first startup

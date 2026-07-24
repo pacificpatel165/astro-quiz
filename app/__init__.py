@@ -36,6 +36,17 @@ def create_app(config_class=Config):
     with app.app_context():
         db.create_all()
 
+        from app.bootstrap import create_admin_if_configured, seed_questions_if_empty
+
+        # Only runs if ADMIN_NAME/ADMIN_EMAIL/ADMIN_PASSWORD env vars are set,
+        # and only creates the account if it doesn't already exist.
+        create_admin_if_configured()
+
+        # Only runs if AUTO_SEED=true is set, and only if the DB has zero
+        # subjects (so it never overwrites real data on a later restart).
+        if os.environ.get("AUTO_SEED", "false").lower() == "true":
+            seed_questions_if_empty()
+
     @login_manager.user_loader
     def load_user(user_id):
         return models.User.query.get(int(user_id))

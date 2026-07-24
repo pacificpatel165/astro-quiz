@@ -64,20 +64,33 @@ git push -u origin main
 
 ---
 
-## Part 4 — First deploy: verify and create your admin account
+## Part 4 — First deploy: automatic setup (no Shell access needed)
 
-1. Wait for the build to finish (watch the **Logs** tab — you should see Gunicorn start up).
-2. Visit the `.onrender.com` URL Render gives you. You should land on the login page (tables are created automatically on first startup — no extra step needed, same as local dev).
-3. Open the **Shell** tab in your Render service dashboard, and run:
-   ```bash
-   ADMIN_NAME="Your Name" ADMIN_EMAIL="you@example.com" ADMIN_PASSWORD="choose-a-strong-password" python create_admin_from_env.py
+Render's **free tier does not include Shell/terminal access** — that's a paid feature. Instead, this app bootstraps itself automatically on startup, controlled entirely by environment variables, so you never need a shell.
+
+1. In your Render service → **Environment**, add these variables (in addition to `SECRET_KEY` and `DATABASE_URL` from Part 3):
+
+   | Key | Value |
+   |---|---|
+   | `ADMIN_NAME` | Your name, e.g. `Prashant Patel` |
+   | `ADMIN_EMAIL` | Your admin email, e.g. `admin@astroquiz.com` |
+   | `ADMIN_PASSWORD` | A strong password you'll use to log in |
+   | `AUTO_SEED` | `true` |
+
+2. Save changes — Render will automatically redeploy with these new variables.
+3. Watch the **Logs** tab. On this first startup you should see:
    ```
-   (We use `create_admin_from_env.py` here instead of the interactive `create_admin.py`, since Render's web-based shell doesn't reliably support interactive password prompts.)
-4. Load the question bank:
-   ```bash
-   python seed_data/load_seed_data.py
+   [bootstrap] Admin account created: admin@astroquiz.com
+   [bootstrap] Seeded questions from astronomy_trigonometry.json
+   [bootstrap] Seeded questions from astronomy_gravitation.json
    ```
-5. Log in with the admin account you just created, and confirm you can create a student and take a quiz.
+4. Visit your `.onrender.com` URL and log in with the admin email/password you set above.
+5. **This is safe to leave configured permanently** — on every future restart or redeploy, the app checks first and does nothing if an admin/questions already exist. It will never duplicate the admin account or wipe existing question data.
+
+   Optional extra security: once logged in, you can remove `ADMIN_PASSWORD` from Render's environment variables (the account already exists in the database at that point, so removing the env var afterward just means it's no longer sitting in your dashboard's env var list in plain text).
+
+6. Confirm everything works: create a student account, log in as that student, and take a full quiz.
+
 
 ---
 
