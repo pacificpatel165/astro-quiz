@@ -1,0 +1,451 @@
+{
+  "subjects": [
+    {
+      "name": "Physics",
+      "topics": [
+        {
+          "name": "Thermal Radiation & Classifying Stars",
+          "class_level": "12",
+          "description": "How a star's light reveals its temperature, composition, and motion - Wien's Law, the Stefan-Boltzmann luminosity relation, spectral classification, and the Doppler shift used to detect exoplanets and the expanding universe.",
+          "questions": [
+            {
+              "question_text": "Wien's Displacement Law states that the wavelength of peak emission (λ_max) from a blackbody is:",
+              "difficulty": "medium",
+              "hint_text": "Think about how the color of a heated metal changes as it gets hotter — does the peak wavelength get longer or shorter?",
+              "explanation_text": "Wien's Law states λ_max × T = constant (b ≈ 2.898 × 10⁻³ m·K). This means hotter objects emit peak radiation at shorter wavelengths (bluer light), while cooler objects peak at longer wavelengths (redder light) — this is why hotter stars look blue-white and cooler stars look red.",
+              "options": [
+                {
+                  "text": "Inversely proportional to its temperature (λ_max ∝ 1/T)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Directly proportional to its temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "Unrelated to temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "Proportional to the square of temperature",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "Star A is blue-white and Star B is red. According to Wien's Law, which star has a higher surface temperature?",
+              "difficulty": "easy",
+              "hint_text": "Blue light has a shorter wavelength than red light — and shorter peak wavelength means what, according to Wien's Law?",
+              "explanation_text": "Since λ_max ∝ 1/T, a shorter peak wavelength (blue-white light) corresponds to a higher temperature. Star A (blue-white) is hotter than Star B (red) — this is the same principle behind stellar classification (O and B type stars are hot and blue; M type stars are cool and red).",
+              "options": [
+                {
+                  "text": "Star A (blue-white)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Star B (red)",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both have the same temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "Cannot be determined from color",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "The Stefan-Boltzmann Law relates a star's luminosity (L) to its radius (R) and temperature (T) as:",
+              "difficulty": "medium",
+              "hint_text": "Luminosity depends on surface area (which involves R²) and temperature raised to a high power.",
+              "explanation_text": "The Stefan-Boltzmann Law: L = 4πR²σT⁴, where σ is the Stefan-Boltzmann constant. Luminosity depends on the star's surface area (4πR²) and strongly on temperature (T⁴) — even a small increase in temperature dramatically increases energy output.",
+              "options": [
+                {
+                  "text": "L = 4πR²σT⁴",
+                  "is_correct": true
+                },
+                {
+                  "text": "L = 4πR²σT",
+                  "is_correct": false
+                },
+                {
+                  "text": "L = RσT⁴",
+                  "is_correct": false
+                },
+                {
+                  "text": "L ∝ R/T",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "In the Doppler effect for light, if a star is moving away from Earth, its light appears:",
+              "difficulty": "easy",
+              "hint_text": "Recall the term 'redshift' — what does it imply about the direction the wavelength shifts?",
+              "explanation_text": "When a star moves away from an observer, its light waves get stretched to longer wavelengths — this is called redshift (since red is the longer-wavelength end of the visible spectrum). This is directly analogous to the pitch of a siren dropping as it moves away.",
+              "options": [
+                {
+                  "text": "Redshifted (wavelength increases)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Blueshifted (wavelength decreases)",
+                  "is_correct": false
+                },
+                {
+                  "text": "Unchanged",
+                  "is_correct": false
+                },
+                {
+                  "text": "It disappears entirely",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "The Doppler shift formula for light at non-relativistic speeds is Δλ/λ = v/c. If a star's spectral line shifts by Δλ/λ = 0.001 (0.1%), and c = 3×10⁵ km/s, what is the star's radial velocity?",
+              "difficulty": "medium",
+              "hint_text": "Rearrange the formula: v = (Δλ/λ) × c.",
+              "explanation_text": "v = (Δλ/λ) × c = 0.001 × 3×10⁵ km/s = 300 km/s. This is how astronomers measure how fast stars and galaxies are moving toward or away from us just by analyzing shifts in their spectral lines.",
+              "options": [
+                {
+                  "text": "300 km/s",
+                  "is_correct": true
+                },
+                {
+                  "text": "30 km/s",
+                  "is_correct": false
+                },
+                {
+                  "text": "3,000 km/s",
+                  "is_correct": false
+                },
+                {
+                  "text": "0.001 km/s",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "What causes dark absorption lines (Fraunhofer lines) to appear in a star's spectrum?",
+              "difficulty": "hard",
+              "hint_text": "Light from the hot interior passes through cooler gas in the star's outer atmosphere before reaching us — what happens to specific wavelengths of light there?",
+              "explanation_text": "A star's hot interior produces a continuous spectrum of light. As this light passes through the cooler gases in the star's outer atmosphere, atoms there absorb light at specific wavelengths corresponding to their electron energy transitions, creating dark absorption lines at those exact wavelengths in the observed spectrum.",
+              "options": [
+                {
+                  "text": "Cooler gas in the star's outer atmosphere absorbs specific wavelengths of light",
+                  "is_correct": true
+                },
+                {
+                  "text": "The star's magnetic field blocks certain colors",
+                  "is_correct": false
+                },
+                {
+                  "text": "Earth's atmosphere absorbs those wavelengths",
+                  "is_correct": false
+                },
+                {
+                  "text": "The star is rotating too fast",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "Why does each element produce a unique pattern of spectral lines?",
+              "difficulty": "medium",
+              "hint_text": "Think about what determines the energy levels available to an atom's electrons.",
+              "explanation_text": "Each element has a unique arrangement of electrons with specific, quantized energy levels. When electrons transition between these levels, they absorb or emit photons of very specific wavelengths (energies) unique to that element — acting like a fingerprint that lets astronomers identify elements in stars from light alone.",
+              "options": [
+                {
+                  "text": "Each element has a unique set of quantized electron energy levels",
+                  "is_correct": true
+                },
+                {
+                  "text": "Each element has a different color naturally",
+                  "is_correct": false
+                },
+                {
+                  "text": "Spectral lines are random and don't depend on the element",
+                  "is_correct": false
+                },
+                {
+                  "text": "All elements produce identical spectra",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "Stars are classified by spectral type using the sequence O, B, A, F, G, K, M — from hottest to coolest. What spectral type is our Sun?",
+              "difficulty": "medium",
+              "hint_text": "The Sun has a surface temperature of about 5,778 K — a medium-hot, yellowish star, right in the middle of the sequence.",
+              "explanation_text": "The Sun is a G-type star (specifically G2V), with a surface temperature around 5,778 K. This places it in the middle of the spectral sequence — hotter than K and M stars (orange/red), but cooler than O, B, A, and F stars (blue/white).",
+              "options": [
+                {
+                  "text": "G-type",
+                  "is_correct": true
+                },
+                {
+                  "text": "O-type",
+                  "is_correct": false
+                },
+                {
+                  "text": "M-type",
+                  "is_correct": false
+                },
+                {
+                  "text": "B-type",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "A galaxy's light shows a significant redshift. What does this most directly tell astronomers about the galaxy?",
+              "difficulty": "medium",
+              "hint_text": "Recall what redshift indicates about direction of motion, from the Doppler effect.",
+              "explanation_text": "A redshift indicates the galaxy is moving away from Earth (its light is Doppler-shifted to longer wavelengths). This observation, made for many galaxies, was key evidence for the expansion of the universe (Hubble's Law).",
+              "options": [
+                {
+                  "text": "The galaxy is moving away from Earth",
+                  "is_correct": true
+                },
+                {
+                  "text": "The galaxy is moving toward Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "The galaxy is not moving at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "The galaxy is extremely cold",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "If two stars have the same surface temperature but Star X has twice the radius of Star Y, how does their luminosity compare, based on L = 4πR²σT⁴?",
+              "difficulty": "hard",
+              "hint_text": "Luminosity depends on R². If R doubles, what happens to R²?",
+              "explanation_text": "Since L ∝ R² (at equal temperature), doubling the radius means R² increases by a factor of 4 (2² = 4). So Star X is 4 times more luminous than Star Y, even though they're equally hot — larger surface area means more total energy radiated.",
+              "options": [
+                {
+                  "text": "Star X is 4 times more luminous than Star Y",
+                  "is_correct": true
+                },
+                {
+                  "text": "Star X is 2 times more luminous than Star Y",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both stars have equal luminosity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Star X is 8 times more luminous than Star Y",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "Which type of spectrum would you observe directly from a hot, dense object like a star's interior, with no cooler gas in front of it (a theoretical scenario)?",
+              "difficulty": "medium",
+              "hint_text": "This is the type of spectrum with no gaps or dark lines — just a smooth range of all colors.",
+              "explanation_text": "A hot, dense object produces a continuous spectrum — an unbroken range of all wavelengths/colors, following a blackbody curve. In reality, this light passes through the star's cooler outer atmosphere, which adds absorption lines, but the underlying continuous spectrum comes from the hot interior.",
+              "options": [
+                {
+                  "text": "A continuous spectrum",
+                  "is_correct": true
+                },
+                {
+                  "text": "An absorption line spectrum",
+                  "is_correct": false
+                },
+                {
+                  "text": "An emission line spectrum",
+                  "is_correct": false
+                },
+                {
+                  "text": "No spectrum at all",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "A blueshift in a star's spectral lines indicates the star is:",
+              "difficulty": "easy",
+              "hint_text": "Blue light has a shorter wavelength — think about the opposite of redshift.",
+              "explanation_text": "A blueshift means the observed wavelengths are shorter than expected, which happens when the light source is moving toward the observer. This compresses the wavelength, analogous to a car horn sounding higher-pitched as it approaches.",
+              "options": [
+                {
+                  "text": "Moving toward Earth",
+                  "is_correct": true
+                },
+                {
+                  "text": "Moving away from Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Stationary relative to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Cooling down rapidly",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "Why is the Doppler shift technique especially useful for detecting exoplanets orbiting distant stars?",
+              "difficulty": "hard",
+              "hint_text": "A star doesn't stay perfectly still if a planet orbits it — the star also moves slightly, due to the planet's gravity pulling back on it.",
+              "explanation_text": "As a planet orbits a star, its gravity causes the star itself to wobble slightly around their common center of mass. This wobble alternately moves the star slightly toward and away from Earth, producing a small, periodic Doppler shift in the star's spectral lines — detectable even though the planet itself is invisible.",
+              "options": [
+                {
+                  "text": "An orbiting planet causes the star to wobble, creating a periodic Doppler shift in its spectrum",
+                  "is_correct": true
+                },
+                {
+                  "text": "Exoplanets emit their own detectable spectral lines",
+                  "is_correct": false
+                },
+                {
+                  "text": "Exoplanets block all of the star's light periodically",
+                  "is_correct": false
+                },
+                {
+                  "text": "Doppler shift can only detect the planet's temperature directly",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "The Sun's peak emission wavelength (λ_max) is about 500 nm (green-ish, though it appears white/yellow to us). Using Wien's Law (λ_max × T = 2.898×10⁻³ m·K), what does this tell us about the Sun's approximate surface temperature?",
+              "difficulty": "hard",
+              "hint_text": "Rearrange: T = b / λ_max. Make sure to convert 500 nm into meters (500×10⁻⁹ m) before dividing.",
+              "explanation_text": "T = b / λ_max = 2.898×10⁻³ / (500×10⁻⁹) ≈ 5,796 K. This is very close to the Sun's actual measured surface temperature of about 5,778 K, showing how well Wien's Law predicts stellar temperatures just from their peak emission color.",
+              "options": [
+                {
+                  "text": "Approximately 5,800 K",
+                  "is_correct": true
+                },
+                {
+                  "text": "Approximately 580 K",
+                  "is_correct": false
+                },
+                {
+                  "text": "Approximately 58,000 K",
+                  "is_correct": false
+                },
+                {
+                  "text": "Approximately 500 K",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            },
+            {
+              "question_text": "A hot, low-density gas cloud (like a glowing nebula), viewed against a dark background with no bright source behind it, produces what kind of spectrum?",
+              "difficulty": "medium",
+              "hint_text": "Here, excited atoms in the gas emit light directly at their characteristic wavelengths, rather than absorbing light passing through them.",
+              "explanation_text": "A hot, low-density gas produces an emission line spectrum — bright lines at specific wavelengths, against an otherwise dark background. This is the reverse situation of absorption lines: instead of cooler gas absorbing specific wavelengths from light passing through it, excited atoms here directly emit light at those same characteristic wavelengths.",
+              "options": [
+                {
+                  "text": "An emission line spectrum",
+                  "is_correct": true
+                },
+                {
+                  "text": "An absorption line spectrum",
+                  "is_correct": false
+                },
+                {
+                  "text": "A continuous spectrum",
+                  "is_correct": false
+                },
+                {
+                  "text": "No spectrum at all",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": null,
+              "image_url": null,
+              "image_caption": null,
+              "image_credit": null,
+              "is_challenge": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

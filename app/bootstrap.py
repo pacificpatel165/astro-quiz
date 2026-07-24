@@ -21,10 +21,40 @@ from app import db
 from app.models import Subject, Topic, Question, Option, User, FlashCard
 
 SEED_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "seed_data")
+
+# Naming convention: astronomy_<subject>_<topic>.json for topics that connect
+# Astronomy to a specific school subject/chapter, or astronomy_<theme>.json
+# for general astronomy knowledge not tied to any one school subject.
+# Only files that actually exist and have real content are listed here -
+# planned-but-not-yet-written files (astronomy_general.json,
+# astronomy_blackholes.json, ...) are added to this list only once authored.
 SEED_FILES = [
-    "astronomy_trigonometry.json",
-    "astronomy_gravitation.json",
+    "astronomy_maths_trigonometry.json",
+    "astronomy_physics_gravitational.json",
+    "astronomy_physics_thermal_radiation.json",
 ]
+
+# Every Subject a student should be able to pick from the dropdown, even
+# before any Topic exists under it yet. Keeps the UI honest ("no topics yet
+# for Chemistry") instead of hiding subjects that simply haven't been
+# authored yet.
+BASE_SUBJECTS = ["Astronomy", "Mathematics", "Physics", "Chemistry"]
+
+
+def ensure_base_subjects():
+    """Guarantees every subject in BASE_SUBJECTS exists as a row, even with
+    zero topics. Safe to run on every startup - only ever adds missing rows,
+    never removes or modifies existing ones. This is what makes the Subject
+    dropdown always show Mathematics/Physics/Chemistry/Astronomy, even for
+    ones that don't have any authored topics yet."""
+    existing = {s.name for s in Subject.query.all()}
+    for name in BASE_SUBJECTS:
+        if name not in existing:
+            db.session.add(Subject(name=name))
+    try:
+        db.session.commit()
+    except IntegrityError:
+        db.session.rollback()  # another worker won the race - harmless
 
 
 def create_admin_if_configured():

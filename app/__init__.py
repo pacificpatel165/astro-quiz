@@ -36,7 +36,11 @@ def create_app(config_class=Config):
     with app.app_context():
         db.create_all()
 
-        from app.bootstrap import create_admin_if_configured, seed_questions_if_empty
+        from app.bootstrap import (
+            create_admin_if_configured,
+            seed_questions_if_empty,
+            ensure_base_subjects,
+        )
 
         # Only runs if ADMIN_NAME/ADMIN_EMAIL/ADMIN_PASSWORD env vars are set,
         # and only creates the account if it doesn't already exist.
@@ -46,6 +50,12 @@ def create_app(config_class=Config):
         # subjects (so it never overwrites real data on a later restart).
         if os.environ.get("AUTO_SEED", "false").lower() == "true":
             seed_questions_if_empty()
+
+        # Always safe to run - only adds missing Subject rows (Mathematics,
+        # Physics, Chemistry, Astronomy), never touches existing data. This
+        # is what keeps the Subject dropdown showing all 4 options even
+        # before every subject has authored topics.
+        ensure_base_subjects()
 
     @login_manager.user_loader
     def load_user(user_id):

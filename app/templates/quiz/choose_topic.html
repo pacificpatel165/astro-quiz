@@ -1,33 +1,40 @@
 {% extends "base.html" %}
 {% block title %}Choose Topic{% endblock %}
 {% block content %}
-<h3 class="mb-4">Choose a Subject / Topic</h3>
+<h3 class="mb-4">Choose a Subject</h3>
 
 {% if not subjects %}
 <p class="text-muted">No subjects available yet. Ask your admin to load the question bank.</p>
+{% else %}
+
+<form method="get" class="mb-4" style="max-width: 400px;">
+    <label for="subject" class="form-label fw-semibold">Subject</label>
+    <select name="subject" id="subject" class="form-select form-select-lg" onchange="this.form.submit()">
+        {% for s in subjects %}
+        <option value="{{ s.id }}" {% if selected_subject and s.id == selected_subject.id %}selected{% endif %}>
+            {{ s.name }}
+        </option>
+        {% endfor %}
+    </select>
+</form>
+
+{% if selected_subject %}
+<form method="get" action="" class="mb-4" style="max-width: 500px;" id="topic-form">
+    <label for="topic" class="form-label fw-semibold">Topic</label>
+    <select name="topic" id="topic" class="form-select form-select-lg"
+            onchange="if(this.value){ window.location = this.value; }">
+        <option value="">-- Choose a topic in {{ selected_subject.name }} --</option>
+        {% for topic in selected_subject.topics %}
+        <option value="{{ url_for('quiz.topic_intro', topic_id=topic.id) }}">
+            {{ topic.name }} (Class {{ topic.class_level }} &middot; {{ topic.questions|length }} questions)
+        </option>
+        {% else %}
+        <option value="" disabled>No topics yet for this subject - check back soon</option>
+        {% endfor %}
+    </select>
+    <p class="text-muted small mt-2 mb-0">Select a topic above to see its details and start the quiz.</p>
+</form>
 {% endif %}
 
-{% for subject in subjects %}
-<div class="card shadow-sm mb-4">
-    <div class="card-header bg-dark text-white">
-        <strong>{{ subject.name }}</strong>
-    </div>
-    <div class="list-group list-group-flush">
-        {% for topic in subject.topics %}
-        <div class="list-group-item d-flex justify-content-between align-items-center">
-            <div>
-                <div class="fw-semibold">{{ topic.name }}</div>
-                <div class="text-muted small">Class {{ topic.class_level }} &middot; {{ topic.questions|length }} questions</div>
-                {% if topic.description %}
-                <div class="small mt-1">{{ topic.description }}</div>
-                {% endif %}
-            </div>
-            <a href="{{ url_for('quiz.topic_intro', topic_id=topic.id) }}" class="btn btn-primary">Start Quiz</a>
-        </div>
-        {% else %}
-        <div class="list-group-item text-muted">No topics yet for this subject.</div>
-        {% endfor %}
-    </div>
-</div>
-{% endfor %}
+{% endif %}
 {% endblock %}

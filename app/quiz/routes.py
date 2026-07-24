@@ -16,8 +16,16 @@ def _session_key(attempt_id):
 @quiz_bp.route("/topics")
 @login_required
 def choose_topic():
-    subjects = Subject.query.all()
-    return render_template("quiz/choose_topic.html", subjects=subjects)
+    subjects = Subject.query.order_by(Subject.name).all()
+    selected_id = request.args.get("subject", type=int)
+    if not selected_id and subjects:
+        selected_id = subjects[0].id
+    selected_subject = next((s for s in subjects if s.id == selected_id), None)
+    return render_template(
+        "quiz/choose_topic.html",
+        subjects=subjects,
+        selected_subject=selected_subject,
+    )
 
 
 @quiz_bp.route("/intro/<int:topic_id>")
@@ -31,7 +39,25 @@ def topic_intro(topic_id):
 @login_required
 def revise(topic_id):
     topic = Topic.query.get_or_404(topic_id)
-    return render_template("quiz/revise.html", topic=topic)
+
+    pastel_palette = [
+        "#FFE1E6",  # soft pink
+        "#E1F0FF",  # soft blue
+        "#E3FFE6",  # soft green
+        "#FFF6D9",  # soft yellow
+        "#F0E1FF",  # soft purple
+        "#E1FFF7",  # soft teal
+        "#FFE9D6",  # soft orange
+        "#F4E1FF",  # soft lavender
+    ]
+    cards = topic.flashcards
+    if len(cards) <= len(pastel_palette):
+        colors = random.sample(pastel_palette, len(cards))
+    else:
+        colors = [random.choice(pastel_palette) for _ in cards]
+    cards_with_colors = list(zip(cards, colors))
+
+    return render_template("quiz/revise.html", topic=topic, cards_with_colors=cards_with_colors)
 
 
 @quiz_bp.route("/start/<int:topic_id>")
