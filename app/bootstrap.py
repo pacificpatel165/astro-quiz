@@ -147,12 +147,21 @@ def load_seed_file(filepath):
 
 def seed_questions_if_empty():
     """Auto-load the seed question bank ONLY if the DB has zero subjects.
-    Safe to call on every startup - never overwrites existing production data."""
+    Safe to call on every startup - never overwrites existing production data.
+    Also safe if called concurrently by multiple workers: if another worker
+    wins the race and commits first, this one backs off cleanly instead of
+    crashing the whole process."""
     if Subject.query.first():
         return  # already seeded at some point - never touch it again automatically
 
     for filename in SEED_FILES:
         filepath = os.path.join(SEED_DIR, filename)
         if os.path.exists(filepath):
-            load_seed_file(filepath)
-            print(f"[bootstrap] Seeded questions from {filename}")
+            try:
+                load_seed_file(filepath)
+                print(f"[bootstrap] Seeded questions from {filename}")
+            except IntegrityError:
+                # Another worker won the race and already seeded this data.
+                db.session.rollback()
+                print(f"[bootstrap] Skipped {filename} - already seeded by another worker.")
+                return

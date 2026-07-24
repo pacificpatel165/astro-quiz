@@ -27,7 +27,9 @@ ENV PATH="/app/.venv/bin:$PATH"
 ENV PORT=5000
 EXPOSE 5000
 
-# Table creation happens automatically inside create_app() on startup.
-# shell form (sh -c) is required so $PORT is expanded at container start,
-# not baked in at build time.
-CMD ["sh", "-c", "gunicorn -b 0.0.0.0:$PORT run:app --workers 2 --timeout 60"]
+# Table creation and bootstrap happen automatically inside create_app() on startup.
+# We honor Render's own $WEB_CONCURRENCY (it tells us "1" on the free tier) rather
+# than hardcoding worker count - running more workers than available CPU also
+# creates a startup race between workers both trying to seed the DB at once.
+# shell form (sh -c) is required so env vars are expanded at container start.
+CMD ["sh", "-c", "gunicorn -b 0.0.0.0:$PORT run:app --workers ${WEB_CONCURRENCY:-1} --timeout 60"]
