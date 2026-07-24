@@ -20,6 +20,20 @@ def choose_topic():
     return render_template("quiz/choose_topic.html", subjects=subjects)
 
 
+@quiz_bp.route("/intro/<int:topic_id>")
+@login_required
+def topic_intro(topic_id):
+    topic = Topic.query.get_or_404(topic_id)
+    return render_template("quiz/topic_intro.html", topic=topic)
+
+
+@quiz_bp.route("/revise/<int:topic_id>")
+@login_required
+def revise(topic_id):
+    topic = Topic.query.get_or_404(topic_id)
+    return render_template("quiz/revise.html", topic=topic)
+
+
 @quiz_bp.route("/start/<int:topic_id>")
 @login_required
 def start_quiz(topic_id):

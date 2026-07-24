@@ -22,7 +22,7 @@
                 <div class="small mt-1">{{ topic.description }}</div>
                 {% endif %}
             </div>
-            <a href="{{ url_for('quiz.start_quiz', topic_id=topic.id) }}" class="btn btn-primary">Start Quiz</a>
+            <a href="{{ url_for('quiz.topic_intro', topic_id=topic.id) }}" class="btn btn-primary">Start Quiz</a>
         </div>
         {% else %}
         <div class="list-group-item text-muted">No topics yet for this subject.</div>

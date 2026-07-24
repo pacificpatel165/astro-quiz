@@ -14,10 +14,22 @@
               "hint_text": "It involves the product of two masses, divided by the square of the distance between them.",
               "explanation_text": "Newton's Law of Universal Gravitation states that every object attracts every other object with a force F = G·m1·m2 / r², where G is the universal gravitational constant, m1 and m2 are the masses, and r is the distance between their centers. This single law explains everything from a falling apple to the orbit of planets.",
               "options": [
-                {"text": "F = G·m1·m2 / r²", "is_correct": true},
-                {"text": "F = G·(m1 + m2) / r", "is_correct": false},
-                {"text": "F = m1·m2 / G·r", "is_correct": false},
-                {"text": "F = G·m1·m2 · r²", "is_correct": false}
+                {
+                  "text": "F = G·m1·m2 / r²",
+                  "is_correct": true
+                },
+                {
+                  "text": "F = G·(m1 + m2) / r",
+                  "is_correct": false
+                },
+                {
+                  "text": "F = m1·m2 / G·r",
+                  "is_correct": false
+                },
+                {
+                  "text": "F = G·m1·m2 · r²",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -26,10 +38,22 @@
               "hint_text": "It's a very small number, on the order of 10⁻¹¹.",
               "explanation_text": "G ≈ 6.674 × 10⁻¹¹ N·m²/kg². Its tiny value is why gravity between everyday objects (like two books) is unnoticeably small - gravity only becomes significant when at least one mass is enormous, like a planet or star.",
               "options": [
-                {"text": "6.674 × 10⁻¹¹ N·m²/kg²", "is_correct": true},
-                {"text": "9.8 N·m²/kg²", "is_correct": false},
-                {"text": "3 × 10⁸ N·m²/kg²", "is_correct": false},
-                {"text": "6.674 × 10¹¹ N·m²/kg²", "is_correct": false}
+                {
+                  "text": "6.674 × 10⁻¹¹ N·m²/kg²",
+                  "is_correct": true
+                },
+                {
+                  "text": "9.8 N·m²/kg²",
+                  "is_correct": false
+                },
+                {
+                  "text": "3 × 10⁸ N·m²/kg²",
+                  "is_correct": false
+                },
+                {
+                  "text": "6.674 × 10¹¹ N·m²/kg²",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -38,10 +62,22 @@
               "hint_text": "Start from F = GMm/R² and Newton's second law F = mg, then cancel the test mass 'm'.",
               "explanation_text": "Setting gravitational force equal to weight: GMm/R² = mg. The test mass 'm' cancels from both sides, leaving g = GM/R². This shows 'g' isn't a fundamental constant of nature - it depends on the mass and radius of the specific planet, which is why gravity on the Moon or Mars feels different.",
               "options": [
-                {"text": "g = GM / R²", "is_correct": true},
-                {"text": "g = GM / R", "is_correct": false},
-                {"text": "g = GM²/ R", "is_correct": false},
-                {"text": "g = G / MR²", "is_correct": false}
+                {
+                  "text": "g = GM / R²",
+                  "is_correct": true
+                },
+                {
+                  "text": "g = GM / R",
+                  "is_correct": false
+                },
+                {
+                  "text": "g = GM²/ R",
+                  "is_correct": false
+                },
+                {
+                  "text": "g = G / MR²",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -50,10 +86,22 @@
               "hint_text": "One force pulls the satellite toward the planet; the other is required to keep it moving in a circle rather than a straight line.",
               "explanation_text": "Gravitational force (pulling the satellite toward the planet's center) provides exactly the centripetal force needed to keep the satellite moving in a circular path. Setting these equal (GMm/r² = mv²/r) lets us derive the satellite's required orbital velocity.",
               "options": [
-                {"text": "Gravitational force and the required centripetal force", "is_correct": true},
-                {"text": "Gravitational force and atmospheric drag", "is_correct": false},
-                {"text": "Magnetic force and gravitational force", "is_correct": false},
-                {"text": "Centrifugal force and friction", "is_correct": false}
+                {
+                  "text": "Gravitational force and the required centripetal force",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gravitational force and atmospheric drag",
+                  "is_correct": false
+                },
+                {
+                  "text": "Magnetic force and gravitational force",
+                  "is_correct": false
+                },
+                {
+                  "text": "Centrifugal force and friction",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -62,10 +110,22 @@
               "hint_text": "Set gravitational force equal to centripetal force (GMm/r² = mv²/r) and solve for v.",
               "explanation_text": "Equating GMm/r² = mv²/r and canceling one 'm' and one 'r' from each side gives v² = GM/r, so v = √(GM/r). Notice the orbital velocity does not depend on the satellite's own mass - a heavy satellite and a light one at the same altitude orbit at exactly the same speed.",
               "options": [
-                {"text": "v = √(GM/r)", "is_correct": true},
-                {"text": "v = GM/r²", "is_correct": false},
-                {"text": "v = √(GM·r)", "is_correct": false},
-                {"text": "v = GM/r", "is_correct": false}
+                {
+                  "text": "v = √(GM/r)",
+                  "is_correct": true
+                },
+                {
+                  "text": "v = GM/r²",
+                  "is_correct": false
+                },
+                {
+                  "text": "v = √(GM·r)",
+                  "is_correct": false
+                },
+                {
+                  "text": "v = GM/r",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -74,10 +134,22 @@
               "hint_text": "r is in the denominator, under a square root.",
               "explanation_text": "As r increases, v decreases (since v is inversely proportional to √r). This is why satellites in low orbits (like the ISS) move very fast (~7.7 km/s) while satellites in much higher geostationary orbits move slower (~3.1 km/s), even though geostationary satellites take 24 hours to complete an orbit because their path is so much longer.",
               "options": [
-                {"text": "Orbital speed decreases", "is_correct": true},
-                {"text": "Orbital speed increases", "is_correct": false},
-                {"text": "Orbital speed stays exactly constant", "is_correct": false},
-                {"text": "Orbital speed becomes zero", "is_correct": false}
+                {
+                  "text": "Orbital speed decreases",
+                  "is_correct": true
+                },
+                {
+                  "text": "Orbital speed increases",
+                  "is_correct": false
+                },
+                {
+                  "text": "Orbital speed stays exactly constant",
+                  "is_correct": false
+                },
+                {
+                  "text": "Orbital speed becomes zero",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -86,10 +158,22 @@
               "hint_text": "Escape velocity is derived by setting kinetic energy equal to the gravitational potential energy magnitude: ½mv² = GMm/R.",
               "explanation_text": "Setting ½mv_esc² = GMm/R and solving for v_esc gives v_esc = √(2GM/R). This is the minimum speed an object needs to completely escape a planet's gravitational pull without further propulsion, ignoring atmospheric drag.",
               "options": [
-                {"text": "v_esc = √(2GM/R)", "is_correct": true},
-                {"text": "v_esc = √(GM/R)", "is_correct": false},
-                {"text": "v_esc = 2GM/R", "is_correct": false},
-                {"text": "v_esc = √(GM/2R)", "is_correct": false}
+                {
+                  "text": "v_esc = √(2GM/R)",
+                  "is_correct": true
+                },
+                {
+                  "text": "v_esc = √(GM/R)",
+                  "is_correct": false
+                },
+                {
+                  "text": "v_esc = 2GM/R",
+                  "is_correct": false
+                },
+                {
+                  "text": "v_esc = √(GM/2R)",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -98,10 +182,22 @@
               "hint_text": "Compare √(2GM/R) with √(GM/R) - what factor differs between them?",
               "explanation_text": "Escape velocity = √2 × orbital velocity, at the same radius. This is because v_esc = √(2GM/R) = √2 × √(GM/R) = √2 × v_orbital. So an object needs to be moving about 41% faster than its circular orbital speed to break free of the planet's gravity entirely.",
               "options": [
-                {"text": "Escape velocity = √2 × orbital velocity", "is_correct": true},
-                {"text": "Escape velocity = 2 × orbital velocity", "is_correct": false},
-                {"text": "Escape velocity = orbital velocity ÷ 2", "is_correct": false},
-                {"text": "They are always equal", "is_correct": false}
+                {
+                  "text": "Escape velocity = √2 × orbital velocity",
+                  "is_correct": true
+                },
+                {
+                  "text": "Escape velocity = 2 × orbital velocity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Escape velocity = orbital velocity ÷ 2",
+                  "is_correct": false
+                },
+                {
+                  "text": "They are always equal",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -110,10 +206,22 @@
               "hint_text": "Think about the shape of the orbit - is it a perfect circle?",
               "explanation_text": "Kepler's First Law states that planets move in elliptical orbits, with the Sun located at one of the two foci of the ellipse - not at the center. This was a major departure from the earlier assumption of perfectly circular orbits, and it explains why a planet's distance from the Sun varies throughout its orbit.",
               "options": [
-                {"text": "Planets orbit in ellipses with the Sun at one focus", "is_correct": true},
-                {"text": "Planets orbit in perfect circles with the Sun at the center", "is_correct": false},
-                {"text": "Planets orbit in straight lines", "is_correct": false},
-                {"text": "All planets have identical orbital shapes", "is_correct": false}
+                {
+                  "text": "Planets orbit in ellipses with the Sun at one focus",
+                  "is_correct": true
+                },
+                {
+                  "text": "Planets orbit in perfect circles with the Sun at the center",
+                  "is_correct": false
+                },
+                {
+                  "text": "Planets orbit in straight lines",
+                  "is_correct": false
+                },
+                {
+                  "text": "All planets have identical orbital shapes",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -122,10 +230,22 @@
               "hint_text": "Think about when the planet is closest to the Sun (perihelion) versus farthest (aphelion).",
               "explanation_text": "Kepler's Second Law states that a line joining a planet to the Sun sweeps out equal areas in equal time intervals. Since the orbit is elliptical, this means the planet must move faster when it's closer to the Sun (perihelion) and slower when it's farther away (aphelion), to sweep out the same area in the same time.",
               "options": [
-                {"text": "A planet moves faster when closer to the Sun and slower when farther away", "is_correct": true},
-                {"text": "A planet moves at a constant speed throughout its orbit", "is_correct": false},
-                {"text": "A planet moves faster when farther from the Sun", "is_correct": false},
-                {"text": "A planet's speed has no relation to its distance from the Sun", "is_correct": false}
+                {
+                  "text": "A planet moves faster when closer to the Sun and slower when farther away",
+                  "is_correct": true
+                },
+                {
+                  "text": "A planet moves at a constant speed throughout its orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "A planet moves faster when farther from the Sun",
+                  "is_correct": false
+                },
+                {
+                  "text": "A planet's speed has no relation to its distance from the Sun",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -134,10 +254,22 @@
               "hint_text": "It's a proportionality involving T squared and r cubed.",
               "explanation_text": "Kepler's Third Law states that T² ∝ r³ - the square of a planet's orbital period is proportional to the cube of its average orbital radius. This means planets farther from the Sun take disproportionately longer to complete an orbit, not just because their path is longer, but because they also move more slowly (per Kepler's Second Law and the orbital velocity formula).",
               "options": [
-                {"text": "T² ∝ r³", "is_correct": true},
-                {"text": "T ∝ r", "is_correct": false},
-                {"text": "T³ ∝ r²", "is_correct": false},
-                {"text": "T² ∝ r", "is_correct": false}
+                {
+                  "text": "T² ∝ r³",
+                  "is_correct": true
+                },
+                {
+                  "text": "T ∝ r",
+                  "is_correct": false
+                },
+                {
+                  "text": "T³ ∝ r²",
+                  "is_correct": false
+                },
+                {
+                  "text": "T² ∝ r",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -146,10 +278,22 @@
               "hint_text": "T ∝ r^(3/2). Calculate 2^1.5.",
               "explanation_text": "From T² ∝ r³, we get T ∝ r^(3/2). Doubling r: new T / old T = 2^(3/2) ≈ 2.83. So the orbital period increases by a factor of about 2.83, not just 2 - a direct consequence of the planet also moving slower at the larger radius.",
               "options": [
-                {"text": "About 2.83 times longer", "is_correct": true},
-                {"text": "Exactly 2 times longer", "is_correct": false},
-                {"text": "About 4 times longer", "is_correct": false},
-                {"text": "The period stays the same", "is_correct": false}
+                {
+                  "text": "About 2.83 times longer",
+                  "is_correct": true
+                },
+                {
+                  "text": "Exactly 2 times longer",
+                  "is_correct": false
+                },
+                {
+                  "text": "About 4 times longer",
+                  "is_correct": false
+                },
+                {
+                  "text": "The period stays the same",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -158,10 +302,22 @@
               "hint_text": "Think about what 'orbiting' actually means - the station is constantly falling, just also moving forward fast enough to keep missing the Earth.",
               "explanation_text": "Both the ISS and the astronauts inside it are in continuous free-fall toward Earth, but moving forward fast enough that they perpetually 'miss' the Earth's surface - that's what an orbit is. Since the astronauts and the station fall at exactly the same rate, there's no relative force between them, which is what we perceive as weightlessness. Gravity hasn't disappeared; there's just no normal force pushing back against it.",
               "options": [
-                {"text": "Both the astronauts and station are in continuous free-fall together, so there's no relative force between them", "is_correct": true},
-                {"text": "There is no gravity at the ISS's altitude", "is_correct": false},
-                {"text": "The astronauts' mass becomes zero in orbit", "is_correct": false},
-                {"text": "The ISS blocks Earth's gravitational field", "is_correct": false}
+                {
+                  "text": "Both the astronauts and station are in continuous free-fall together, so there's no relative force between them",
+                  "is_correct": true
+                },
+                {
+                  "text": "There is no gravity at the ISS's altitude",
+                  "is_correct": false
+                },
+                {
+                  "text": "The astronauts' mass becomes zero in orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "The ISS blocks Earth's gravitational field",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -170,10 +326,22 @@
               "hint_text": "What must match between the satellite's motion and Earth's motion for the satellite to always stay above the same point on the ground?",
               "explanation_text": "A geostationary satellite must complete exactly one orbit in the same time Earth takes to complete one rotation (about 24 hours / 1 sidereal day), so that it stays fixed above the same point on Earth's surface as seen from the ground. Combined with Kepler's Third Law, this fixed period requirement is what determines the specific altitude (about 35,786 km) that all geostationary satellites must orbit at.",
               "options": [
-                {"text": "So it stays synchronized with Earth's own rotation and appears fixed over one location", "is_correct": true},
-                {"text": "Because 24 hours is the minimum time gravity allows for any orbit", "is_correct": false},
-                {"text": "Because all satellites, regardless of altitude, take exactly 24 hours", "is_correct": false},
-                {"text": "It's an arbitrary engineering choice with no physics reason", "is_correct": false}
+                {
+                  "text": "So it stays synchronized with Earth's own rotation and appears fixed over one location",
+                  "is_correct": true
+                },
+                {
+                  "text": "Because 24 hours is the minimum time gravity allows for any orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "Because all satellites, regardless of altitude, take exactly 24 hours",
+                  "is_correct": false
+                },
+                {
+                  "text": "It's an arbitrary engineering choice with no physics reason",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -182,13 +350,115 @@
               "hint_text": "It's negative, and inversely proportional to r (not r²) - this is different from the force formula.",
               "explanation_text": "U = -GMm/r. It's negative because gravity is an attractive force, and by convention, potential energy is taken to be zero at infinite separation - so it must be negative at any finite distance, becoming less negative (increasing) as the objects move farther apart, until it reaches zero at infinity.",
               "options": [
-                {"text": "U = -GMm/r", "is_correct": true},
-                {"text": "U = GMm/r²", "is_correct": false},
-                {"text": "U = GMm/r", "is_correct": false},
-                {"text": "U = -GMm/r²", "is_correct": false}
+                {
+                  "text": "U = -GMm/r",
+                  "is_correct": true
+                },
+                {
+                  "text": "U = GMm/r²",
+                  "is_correct": false
+                },
+                {
+                  "text": "U = GMm/r",
+                  "is_correct": false
+                },
+                {
+                  "text": "U = -GMm/r²",
+                  "is_correct": false
+                }
               ]
             }
-          ]
+          ],
+          "motivation_text": "Every time you use Google Maps, you're relying on GPS satellites - and every one of those satellites has to be placed at exactly the right height, moving at exactly the right speed, using the exact same gravitation formulas you're learning in Class 11 Physics. The same F = Gm1m2/r2 that explains why an apple falls also explains why the Moon doesn't fall into Earth, why the ISS never runs out of fuel just staying up there, and how engineers calculate the precise orbit for every satellite ever launched.",
+          "flashcards": [
+            {
+              "front": "What is Newton's Law of Universal Gravitation?",
+              "back": "F = G·m1·m2 / r² — every mass attracts every other mass, proportional to their masses and inversely proportional to the square of the distance between them."
+            },
+            {
+              "front": "What is the formula for a satellite's orbital velocity?",
+              "back": "v = √(GM/r) — derived by setting gravitational force equal to the centripetal force needed for circular motion."
+            },
+            {
+              "front": "What is escape velocity, and how does it relate to orbital velocity?",
+              "back": "v_esc = √(2GM/R) — exactly √2 times the orbital velocity at the same radius. It's the minimum speed to break free of a planet's gravity entirely."
+            },
+            {
+              "front": "What does Kepler's Third Law state?",
+              "back": "T² ∝ r³ — the square of a planet's orbital period is proportional to the cube of its orbital radius. Farther planets take disproportionately longer to orbit."
+            },
+            {
+              "front": "Why do astronauts on the ISS feel weightless?",
+              "back": "They and the station are both in continuous free-fall together, at the same rate - so there's no relative force between them, even though gravity is still acting on both."
+            }
+          ],
+          "curiosity_questions": [
+            "Why do astronauts float if Earth's gravity at ISS altitude is still almost as strong as on the ground?",
+            "How does a GPS satellite 'know' exactly where it is, down to a few meters?",
+            "Why doesn't the Moon ever crash into Earth, even after billions of years?",
+            "If Earth suddenly stopped orbiting the Sun, what would actually happen?",
+            "Could you, in principle, throw a ball fast enough to put it into orbit around Earth?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Newton's cannonball",
+              "text": "Isaac Newton imagined firing a cannonball horizontally from a very tall mountain. Fire it slowly, and it falls to the ground nearby. Fire it faster, and it lands farther away. Fire it fast enough, and something strange happens: the ball keeps falling toward Earth, but Earth's surface keeps curving away beneath it at the same rate. The ball never lands - it's now in orbit."
+            },
+            {
+              "title": "Step 2 - An orbit is just continuous falling",
+              "text": "This is the core insight: a satellite (or the Moon, or the ISS) isn't 'defying' gravity - it's constantly falling toward the planet, but moving forward fast enough to keep missing it. That's exactly what weightlessness is: astronauts are falling at the same rate as their spacecraft, so there's no force pushing them against a wall or floor."
+            },
+            {
+              "title": "Step 3 - Push harder, and you can leave entirely",
+              "text": "If you fire Newton's cannonball even faster - past a specific threshold called escape velocity - the ball's path is no longer a closed loop around the planet at all. It breaks free of the planet's gravity and never comes back. This is exactly how spacecraft leave Earth for the Moon or Mars."
+            },
+            {
+              "title": "Step 4 - Kepler's laws refine the shape",
+              "text": "Newton's cannonball explains why orbits happen at all. Kepler's three laws (elliptical paths, equal areas in equal times, and T² ∝ r³) describe the precise shape and timing of real orbits - both were later shown to be two sides of the same physics."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 260\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"480\" height=\"260\" fill=\"#0b1020\"/>\n<circle cx=\"240\" cy=\"150\" r=\"55\" fill=\"#2b6cb0\"/>\n<text x=\"215\" y=\"155\" font-size=\"12\" fill=\"#e8e8e8\">Earth</text>\n<circle cx=\"240\" cy=\"95\" r=\"4\" fill=\"#f5c542\"/>\n<text x=\"205\" y=\"80\" font-size=\"11\" fill=\"#9aa0a6\">Cannon</text>\n<path d=\"M 240 95 Q 270 130 250 175\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/>\n<text x=\"255\" y=\"185\" font-size=\"10\" fill=\"#f87171\">too slow - falls back</text>\n<path d=\"M 240 95 Q 340 110 240 205 Q 160 110 240 95\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"2\"/>\n<text x=\"330\" y=\"115\" font-size=\"10\" fill=\"#4ade80\">just right - stable orbit</text>\n<path d=\"M 240 95 Q 420 60 460 20\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"2\"/>\n<text x=\"360\" y=\"45\" font-size=\"10\" fill=\"#7dd3fc\">too fast - escapes forever</text>\n<text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">Newton's cannonball: same idea, three different launch speeds</text>\n</svg>",
+          "gallery_images": [
+            {
+              "url": "https://images-assets.nasa.gov/image/iss040e090540/iss040e090540~orig.jpg",
+              "caption": "The International Space Station, in continuous orbit - literally always falling toward Earth, always moving fast enough to miss it.",
+              "credit": "Credit: NASA"
+            }
+          ],
+          "space_mission_title": "The International Space Station (ISS)",
+          "space_mission_text": "The ISS is the most direct, everyday proof of everything in this topic. It orbits at roughly 400 km altitude, moving at about 7.66 km/s - almost exactly what v = √(GM/r) predicts at that height. It completes a full orbit of Earth every ~90 minutes, meaning astronauts aboard see a sunrise or sunset about every 45 minutes. It has been continuously crewed since November 2000.",
+          "space_mission_url": "https://www.nasa.gov/international-space-station/",
+          "mission_fun_fact": "The ISS travels at roughly 7.66 km/s - fast enough to cross India in well under two minutes.",
+          "references": [
+            {
+              "title": "NCERT Class 11 Physics - Chapter 8: Gravitation",
+              "url": "https://ncert.nic.in/textbook.php?keph1=8-15",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Kepler's Laws of Planetary Motion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+              "category": "External"
+            },
+            {
+              "title": "NASA - International Space Station",
+              "url": "https://www.nasa.gov/international-space-station/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Basics of Spaceflight (orbital mechanics)",
+              "url": "https://science.nasa.gov/learn/basics-of-space-flight/",
+              "category": "External"
+            },
+            {
+              "title": "Spot the Station - track the ISS live from your location",
+              "url": "https://spotthestation.nasa.gov/",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "A satellite is moved from a lower orbit to a much higher orbit around Earth. Without doing any calculation - does its orbital speed increase or decrease?",
+          "challenge_answer_text": "Its orbital speed decreases.",
+          "challenge_reasoning_text": "From v = √(GM/r), orbital speed is inversely related to orbital radius - as r gets larger, v gets smaller. This might feel backwards if you're picturing a racetrack, but it's why low-orbit satellites like the ISS (400 km, ~7.66 km/s) move much faster than geostationary satellites (35,786 km, ~3.1 km/s), even though the geostationary satellite's path is far longer."
         }
       ]
     }

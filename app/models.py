@@ -1,3 +1,4 @@
+import json
 from datetime import datetime
 from flask_login import UserMixin
 from werkzeug.security import generate_password_hash, check_password_hash
@@ -53,10 +54,65 @@ class Topic(db.Model):
     class_level = db.Column(db.String(10), nullable=False)  # '11' or '12'
     description = db.Column(db.Text, nullable=True)
 
+    # --- Rich learning content (added for the "modernized" learning flow) ---
+    motivation_text = db.Column(db.Text, nullable=True)        # 🌟 "Why should I learn this?"
+    curiosity_hook = db.Column(db.Text, nullable=True)          # legacy single-hook field (kept, unused by new UI)
+    curiosity_questions_json = db.Column(db.Text, nullable=True)  # 🤔 JSON list of open reflection questions
+    concept_explanation_json = db.Column(db.Text, nullable=True)  # 📖 JSON list of [{"title":..., "text":...}] narrative steps
+    topic_diagram_svg = db.Column(db.Text, nullable=True)       # 📊 topic-level overview diagram
+    gallery_images_json = db.Column(db.Text, nullable=True)     # 🖼 JSON list of [{"url":..., "caption":..., "credit":...}]
+    references_json = db.Column(db.Text, nullable=True)         # 📚 JSON list of [{"title":..., "url":..., "category":...}]
+    space_mission_title = db.Column(db.String(200), nullable=True)   # 🚀 e.g. "Gaia Mission"
+    space_mission_text = db.Column(db.Text, nullable=True)
+    space_mission_url = db.Column(db.String(500), nullable=True)
+    mission_fun_fact = db.Column(db.Text, nullable=True)
+    challenge_question_text = db.Column(db.Text, nullable=True)  # 🎯 reasoning question (not MCQ)
+    challenge_answer_text = db.Column(db.Text, nullable=True)
+    challenge_reasoning_text = db.Column(db.Text, nullable=True)
+
     questions = db.relationship("Question", backref="topic", lazy=True)
+    flashcards = db.relationship(
+        "FlashCard", backref="topic", lazy=True, order_by="FlashCard.order_index",
+        cascade="all, delete-orphan",
+    )
+
+    def _parse_json(self, field_value):
+        if not field_value:
+            return []
+        try:
+            return json.loads(field_value)
+        except (json.JSONDecodeError, TypeError):
+            return []
+
+    def get_references(self):
+        return self._parse_json(self.references_json)
+
+    def get_curiosity_questions(self):
+        return self._parse_json(self.curiosity_questions_json)
+
+    def get_concept_explanation_steps(self):
+        return self._parse_json(self.concept_explanation_json)
+
+    def get_gallery_images(self):
+        return self._parse_json(self.gallery_images_json)
 
     def __repr__(self):
         return f"<Topic {self.name}>"
+
+
+class FlashCard(db.Model):
+    """Simple front/back recall card for quick revision - shown before
+    the graded MCQ quiz, not scored."""
+    __tablename__ = "flashcards"
+
+    id = db.Column(db.Integer, primary_key=True)
+    topic_id = db.Column(db.Integer, db.ForeignKey("topics.id"), nullable=False)
+    front_text = db.Column(db.Text, nullable=False)
+    back_text = db.Column(db.Text, nullable=False)
+    order_index = db.Column(db.Integer, default=0)
+
+    def __repr__(self):
+        return f"<FlashCard {self.id}: {self.front_text[:30]}>"
 
 
 class Question(db.Model):
@@ -68,6 +124,13 @@ class Question(db.Model):
     difficulty = db.Column(db.String(20), default="medium")  # easy / medium / hard
     hint_text = db.Column(db.Text, nullable=True)
     explanation_text = db.Column(db.Text, nullable=True)  # detailed problem-solving panel content
+
+    # --- Rich learning content ---
+    diagram_svg = db.Column(db.Text, nullable=True)         # 📊 inline SVG diagram, shown with explanation
+    image_url = db.Column(db.String(500), nullable=True)    # 🖼 real-world space image (NASA/Wikimedia etc.)
+    image_caption = db.Column(db.String(300), nullable=True)
+    image_credit = db.Column(db.String(200), nullable=True)  # attribution - required for NASA/most sources
+    is_challenge = db.Column(db.Boolean, default=False)      # 🎯 marks this as a bonus/harder challenge question
 
     options = db.relationship(
         "Option", backref="question", lazy=True, cascade="all, delete-orphan"

@@ -18,7 +18,7 @@ import os
 from sqlalchemy.exc import IntegrityError
 
 from app import db
-from app.models import Subject, Topic, Question, Option, User
+from app.models import Subject, Topic, Question, Option, User, FlashCard
 
 SEED_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "seed_data")
 SEED_FILES = [
@@ -69,18 +69,55 @@ def load_seed_file(filepath):
         for topic_data in subject_data["topics"]:
             topic = Topic.query.filter_by(subject_id=subject.id, name=topic_data["name"]).first()
 
+            def topic_kwargs(td):
+                return dict(
+                    description=td.get("description", ""),
+                    motivation_text=td.get("motivation_text"),
+                    curiosity_questions_json=(
+                        json.dumps(td["curiosity_questions"]) if td.get("curiosity_questions") else None
+                    ),
+                    concept_explanation_json=(
+                        json.dumps(td["concept_explanation"]) if td.get("concept_explanation") else None
+                    ),
+                    topic_diagram_svg=td.get("topic_diagram_svg"),
+                    gallery_images_json=(
+                        json.dumps(td["gallery_images"]) if td.get("gallery_images") else None
+                    ),
+                    references_json=(
+                        json.dumps(td["references"]) if td.get("references") else None
+                    ),
+                    space_mission_title=td.get("space_mission_title"),
+                    space_mission_text=td.get("space_mission_text"),
+                    space_mission_url=td.get("space_mission_url"),
+                    mission_fun_fact=td.get("mission_fun_fact"),
+                    challenge_question_text=td.get("challenge_question_text"),
+                    challenge_answer_text=td.get("challenge_answer_text"),
+                    challenge_reasoning_text=td.get("challenge_reasoning_text"),
+                )
+
             if topic:
                 Question.query.filter_by(topic_id=topic.id).delete()
+                FlashCard.query.filter_by(topic_id=topic.id).delete()
                 db.session.flush()
+                for key, value in topic_kwargs(topic_data).items():
+                    setattr(topic, key, value)
             else:
                 topic = Topic(
                     subject_id=subject.id,
                     name=topic_data["name"],
                     class_level=topic_data["class_level"],
-                    description=topic_data.get("description", ""),
+                    **topic_kwargs(topic_data),
                 )
                 db.session.add(topic)
                 db.session.flush()
+
+            for i, fc_data in enumerate(topic_data.get("flashcards", [])):
+                db.session.add(FlashCard(
+                    topic_id=topic.id,
+                    front_text=fc_data["front"],
+                    back_text=fc_data["back"],
+                    order_index=i,
+                ))
 
             for q_data in topic_data["questions"]:
                 question = Question(
@@ -89,6 +126,11 @@ def load_seed_file(filepath):
                     difficulty=q_data.get("difficulty", "medium"),
                     hint_text=q_data.get("hint_text", ""),
                     explanation_text=q_data.get("explanation_text", ""),
+                    diagram_svg=q_data.get("diagram_svg"),
+                    image_url=q_data.get("image_url"),
+                    image_caption=q_data.get("image_caption"),
+                    image_credit=q_data.get("image_credit"),
+                    is_challenge=q_data.get("is_challenge", False),
                 )
                 db.session.add(question)
                 db.session.flush()

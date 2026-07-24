@@ -14,10 +14,22 @@
               "hint_text": "Think about how a nearby object appears to shift position against a distant background when you view it from two different spots.",
               "explanation_text": "Stellar parallax is the apparent shift in a nearby star's position against the background of much more distant stars, when observed from two different points in Earth's orbit. This apparent shift is purely geometric - it happens because we are viewing the star from a different angle, not because the star itself moved.",
               "options": [
-                {"text": "The apparent shift in a star's position due to Earth's changing viewpoint in orbit", "is_correct": true},
-                {"text": "The actual physical movement of a star through space", "is_correct": false},
-                {"text": "The twinkling of a star caused by Earth's atmosphere", "is_correct": false},
-                {"text": "The change in a star's brightness over a year", "is_correct": false}
+                {
+                  "text": "The apparent shift in a star's position due to Earth's changing viewpoint in orbit",
+                  "is_correct": true
+                },
+                {
+                  "text": "The actual physical movement of a star through space",
+                  "is_correct": false
+                },
+                {
+                  "text": "The twinkling of a star caused by Earth's atmosphere",
+                  "is_correct": false
+                },
+                {
+                  "text": "The change in a star's brightness over a year",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -26,10 +38,22 @@
               "hint_text": "What's a convenient, well-known distance we already have available in the Solar System?",
               "explanation_text": "Astronomers use the radius of Earth's orbit around the Sun - 1 Astronomical Unit (AU), about 150 million km - as the baseline. By observing a star 6 months apart, Earth has moved to the opposite side of its orbit, giving the maximum possible baseline of 2 AU, which is then used to construct the parallax triangle.",
               "options": [
-                {"text": "1 Astronomical Unit (Earth-Sun distance)", "is_correct": true},
-                {"text": "The diameter of the Earth", "is_correct": false},
-                {"text": "The distance to the Moon", "is_correct": false},
-                {"text": "1 light year", "is_correct": false}
+                {
+                  "text": "1 Astronomical Unit (Earth-Sun distance)",
+                  "is_correct": true
+                },
+                {
+                  "text": "The diameter of the Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "The distance to the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "1 light year",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -38,10 +62,22 @@
               "hint_text": "Where is Earth in its orbit 6 months later, compared to today?",
               "explanation_text": "Six months apart, Earth is on exactly the opposite side of its orbit around the Sun, giving the maximum possible separation between the two observation points (2 AU apart). A larger baseline produces a larger, more easily measurable parallax angle.",
               "options": [
-                {"text": "Because Earth is then on the opposite side of the Sun, maximizing the baseline", "is_correct": true},
-                {"text": "Because stars are only visible in certain seasons", "is_correct": false},
-                {"text": "Because it takes 6 months for starlight to reach Earth", "is_correct": false},
-                {"text": "Because telescopes need 6 months to recalibrate", "is_correct": false}
+                {
+                  "text": "Because Earth is then on the opposite side of the Sun, maximizing the baseline",
+                  "is_correct": true
+                },
+                {
+                  "text": "Because stars are only visible in certain seasons",
+                  "is_correct": false
+                },
+                {
+                  "text": "Because it takes 6 months for starlight to reach Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Because telescopes need 6 months to recalibrate",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -50,11 +86,24 @@
               "hint_text": "For very small angles, sin(p) ≈ tan(p) ≈ p (in radians). Which side is 1 AU and which is the distance?",
               "explanation_text": "In the right triangle, 1 AU is the side opposite the parallax angle p, and d (distance to the star) is the long adjacent side. So tan(p) = 1 AU / d. Since p is extremely small (a fraction of an arcsecond), we use the small-angle approximation tan(p) ≈ p (in radians), giving d ≈ 1 AU / p.",
               "options": [
-                {"text": "tan(p) ≈ p (radians) = 1 AU / d", "is_correct": true},
-                {"text": "sin(d) = p / 1 AU", "is_correct": false},
-                {"text": "cos(p) = d / 1 AU", "is_correct": false},
-                {"text": "p = d × 1 AU", "is_correct": false}
-              ]
+                {
+                  "text": "tan(p) ≈ p (radians) = 1 AU / d",
+                  "is_correct": true
+                },
+                {
+                  "text": "sin(d) = p / 1 AU",
+                  "is_correct": false
+                },
+                {
+                  "text": "cos(p) = d / 1 AU",
+                  "is_correct": false
+                },
+                {
+                  "text": "p = d × 1 AU",
+                  "is_correct": false
+                }
+              ],
+              "diagram_svg": "<svg viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"420\" height=\"260\" fill=\"#0b1020\"/>\n<circle cx=\"60\" cy=\"40\" r=\"9\" fill=\"#f5c542\"/>\n<text x=\"20\" y=\"24\" font-size=\"14\" fill=\"#e8e8e8\">Star</text>\n<circle cx=\"60\" cy=\"220\" r=\"15\" fill=\"#ffb703\"/>\n<text x=\"20\" y=\"248\" font-size=\"14\" fill=\"#e8e8e8\">Sun</text>\n<circle cx=\"280\" cy=\"220\" r=\"8\" fill=\"#4a90d9\"/>\n<text x=\"260\" y=\"248\" font-size=\"14\" fill=\"#e8e8e8\">Earth</text>\n<line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"40\" stroke=\"#e8e8e8\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"220\" x2=\"280\" y2=\"220\" stroke=\"#e8e8e8\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"40\" x2=\"280\" y2=\"220\" stroke=\"#9aa0a6\" stroke-width=\"2\" stroke-dasharray=\"5,5\"/>\n<rect x=\"60\" y=\"203\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"#e8e8e8\"/>\n<text x=\"150\" y=\"213\" font-size=\"13\" fill=\"#7dd3fc\">1 AU</text>\n<text x=\"30\" y=\"130\" font-size=\"13\" fill=\"#7dd3fc\">d (distance to star)</text>\n<path d=\"M 60 65 A 26 26 0 0 1 82 84\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/>\n<text x=\"88\" y=\"78\" font-size=\"14\" fill=\"#f87171\">p</text>\n<text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">(Not to scale - angle p is hugely exaggerated here for clarity)</text>\n</svg>"
             },
             {
               "question_text": "What does the 'small-angle approximation' state, and why is it valid for stellar parallax?",
@@ -62,10 +111,22 @@
               "hint_text": "Stellar parallax angles are always less than 1 arcsecond - how small is that in radians?",
               "explanation_text": "The small-angle approximation states that for very small angles (in radians), sin(θ) ≈ tan(θ) ≈ θ. Even the nearest star has a parallax angle under 1 arcsecond, which is about 0.0000048 radians - so tiny that the approximation introduces virtually no error, letting us treat the curved arc as a straight line.",
               "options": [
-                {"text": "For very small angles (in radians), sin(θ) ≈ tan(θ) ≈ θ", "is_correct": true},
-                {"text": "For very large angles, sin(θ) = tan(θ) = 90°", "is_correct": false},
-                {"text": "All angles in astronomy can be treated as exactly 0", "is_correct": false},
-                {"text": "Small angles have no measurable trigonometric value", "is_correct": false}
+                {
+                  "text": "For very small angles (in radians), sin(θ) ≈ tan(θ) ≈ θ",
+                  "is_correct": true
+                },
+                {
+                  "text": "For very large angles, sin(θ) = tan(θ) = 90°",
+                  "is_correct": false
+                },
+                {
+                  "text": "All angles in astronomy can be treated as exactly 0",
+                  "is_correct": false
+                },
+                {
+                  "text": "Small angles have no measurable trigonometric value",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -74,10 +135,22 @@
               "hint_text": "The word 'parsec' is a contraction of two words related to this definition - 'parallax' and what unit?",
               "explanation_text": "A parsec (parallax-second) is defined as the distance at which 1 AU subtends an angle of exactly 1 arcsecond. This convenient definition means the formula relating distance and parallax becomes very simple: d (in parsecs) = 1 / p (in arcseconds).",
               "options": [
-                {"text": "1 arcsecond", "is_correct": true},
-                {"text": "1 degree", "is_correct": false},
-                {"text": "1 arcminute", "is_correct": false},
-                {"text": "1 radian", "is_correct": false}
+                {
+                  "text": "1 arcsecond",
+                  "is_correct": true
+                },
+                {
+                  "text": "1 degree",
+                  "is_correct": false
+                },
+                {
+                  "text": "1 arcminute",
+                  "is_correct": false
+                },
+                {
+                  "text": "1 radian",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -86,10 +159,22 @@
               "hint_text": "Use d (parsecs) = 1 / p (arcseconds).",
               "explanation_text": "Using d = 1/p: d = 1 / 0.5 = 2 parsecs. This simple inverse relationship is why the parsec unit was defined the way it was - it turns a trigonometric calculation into basic arithmetic.",
               "options": [
-                {"text": "2 parsecs", "is_correct": true},
-                {"text": "0.5 parsecs", "is_correct": false},
-                {"text": "5 parsecs", "is_correct": false},
-                {"text": "1 parsec", "is_correct": false}
+                {
+                  "text": "2 parsecs",
+                  "is_correct": true
+                },
+                {
+                  "text": "0.5 parsecs",
+                  "is_correct": false
+                },
+                {
+                  "text": "5 parsecs",
+                  "is_correct": false
+                },
+                {
+                  "text": "1 parsec",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -98,10 +183,22 @@
               "hint_text": "This conversion factor comes from combining the AU-to-km distance with the definition of 1 arcsecond in radians.",
               "explanation_text": "1 parsec ≈ 3.26 light-years ≈ 3.086 × 10^13 km. This is derived from the geometry: 1 AU divided by the radian-measure of 1 arcsecond (1/206265 radians) gives the distance in AU, which converts to about 3.26 light-years.",
               "options": [
-                {"text": "3.26 light-years", "is_correct": true},
-                {"text": "1 light-year exactly", "is_correct": false},
-                {"text": "10 light-years", "is_correct": false},
-                {"text": "100 light-years", "is_correct": false}
+                {
+                  "text": "3.26 light-years",
+                  "is_correct": true
+                },
+                {
+                  "text": "1 light-year exactly",
+                  "is_correct": false
+                },
+                {
+                  "text": "10 light-years",
+                  "is_correct": false
+                },
+                {
+                  "text": "100 light-years",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -110,10 +207,22 @@
               "hint_text": "Think about d = 1/p. If d gets larger, what must happen to p?",
               "explanation_text": "Parallax angle and distance are inversely related (d = 1/p). As distance increases, the parallax angle decreases - the star appears to shift by a smaller and smaller amount. This is exactly why parallax only works for relatively nearby stars: beyond a few hundred parsecs, the angle becomes too tiny to measure accurately even with modern telescopes.",
               "options": [
-                {"text": "It decreases", "is_correct": true},
-                {"text": "It increases", "is_correct": false},
-                {"text": "It stays exactly the same", "is_correct": false},
-                {"text": "It becomes negative", "is_correct": false}
+                {
+                  "text": "It decreases",
+                  "is_correct": true
+                },
+                {
+                  "text": "It increases",
+                  "is_correct": false
+                },
+                {
+                  "text": "It stays exactly the same",
+                  "is_correct": false
+                },
+                {
+                  "text": "It becomes negative",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -122,11 +231,26 @@
               "hint_text": "d (parsecs) = 1 / p (arcseconds). Divide 1 by 0.768.",
               "explanation_text": "d = 1 / 0.768 ≈ 1.3 parsecs, which is about 4.24 light-years. Even for the closest star to our Sun, the parallax angle is under 1 arcsecond - which shows just how vast interstellar distances really are, and why this trigonometric method needs extremely precise angle measurement.",
               "options": [
-                {"text": "About 1.3 parsecs (≈ 4.24 light-years)", "is_correct": true},
-                {"text": "About 0.768 parsecs", "is_correct": false},
-                {"text": "About 13 parsecs", "is_correct": false},
-                {"text": "About 100 parsecs", "is_correct": false}
-              ]
+                {
+                  "text": "About 1.3 parsecs (≈ 4.24 light-years)",
+                  "is_correct": true
+                },
+                {
+                  "text": "About 0.768 parsecs",
+                  "is_correct": false
+                },
+                {
+                  "text": "About 13 parsecs",
+                  "is_correct": false
+                },
+                {
+                  "text": "About 100 parsecs",
+                  "is_correct": false
+                }
+              ],
+              "image_url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/11/STScI-01EVT3JKAAG784PXXCNK95JD4E.tif/jcr:content/renditions/604x592.jpg",
+              "image_caption": "Proxima Centauri, our closest stellar neighbor, imaged by the Hubble Space Telescope.",
+              "image_credit": "Credit: NASA and ESA"
             },
             {
               "question_text": "1 radian is approximately equal to how many arcseconds? (This conversion is key to deriving the parsec.)",
@@ -134,10 +258,22 @@
               "hint_text": "First convert 1 radian to degrees (≈57.3°), then convert degrees to arcseconds (1° = 3600 arcsec).",
               "explanation_text": "1 radian ≈ 57.3° and since 1° = 3600 arcseconds, 1 radian ≈ 57.3 × 3600 ≈ 206,265 arcseconds. This large number is why 1 AU (a relatively small distance) subtending just 1 arcsecond corresponds to a huge real distance - about 206,265 AU, which is defined as 1 parsec.",
               "options": [
-                {"text": "≈ 206,265 arcseconds", "is_correct": true},
-                {"text": "≈ 3,600 arcseconds", "is_correct": false},
-                {"text": "≈ 60 arcseconds", "is_correct": false},
-                {"text": "≈ 1,000,000 arcseconds", "is_correct": false}
+                {
+                  "text": "≈ 206,265 arcseconds",
+                  "is_correct": true
+                },
+                {
+                  "text": "≈ 3,600 arcseconds",
+                  "is_correct": false
+                },
+                {
+                  "text": "≈ 60 arcseconds",
+                  "is_correct": false
+                },
+                {
+                  "text": "≈ 1,000,000 arcseconds",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -146,10 +282,22 @@
               "hint_text": "Think about the physical limits of how precisely a telescope can measure an angle.",
               "explanation_text": "Beyond a few hundred parsecs, the parallax angle becomes smaller than what even the most precise telescopes and instruments can reliably measure (a tiny fraction of an arcsecond). At that point, atmospheric distortion and instrument precision limits make the angle impossible to distinguish from measurement error, so astronomers switch to other distance-measurement methods (like standard candles).",
               "options": [
-                {"text": "The parallax angle becomes too small to measure precisely with current instruments", "is_correct": true},
-                {"text": "Distant stars don't move relative to Earth", "is_correct": false},
-                {"text": "Distant stars are too bright to observe accurately", "is_correct": false},
-                {"text": "The 1 AU baseline only works for stars within our Solar System", "is_correct": false}
+                {
+                  "text": "The parallax angle becomes too small to measure precisely with current instruments",
+                  "is_correct": true
+                },
+                {
+                  "text": "Distant stars don't move relative to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Distant stars are too bright to observe accurately",
+                  "is_correct": false
+                },
+                {
+                  "text": "The 1 AU baseline only works for stars within our Solar System",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -158,10 +306,22 @@
               "hint_text": "1 degree = 60 arcminutes, and 1 arcminute = 60 arcseconds.",
               "explanation_text": "Since 1 degree = 60 arcminutes and 1 arcminute = 60 arcseconds, 1 degree = 3600 arcseconds. So 1 arcsecond = 1/3600 of a degree - an extremely small angle, which is why measuring stellar parallax requires very precise instruments.",
               "options": [
-                {"text": "1/3600 of a degree", "is_correct": true},
-                {"text": "1/60 of a degree", "is_correct": false},
-                {"text": "1/100 of a degree", "is_correct": false},
-                {"text": "1/1000 of a degree", "is_correct": false}
+                {
+                  "text": "1/3600 of a degree",
+                  "is_correct": true
+                },
+                {
+                  "text": "1/60 of a degree",
+                  "is_correct": false
+                },
+                {
+                  "text": "1/100 of a degree",
+                  "is_correct": false
+                },
+                {
+                  "text": "1/1000 of a degree",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -170,11 +330,24 @@
               "hint_text": "The parsec formula requires the angle in arcseconds, not degrees.",
               "explanation_text": "You must convert the angle from degrees to arcseconds by multiplying by 3600 (since 1° = 3600 arcsec). Here, 0.0001389° × 3600 ≈ 0.5 arcseconds, which would then give a distance of 1/0.5 = 2 parsecs. Mixing up units is one of the most common errors students make in this calculation.",
               "options": [
-                {"text": "Convert the angle from degrees to arcseconds (multiply by 3600)", "is_correct": true},
-                {"text": "Convert the angle from degrees to AU directly", "is_correct": false},
-                {"text": "Nothing - the formula works with degrees directly", "is_correct": false},
-                {"text": "Divide the angle by the speed of light", "is_correct": false}
-              ]
+                {
+                  "text": "Convert the angle from degrees to arcseconds (multiply by 3600)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Convert the angle from degrees to AU directly",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nothing - the formula works with degrees directly",
+                  "is_correct": false
+                },
+                {
+                  "text": "Divide the angle by the speed of light",
+                  "is_correct": false
+                }
+              ],
+              "is_challenge": true
             },
             {
               "question_text": "Which of these best summarizes why trigonometry (not just algebra) is essential to the parallax distance method?",
@@ -182,13 +355,126 @@
               "hint_text": "What physical shape does the Earth-Sun-star setup form, and what tool do we use to solve that shape?",
               "explanation_text": "The Earth, Sun, and star form a right-angled triangle, and trigonometric ratios (specifically the tangent function, simplified via the small-angle approximation) are what let us relate the measurable angle to the unknown distance. Without trigonometry, there'd be no mathematical bridge between 'the star appears to shift by this many arcseconds' and 'the star is this many kilometers away'.",
               "options": [
-                {"text": "It relates the measurable angle to the unknown distance via a right-triangle relationship", "is_correct": true},
-                {"text": "It helps calculate the star's temperature", "is_correct": false},
-                {"text": "It is only used for naming the parsec unit, not for any real calculation", "is_correct": false},
-                {"text": "It converts the star's brightness into distance directly", "is_correct": false}
+                {
+                  "text": "It relates the measurable angle to the unknown distance via a right-triangle relationship",
+                  "is_correct": true
+                },
+                {
+                  "text": "It helps calculate the star's temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "It is only used for naming the parsec unit, not for any real calculation",
+                  "is_correct": false
+                },
+                {
+                  "text": "It converts the star's brightness into distance directly",
+                  "is_correct": false
+                }
               ]
             }
-          ]
+          ],
+          "motivation_text": "Have you ever wondered how astronomers know Sirius is about 8.6 light-years away, when nobody has ever traveled there? The answer begins with the same right-triangle trigonometry you already use in Class 11 - sine, cosine, tangent - just applied to the biggest triangle imaginable, with one side stretching across Earth's entire orbit. This method, called stellar parallax, has been used by astronomers for more than 180 years.",
+          "curiosity_hook": "Did you know? It took over 200 years after the invention of the telescope before anyone could measure a single stellar parallax. The angles involved are so small that measuring one is like standing in Kanpur and trying to measure the width of a coin held up in Delhi. The first successful measurement wasn't made until 1838 - by Friedrich Bessel, for a star called 61 Cygni.",
+          "references": [
+            {
+              "title": "NCERT Class 11 Mathematics - Trigonometric Functions",
+              "url": "https://ncert.nic.in/textbook.php?kemh1=3-15",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NCERT Class 11 Physics - Motion in a Plane (angles and vectors)",
+              "url": "https://ncert.nic.in/textbook.php?keph1=4-15",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Stellar Parallax - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Stellar_parallax",
+              "category": "External"
+            },
+            {
+              "title": "ESA Gaia Mission - Overview",
+              "url": "https://sci.esa.int/web/gaia",
+              "category": "External"
+            },
+            {
+              "title": "ESA Gaia Image Gallery (browse more mission images)",
+              "url": "https://www.esa.int/ESA_Multimedia/Missions/Gaia/(result_type)/images",
+              "category": "External"
+            },
+            {
+              "title": "NASA Imagine the Universe",
+              "url": "https://imagine.gsfc.nasa.gov/",
+              "category": "External"
+            },
+            {
+              "title": "MIT Blossoms: The Parallax Activity",
+              "url": "https://web.mit.edu/blossoms/videos/lessons/parallax_activity_measuring_distances_nearby_stars",
+              "category": "External"
+            }
+          ],
+          "space_mission_title": "ESA's Gaia Mission",
+          "space_mission_text": "Gaia was a European Space Agency spacecraft launched in 2013 specifically to measure parallax at a scale no human could do by hand. It measured the precise positions and parallax angles of about 1.8 billion stars, creating the most detailed 3D map of our galaxy ever made. Gaia ended its science observations in January 2025 after 11 years in space, but astronomers are still releasing and analyzing its data today - the same tan(p) = 1AU/d formula from this topic, just automated a billion times over.",
+          "space_mission_url": "https://sci.esa.int/web/gaia",
+          "flashcards": [
+            {
+              "front": "Which branch of Mathematics helps astronomers measure distances to nearby stars?",
+              "back": "Trigonometry. Using the parallax angle and a simple right-triangle relationship, astronomers calculate stellar distances."
+            },
+            {
+              "front": "What is Stellar Parallax?",
+              "back": "The apparent shift in the position of a nearby star when Earth moves from one side of its orbit to the other."
+            },
+            {
+              "front": "Why do nearby stars appear to shift but very distant stars don't (noticeably)?",
+              "back": "Nearby stars subtend a measurable parallax angle, while very distant stars have parallax angles too tiny to detect."
+            },
+            {
+              "front": "Which spacecraft measured stellar parallax at massive scale?",
+              "back": "The European Space Agency's Gaia mission - it measured parallax for about 1.8 billion stars."
+            },
+            {
+              "front": "Which mathematical concept is directly used in parallax calculations?",
+              "back": "Right-angle trigonometry (the tangent ratio) combined with the small-angle approximation."
+            }
+          ],
+          "curiosity_questions": [
+            "How can scientists measure the distance to a star without ever traveling there?",
+            "Why does your thumb appear to shift when you close one eye, then the other?",
+            "If Earth didn't orbit the Sun, could astronomers measure stellar parallax at all?",
+            "Why are nearby stars easier to measure this way than distant galaxies?",
+            "Could a smartphone camera, in principle, measure a parallax angle?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - A tree by the road",
+              "text": "Imagine standing beside a road. A nearby tree appears to shift against the distant mountains as you walk past. The tree hasn't actually moved - your viewing angle changed. This apparent motion is called parallax."
+            },
+            {
+              "title": "Step 2 - The same thing happens in space",
+              "text": "Six months apart, Earth is on opposite sides of its orbit around the Sun. From these two positions, nearby stars appear to shift slightly against the much more distant background stars - exactly like the tree against the mountains."
+            },
+            {
+              "title": "Step 3 - Trigonometry finds the distance",
+              "text": "Astronomers measure this tiny angle, then use the tangent relationship (tan(p) ≈ p = 1 AU / d) to calculate the distance. No spacecraft needs to travel there - only mathematics."
+            },
+            {
+              "title": "Step 4 - Why distance has a limit",
+              "text": "The farther away a star is, the smaller its parallax angle becomes. That's exactly why extremely distant stars and galaxies have parallax angles too small to ever measure this way - astronomers need other methods for those."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"480\" height=\"220\" fill=\"#0b1020\"/>\n<text x=\"200\" y=\"24\" font-size=\"13\" fill=\"#9aa0a6\">Nearby Star</text>\n<polygon points=\"240,35 246,50 262,50 249,60 254,75 240,65 226,75 231,60 218,50 234,50\" fill=\"#f5c542\"/>\n<line x1=\"240\" y1=\"60\" x2=\"90\" y2=\"150\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<line x1=\"240\" y1=\"60\" x2=\"390\" y2=\"150\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<circle cx=\"90\" cy=\"150\" r=\"9\" fill=\"#4a90d9\"/>\n<text x=\"55\" y=\"178\" font-size=\"13\" fill=\"#e8e8e8\">Earth (January)</text>\n<circle cx=\"240\" cy=\"150\" r=\"16\" fill=\"#ffb703\"/>\n<text x=\"222\" y=\"178\" font-size=\"13\" fill=\"#e8e8e8\">Sun</text>\n<circle cx=\"390\" cy=\"150\" r=\"9\" fill=\"#4a90d9\"/>\n<text x=\"345\" y=\"178\" font-size=\"13\" fill=\"#e8e8e8\">Earth (July)</text>\n<line x1=\"90\" y1=\"150\" x2=\"390\" y2=\"150\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/>\n<text x=\"180\" y=\"205\" font-size=\"12\" fill=\"#e8e8e8\">Earth's orbit around the Sun (baseline = 2 AU)</text>\n<text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">The star appears at slightly different positions when viewed from Earth (Jan) vs Earth (Jul). This apparent shift is the parallax angle.</text>\n</svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2013/11/STScI-01EVT3JKAAG784PXXCNK95JD4E.tif/jcr:content/renditions/604x592.jpg",
+              "caption": "Proxima Centauri, our closest stellar neighbor - the kind of nearby star whose parallax is large enough to measure.",
+              "credit": "Credit: NASA and ESA"
+            }
+          ],
+          "mission_fun_fact": "Gaia measured stellar positions with a precision often compared to measuring the thickness of a human hair from about 2,000 km away.",
+          "challenge_question_text": "Suppose one nearby star has a measured parallax angle exactly twice as large as another star's. Without doing any calculation - which star is closer to Earth?",
+          "challenge_answer_text": "The star with the larger parallax angle is closer.",
+          "challenge_reasoning_text": "Nearby objects show a larger apparent shift than distant objects - just like a nearby tree appears to move more than distant mountains when you change your position. Since distance and parallax angle are inversely related (d = 1/p), a bigger angle always means a smaller distance, with no calculation needed to know which star wins that comparison."
         }
       ]
     }

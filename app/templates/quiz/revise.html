@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Quick Revision - {{ topic.name }}{% endblock %}
+{% block content %}
+<h3 class="mb-1">📚 Quick Revision</h3>
+<p class="text-muted mb-4">{{ topic.name }} &middot; tap each card to reveal the answer</p>
+
+<div class="row">
+    {% for card in topic.flashcards %}
+    <div class="col-md-6 mb-3">
+        <details class="card shadow-sm h-100">
+            <summary class="card-body" style="cursor: pointer; list-style: none;">
+                <div class="text-muted small mb-1">Card {{ loop.index }}</div>
+                <div class="fw-semibold">{{ card.front_text }}</div>
+            </summary>
+            <div class="card-body border-top bg-light">
+                {{ card.back_text }}
+            </div>
+        </details>
+    </div>
+    {% else %}
+    <p class="text-muted">No revision cards for this topic yet.</p>
+    {% endfor %}
+</div>
+
+<div class="text-center mt-3">
+    <a href="{{ url_for('quiz.start_quiz', topic_id=topic.id) }}" class="btn btn-success btn-lg">📝 Ready — Start MCQ Quiz →</a>
+</div>
+{% endblock %}

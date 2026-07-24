@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block title %}{{ topic.name }}{% endblock %}
+{% block content %}
+<h3 class="mb-1">{{ topic.name }}</h3>
+<p class="text-muted mb-4">Class {{ topic.class_level }}{% if topic.description %} &middot; {{ topic.description }}{% endif %}</p>
+
+{% if topic.motivation_text %}
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h5 class="card-title">🌟 Why should I learn this?</h5>
+        <p class="card-text mb-0">{{ topic.motivation_text }}</p>
+    </div>
+</div>
+{% endif %}
+
+{% set steps = topic.get_concept_explanation_steps() %}
+{% if steps %}
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h5 class="card-title mb-3">📖 Understand the Concept</h5>
+        {% for step in steps %}
+        <div class="mb-2 {% if not loop.last %}pb-2 border-bottom{% endif %}">
+            <strong>{{ step.title }}</strong>
+            <p class="mb-0">{{ step.text }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+
+{% set curiosities = topic.get_curiosity_questions() %}
+{% if curiosities %}
+<div class="alert alert-info mb-3">
+    <strong>🤔 Curiosity Corner - think about these before you start:</strong>
+    <ul class="mb-0 mt-2">
+        {% for q in curiosities %}
+        <li>{{ q }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
+
+{% if topic.topic_diagram_svg %}
+<div class="card shadow-sm mb-3">
+    <div class="card-body text-center">
+        <h5 class="card-title">📊 Diagram</h5>
+        {{ topic.topic_diagram_svg|safe }}
+    </div>
+</div>
+{% endif %}
+
+{% set images = topic.get_gallery_images() %}
+{% if images %}
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h5 class="card-title mb-3">🖼 Real-World Connection</h5>
+        <div class="row">
+            {% for img in images %}
+            <div class="col-md-6 text-center mb-3">
+                <img src="{{ img.url }}" alt="{{ img.caption }}" class="img-fluid rounded mb-2" style="max-height: 260px;">
+                <p class="small text-muted mb-0">{{ img.caption }}</p>
+                <p class="small text-muted">{{ img.credit }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endif %}
+
+{% if topic.space_mission_title %}
+<div class="card shadow-sm mb-3 border-primary">
+    <div class="card-body">
+        <h5 class="card-title">🚀 Real Mission: {{ topic.space_mission_title }}</h5>
+        <p class="card-text">{{ topic.space_mission_text }}</p>
+        {% if topic.mission_fun_fact %}
+        <p class="fst-italic small">✨ Fun fact: {{ topic.mission_fun_fact }}</p>
+        {% endif %}
+        {% if topic.space_mission_url %}
+        <a href="{{ topic.space_mission_url }}" target="_blank" rel="noopener" class="small">Learn more about this mission →</a>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+
+{% set refs = topic.get_references() %}
+{% if refs %}
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h5 class="card-title">📚 Trusted References</h5>
+        {% set ncert_refs = refs|selectattr("category", "equalto", "NCERT Textbook")|list %}
+        {% set other_refs = refs|rejectattr("category", "equalto", "NCERT Textbook")|list %}
+        {% if ncert_refs %}
+        <div class="small text-muted mb-1">From your NCERT textbook:</div>
+        <ul>
+            {% for ref in ncert_refs %}
+            <li><a href="{{ ref.url }}" target="_blank" rel="noopener">{{ ref.title }}</a></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if other_refs %}
+        <div class="small text-muted mb-1">Explore further:</div>
+        <ul class="mb-0">
+            {% for ref in other_refs %}
+            <li><a href="{{ ref.url }}" target="_blank" rel="noopener">{{ ref.title }}</a></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+
+{% if topic.challenge_question_text %}
+<div class="card shadow-sm mb-4 border-danger">
+    <div class="card-body">
+        <h5 class="card-title">🎯 Challenge Question</h5>
+        <p class="card-text">{{ topic.challenge_question_text }}</p>
+        <details>
+            <summary class="btn btn-sm btn-outline-danger">Think first, then reveal the answer</summary>
+            <div class="mt-3">
+                <p class="mb-1"><strong>Answer:</strong> {{ topic.challenge_answer_text }}</p>
+                <p class="mb-0 text-muted">{{ topic.challenge_reasoning_text }}</p>
+            </div>
+        </details>
+    </div>
+</div>
+{% endif %}
+
+<div class="text-center">
+    {% if topic.flashcards %}
+    <a href="{{ url_for('quiz.revise', topic_id=topic.id) }}" class="btn btn-outline-primary btn-lg me-2">📚 Quick Revision (Flashcards)</a>
+    {% endif %}
+    <a href="{{ url_for('quiz.start_quiz', topic_id=topic.id) }}" class="btn btn-success btn-lg">📝 Start MCQ Quiz →</a>
+</div>
+{% endblock %}
