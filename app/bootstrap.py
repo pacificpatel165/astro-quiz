@@ -29,15 +29,24 @@ SEED_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__
 # planned-but-not-yet-written files (astronomy_general.json,
 # astronomy_blackholes.json, ...) are added to this list only once authored.
 SEED_FILES = [
+    "astronomy_current_affairs.json",
     "astronomy_solar_system.json",
     "astronomy_life_cycle_of_stars.json",
     "astronomy_black_holes.json",
     "astronomy_exoplanets.json",
+    "astronomy_big_bang.json",
+    "astronomy_space_history.json",
     "astronomy_chemistry_atomic_structure.json",
     "astronomy_chemistry_periodic_table.json",
+    "astronomy_chemistry_bonding.json",
+    "astronomy_chemistry_solutions.json",
+    "astronomy_chemistry_electrochemistry.json",
+    "astronomy_chemistry_biomolecules.json",
     "astronomy_maths_trigonometry.json",
     "astronomy_maths_conic_sections.json",
     "astronomy_maths_vectors.json",
+    "astronomy_maths_calculus.json",
+    "astronomy_maths_differential_equations.json",
     "astronomy_physics_gravitational.json",
     "astronomy_physics_thermal_radiation.json",
     "astronomy_physics_rotational_motion.json",   
@@ -46,7 +55,8 @@ SEED_FILES = [
     "astronomy_physics_optics.json",
     "astronomy_physics_rocket_propulsion.json",
     "astronomy_physics_nuclear.json", 
-    "astronomy_current_affairs.json",
+    "astronomy_physics_variable_stars.json",
+    "astronomy_physics_earth_magnetic_field.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even

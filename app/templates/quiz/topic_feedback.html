@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Feedback - {{ topic.name }}{% endblock %}
+{% block content %}
+<h3 class="mb-1">💬 Feedback</h3>
+<p class="text-muted mb-4">{{ topic.name }} &middot; {{ topic.subject.name }}</p>
+
+<div class="card shadow-sm" style="max-width: 640px;">
+    <div class="card-body">
+        <p class="mb-3">
+            Anything confusing, incorrect, or worth improving about this topic overall?
+            This is for general feedback - if it's about one specific question, use the
+            "Ask a Question" button on that question instead, so the admin knows exactly
+            which one you mean.
+        </p>
+        <form method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <textarea name="message" class="form-control mb-3" rows="5" placeholder="Type your feedback here..." required autofocus></textarea>
+            <div class="d-flex justify-content-between">
+                <a href="{{ url_for('quiz.topic_intro', topic_id=topic.id) }}" class="btn btn-outline-secondary">← Back to Topic</a>
+                <button type="submit" class="btn btn-primary">Send to Admin</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

@@ -4,7 +4,7 @@ from flask import Blueprint, render_template, redirect, url_for, flash, request,
 from flask_login import login_required, current_user
 
 from app import db
-from app.models import Subject, Topic, Question, Option, QuizAttempt, AttemptAnswer
+from app.models import Subject, Topic, Question, Option, QuizAttempt, AttemptAnswer, QuestionFeedback, TopicFeedback
 
 quiz_bp = Blueprint("quiz", __name__, url_prefix="/quiz")
 
@@ -172,3 +172,54 @@ def results(attempt_id):
     session.pop(_session_key(attempt_id), None)
 
     return render_template("quiz/results.html", attempt=attempt)
+
+
+@quiz_bp.route("/question/<int:question_id>/feedback", methods=["POST"])
+@login_required
+def submit_question_feedback(question_id):
+    """Student submits a question/feedback about a specific MCQ. Deliberately
+    independent of quiz session state (only needs question_id) so it can
+    never break due to an expired session."""
+    question = Question.query.get_or_404(question_id)
+    message = request.form.get("message", "").strip()
+
+    if not message:
+        flash("Please enter a message before submitting.", "warning")
+    else:
+        feedback = QuestionFeedback(
+            student_id=current_user.id,
+            question_id=question_id,
+            message=message,
+        )
+        db.session.add(feedback)
+        db.session.commit()
+        flash("Thanks! Your question has been sent to the admin.", "success")
+
+    next_url = request.form.get("next") or url_for("quiz.choose_topic")
+    return redirect(next_url)
+
+
+@quiz_bp.route("/topic/<int:topic_id>/feedback", methods=["GET", "POST"])
+@login_required
+def topic_feedback_form(topic_id):
+    """A dedicated page (not an inline collapse) for general feedback about
+    a topic - anything not tied to one specific question. Being a real page
+    means the form is always immediately visible, no scrolling required."""
+    topic = Topic.query.get_or_404(topic_id)
+
+    if request.method == "POST":
+        message = request.form.get("message", "").strip()
+        if not message:
+            flash("Please enter a message before submitting.", "warning")
+        else:
+            feedback = TopicFeedback(
+                student_id=current_user.id,
+                topic_id=topic_id,
+                message=message,
+            )
+            db.session.add(feedback)
+            db.session.commit()
+            flash("Thanks! Your feedback has been sent to the admin.", "success")
+            return redirect(url_for("quiz.topic_intro", topic_id=topic_id))
+
+    return render_template("quiz/topic_feedback.html", topic=topic)

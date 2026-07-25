@@ -1,9 +1,9 @@
 from functools import wraps
-from flask import Blueprint, render_template, redirect, url_for, flash
+from flask import Blueprint, render_template, redirect, url_for, flash, abort
 from flask_login import login_required, current_user
 
 from app import db
-from app.models import User
+from app.models import User, QuestionFeedback, TopicFeedback
 from app.admin.forms import CreateStudentForm
 from app.progress.service import get_progress_summary
 
@@ -25,7 +25,11 @@ def admin_required(f):
 @admin_required
 def dashboard():
     students = User.query.filter_by(role="student").order_by(User.created_at.desc()).all()
-    return render_template("admin/dashboard.html", students=students)
+    unresolved_feedback_count = (
+        QuestionFeedback.query.filter_by(is_resolved=False).count()
+        + TopicFeedback.query.filter_by(is_resolved=False).count()
+    )
+    return render_template("admin/dashboard.html", students=students, unresolved_feedback_count=unresolved_feedback_count)
 
 
 @admin_bp.route("/students/new", methods=["GET", "POST"])
@@ -62,3 +66,61 @@ def student_progress(student_id):
     student = User.query.filter_by(id=student_id, role="student").first_or_404()
     summary = get_progress_summary(student.id)
     return render_template("progress/dashboard.html", summary=summary, student=student, admin_view=True)
+
+
+@admin_bp.route("/feedback")
+@login_required
+@admin_required
+def feedback_inbox():
+    """Merges both feedback types (per-question and topic-level) into one
+    combined, consistently-shaped inbox, sorted newest first. Each item
+    always carries a topic for context; question-type items additionally
+    carry the exact question text, so admin always knows exactly where
+    feedback came from."""
+    combined = []
+
+    for fb in QuestionFeedback.query.all():
+        combined.append({
+            "id": fb.id,
+            "type": "question",
+            "student": fb.student,
+            "topic": fb.question.topic,
+            "question_text": fb.question.question_text,
+            "message": fb.message,
+            "created_at": fb.created_at,
+            "is_resolved": fb.is_resolved,
+        })
+
+    for fb in TopicFeedback.query.all():
+        combined.append({
+            "id": fb.id,
+            "type": "topic",
+            "student": fb.student,
+            "topic": fb.topic,
+            "question_text": None,
+            "message": fb.message,
+            "created_at": fb.created_at,
+            "is_resolved": fb.is_resolved,
+        })
+
+    unresolved = sorted((c for c in combined if not c["is_resolved"]), key=lambda c: c["created_at"], reverse=True)
+    resolved = sorted((c for c in combined if c["is_resolved"]), key=lambda c: c["created_at"], reverse=True)[:50]
+
+    return render_template("admin/feedback.html", unresolved=unresolved, resolved=resolved)
+
+
+@admin_bp.route("/feedback/<feedback_type>/<int:feedback_id>/resolve", methods=["POST"])
+@login_required
+@admin_required
+def resolve_feedback(feedback_type, feedback_id):
+    if feedback_type == "question":
+        feedback = QuestionFeedback.query.get_or_404(feedback_id)
+    elif feedback_type == "topic":
+        feedback = TopicFeedback.query.get_or_404(feedback_id)
+    else:
+        abort(404)
+
+    feedback.is_resolved = True
+    db.session.commit()
+    flash("Marked as resolved.", "success")
+    return redirect(url_for("admin.feedback_inbox"))

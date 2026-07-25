@@ -130,5 +130,6 @@
     <a href="{{ url_for('quiz.revise', topic_id=topic.id) }}" class="btn btn-outline-primary btn-lg me-2">📚 Quick Revision (Flashcards)</a>
     {% endif %}
     <a href="{{ url_for('quiz.start_quiz', topic_id=topic.id) }}" class="btn btn-success btn-lg">📝 Start MCQ Quiz →</a>
+    <a href="{{ url_for('quiz.topic_feedback_form', topic_id=topic.id) }}" class="btn btn-outline-secondary btn-lg">💬 Feedback</a>
 </div>
 {% endblock %}

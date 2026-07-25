@@ -1,19 +1,20 @@
 # Astro Quiz 🔭
 
-A free-hosted flashcard/quiz web app for CBSE Class 11 & 12 students to learn **Astronomy concepts** by connecting them to Maths and Physics they already know — e.g. Trigonometry → measuring stellar distances, Gravitation → satellite orbits.
+A free-hosted learning platform for CBSE Class 11 & 12 students, teaching Astronomy by connecting it directly to the Mathematics, Physics, and Chemistry they're already studying — plus a periodically-refreshed "what's happening in space right now" section.
 
 ---
 
-## 1. What's built so far
+## 1. What's built
 
 | Area | Status |
 |---|---|
 | Admin/student auth, admin creates students | ✅ |
-| Astronomy question bank (2 topics, 30 MCQs total) | ✅ |
-| Flashcard-style MCQ quiz engine (shuffled options, hints, explanations) | ✅ |
-| Student progress dashboard (per-topic accuracy, weak-topic flagging) + admin view of any student | ✅ |
-| Docker + Render + Neon deployment | ✅ |
-| Rich "Learning Journey" per topic (motivation, concept walkthrough, curiosity, revision flashcards, diagrams, real images, real missions, references, reasoning challenge) | ✅ (2 topics fully built as templates) |
+| 28 fully-authored topics across 4 subjects (see catalog below) | ✅ |
+| Rich "Learning Journey" per topic (motivation, concept walkthrough, curiosity, flashcards, diagram, real image, real mission, references, reasoning challenge) | ✅ |
+| MCQ quiz engine (shuffled options, hints, explanations) | ✅ |
+| Student progress dashboard + admin view of any student | ✅ |
+| Two-way-ish feedback: students flag specific questions or general topic issues; admin sees a merged inbox | ✅ |
+| Docker + Render + Neon deployment, with a safe way to push new content without wiping production | ✅ |
 
 ---
 
@@ -22,42 +23,38 @@ A free-hosted flashcard/quiz web app for CBSE Class 11 & 12 students to learn **
 ```
 ┌──────────────────────────────────────────────────────────┐
 │  BROWSER (student/admin)                                 │
-│  Server-rendered HTML (Jinja2 + Bootstrap 5), no JS       │
-│  framework - every page is a full page load               │
-└───────────────────────┬────────────────────────────────────┘
-                         │ HTTPS
+│  Server-rendered HTML (Jinja2 + Bootstrap 5), no JS      │
+│  framework - every page is a full page load              │
+└───────────────────────┬──────────────────────────────────┘
+                        │ HTTPS
 ┌───────────────────────▼────────────────────────────────────┐
-│  RENDER.COM (free Web Service)                              │
+│  RENDER.COM (free Web Service)                             │
 │  ┌────────────────────────────────────────────────────┐    │
-│  │ Docker container (see Dockerfile)                    │    │
-│  │   Gunicorn (2 workers, binds to $PORT)                │    │
-│  │     → Flask app (app/__init__.py: create_app())       │    │
-│  │        - runs db.create_all() on every startup        │    │
-│  │        - runs bootstrap.py (auto admin + auto seed)   │    │
-│  │        controlled by env vars, on every startup       │    │
+│  │ Docker container (see Dockerfile)                  │    │
+│  │   Gunicorn (1 worker - see section 10 on why)      │    │
+│  │     → Flask app (app/__init__.py: create_app())    │    │
+│  │        - runs db.create_all() on every startup     │    │
+│  │        - runs bootstrap.py (auto admin + auto seed │    │
+│  │          + new-topic loading), env-var controlled  │    │
 │  └────────────────────────────────────────────────────┘    │
 └───────────────────────┬────────────────────────────────────┘
-                         │ SQL over TLS (psycopg2)
+                        │ SQL over TLS (psycopg2)
 ┌───────────────────────▼────────────────────────────────────┐
-│  NEON.TECH (free, persistent PostgreSQL - separate host)    │
-│  users | subjects | topics | flashcards | questions |       │
-│  options | quiz_attempts | attempt_answers                   │
+│  NEON.TECH (free, persistent PostgreSQL - separate host)   │
+│  users | subjects | topics | flashcards | questions |      │
+│  options | quiz_attempts | attempt_answers |               │
+│  question_feedback | topic_feedback                        │
 └────────────────────────────────────────────────────────────┘
 ```
 
-**Why this shape:**
-- **No separate frontend/API split.** Flask renders HTML directly (Jinja2 templates). We deliberately chose this over a React+API split — see the "Design decisions" section below for why.
-- **Docker exists for portability, not orchestration.** One container, no Kubernetes — a small class-project app doesn't need it. See `Dockerfile`.
-- **Database is a separate always-on service (Neon), not bundled with the web app.** Render's free tier doesn't guarantee persistent local disk across deploys, so SQLite (used locally) is swapped for Postgres in production via the `DATABASE_URL` env var — same codebase, different connection string (see `config.py`).
+**Why this shape** (recap of decisions made early and never revisited): server-rendered Flask over a React+API split, since the project's priority was content quality, not frontend architecture. Docker for portability, not orchestration — one container, no Kubernetes. Database as a separate always-on service (Neon), since Render's free tier doesn't guarantee persistent local disk.
 
 ---
 
 ## 3. The "Learning Journey" — student-facing design flow
 
-This is the actual page-by-page flow a student experiences, and it's the best mental model for the whole app:
-
 ```
-/quiz/topics                    Choose a subject/topic
+/quiz/topics                    Choose a Subject (dropdown) -> Choose a Topic (dropdown)
         │
         ▼
 /quiz/intro/<topic_id>          🌟 Motivation
@@ -69,74 +66,61 @@ This is the actual page-by-page flow a student experiences, and it's the best me
                                  📚 References (NCERT + external)
                                  🎯 Challenge question (reasoning, "think first, then reveal")
         │
-        ├──────────────► /quiz/revise/<topic_id>   📚 Optional flashcard deck (front/back, ungraded)
+        ├──► /quiz/revise/<topic_id>        📚 Optional flashcard deck (colorful flip cards, ungraded)
+        │
+        ├──► /quiz/topic/<topic_id>/feedback  💬 General feedback about this topic (dedicated page)
         │
         ▼
-/quiz/start/<topic_id>          Creates a QuizAttempt, picks 15-20 random questions
+/quiz/start/<topic_id>          Creates a QuizAttempt, picks up to 20 random questions
         │
         ▼
 /quiz/attempt/<id>/question/<n> 📝 One MCQ at a time - shuffled options, optional hint,
-                                 then correct/incorrect + explanation panel + diagram/image
-                                 if that specific question has one, then "Next"
+                                 💬 "Ask a Question" about this specific question (inline)
+                                 then correct/incorrect + explanation + diagram/image if present
         │
         ▼
 /quiz/attempt/<id>/results      Final score, accuracy %, retry or pick another topic
 ```
 
-The **admin-facing flow** is much simpler:
+**Admin-facing flow:**
 ```
-/login → /admin/dashboard → "+ Create Student" (admin.create_student)
-                           → "View Progress" per student (admin.student_progress,
-                              reuses the exact same dashboard template/logic as
-                              the student's own /progress/ page)
+/login → /admin/dashboard → "+ Create Student"
+                           → "View Progress" per student (reuses the student's own dashboard logic)
+                           → "💬 Student Feedback" (badge shows unresolved count)
+                                → merged inbox: per-question + general feedback, newest first,
+                                  "Mark Resolved" moves an item out of the unresolved list
 ```
 
 ---
 
-## 4. Code flow — where to start reading, and where it ends
-
-Think in three layers; a request always flows top → down:
+## 4. Code flow — where to start reading
 
 ```
-run.py                    START HERE. Just calls create_app() and starts Gunicorn/Flask dev server.
+run.py                    START HERE. Calls create_app(), starts Gunicorn/Flask dev server.
    │
    ▼
-app/__init__.py           The "app factory". Wires db, login_manager, csrf, registers all
-   │                      4 blueprints, runs db.create_all(), then runs app/bootstrap.py's
-   │                      auto-admin/auto-seed logic (env-var controlled, idempotent).
+app/__init__.py           App factory. Wires db/login/csrf, registers 4 blueprints, runs
+   │                      db.create_all(), then bootstrap.py's startup sequence (section 10).
    ▼
-app/models.py             The DB schema. Read this early - every blueprint depends on it.
-   │                      (See section 5 for the full entity relationship picture.)
+app/models.py             The DB schema (section 5). Read early - everything depends on it.
    ▼
-app/bootstrap.py          Shared logic used by BOTH production auto-start AND local dev
-   │                      scripts: creates an admin from env vars if configured, and loads
-   │                      seed_data/*.json into the DB (used by seed_data/load_seed_data.py
-   │                      for local dev, and automatically on first prod startup).
+app/bootstrap.py          Shared logic: auto-admin creation, auto-seeding, base-subject
+   │                      creation, and the SEED_NEW_FILES mechanism for pushing new
+   │                      content to production without wiping anything.
    ▼
-app/<blueprint>/routes.py Where actual request-handling logic lives, per feature area:
-   │                        - app/auth/routes.py     → login/logout
-   │                        - app/admin/routes.py    → dashboard, create student, view any
-   │                                                     student's progress
-   │                        - app/quiz/routes.py     → topic_intro, revise, start_quiz,
-   │                                                     show_question, results
-   │                        - app/progress/routes.py → student's own progress dashboard
-   │                                                     (thin wrapper around progress/service.py)
+app/<blueprint>/routes.py Per-feature request handling:
+   │                        - auth/routes.py      → login/logout
+   │                        - admin/routes.py     → dashboard, create student, student
+   │                                                  progress, feedback inbox
+   │                        - quiz/routes.py      → topic_intro, revise, start_quiz,
+   │                                                  show_question, results,
+   │                                                  submit_question_feedback,
+   │                                                  topic_feedback_form
+   │                        - progress/routes.py  → student's own progress (thin wrapper
+   │                                                  around progress/service.py)
    ▼
-app/progress/service.py   Shared calculation logic (accuracy %, weak-topic flagging, attempt
-   │                      history) - written once, used by both the student's own view and
-   │                      the admin's view of any student, so the numbers can never diverge.
-   ▼
-app/<blueprint>/forms.py  WTForms field definitions (login, create-student forms only -
-   │                      the quiz MCQ form is plain HTML, not a WTForms object)
-   ▼
-app/templates/**/*.html   END HERE. Actual HTML rendered to the browser. All extend
-                           templates/base.html for shared nav/layout.
+app/templates/**/*.html   END HERE. All extend templates/base.html.
 ```
-
-**Practical way to trace any one feature** (e.g. "how does the quiz score get calculated?"):
-1. `app/templates/quiz/flashcard.html` — the MCQ form the browser shows
-2. `app/quiz/routes.py`'s `show_question()` — validates the POST, looks up the selected `Option`, checks `.is_correct`, creates an `AttemptAnswer`, increments `attempt.score`
-3. `app/models.py`'s `QuizAttempt.accuracy_pct` — the property that turns raw score into a percentage, used everywhere (results page, progress dashboard)
 
 ---
 
@@ -144,173 +128,167 @@ app/templates/**/*.html   END HERE. Actual HTML rendered to the browser. All ext
 
 ```
 User (admin or student)
-  └─< QuizAttempt (one student, many attempts)
-        └─< AttemptAnswer (one attempt, many answers - one per question)
-               ├──> Question   (which question was answered)
-               └──> Option     (which option was selected)
+  ├─< QuizAttempt ─< AttemptAnswer ──> Question, Option
+  ├─< QuestionFeedback ──> Question    (feedback about one specific MCQ)
+  └─< TopicFeedback ──> Topic          (general feedback about a whole topic)
 
-Subject ("Astronomy")
-  └─< Topic ("Trigonometry & Stellar Distances", "Gravitation & Orbital Mechanics")
-        │     Rich content lives here: motivation_text, curiosity_questions_json,
+Subject (Mathematics / Physics / Chemistry / Astronomy)
+  └─< Topic
+        │     Rich content: motivation_text, curiosity_questions_json,
         │     concept_explanation_json, topic_diagram_svg, gallery_images_json,
         │     references_json, space_mission_*, challenge_question_*
         │
         ├─< FlashCard        (front/back revision cards, ungraded)
         │
-        └─< Question          (the graded MCQ bank)
+        └─< Question
               │     Per-question extras: hint_text, explanation_text, diagram_svg,
               │     image_url/caption/credit, is_challenge
               │
               └─< Option       (4 per question, exactly 1 is_correct)
 ```
 
-JSON-list-shaped fields (`curiosity_questions_json`, `concept_explanation_json`,
-`gallery_images_json`, `references_json`) are stored as `TEXT` columns containing
-serialized JSON, with helper methods on the `Topic` model
-(`get_curiosity_questions()`, `get_references()`, etc.) that parse them safely.
-This avoids extra join tables for content that's always read as a whole list,
-never queried individually.
+`*_json` fields are `TEXT` columns holding serialized JSON lists, parsed via helper methods on `Topic` (`get_curiosity_questions()`, `get_references()`, etc.) — avoids extra join tables for content that's always read as a whole list.
+
+`QuestionFeedback` and `TopicFeedback` are deliberately separate, simple tables — one-directional (student → admin), no threading. The admin inbox route merges both into one normalized, sorted list for display (see `admin/routes.py`'s `feedback_inbox()`).
 
 ---
 
-## 6. Project Structure
+## 6. The full topic catalog (28 topics)
+
+| Subject | Topics |
+|---|---|
+| **Mathematics** (5) | Trigonometry & Stellar Distances · Conic Sections & Planetary Orbits · Vectors & Navigating in 3D Space · Calculus & the Expanding Universe · Differential Equations & Orbital Mechanics |
+| **Physics** (10) | Gravitation & Orbital Mechanics · Thermal Radiation & Classifying Stars · Rotational Motion & Angular Momentum in Space · Waves, Doppler Effect & the Expanding Universe · Units & Measurements · Optics & How Telescopes Work · Rocket Propulsion & Newton's Third Law · Nuclear Physics & How Stars Shine · Variable Stars & Pulsars · Earth's Magnetic Field & Auroras |
+| **Chemistry** (6) | Atomic Structure & Reading a Star's Spectrum · The Periodic Table Written in the Stars · Chemical Bonding & Interstellar Molecules · Solutions: Oceans on Icy Moons · Electrochemistry: Batteries for Mars Rovers · Biomolecules & Origins of Life in Space |
+| **Astronomy** (7) | The Solar System · Life Cycle of Stars · Black Holes & Exotic Objects · Exoplanets & the Search for Life · The Big Bang & Cosmology · History of Space Exploration · **Astronomy Current Affairs** (see section 7) |
+
+Every topic (except Current Affairs) is evergreen — tied to a fixed syllabus concept, never expected to go stale. Content-authoring approach for every one of them: research real NASA/ESA sources first, verify every image URL actually resolves before using it, verify every real-world fact (missions, dates, records) via search rather than training-data memory, then write 15 MCQs + full rich content, then run an automated integrity check (every topic has exactly 5 flashcards, 5 curiosity questions, 4 concept steps, and every question has exactly 4 options with exactly 1 correct) before ever shipping it.
+
+---
+
+## 7. The one topic that's different on purpose: Astronomy Current Affairs
+
+Unlike the other 27 topics, this one covers live, moving events (e.g. a specific space mission launch, a telescope's first light, an upcoming eclipse) and is refreshed periodically rather than being permanent. Design decisions specific to this topic:
+
+- **The topic name never changes** (`"Astronomy Current Affairs"`, no date in the name) — a quarterly refresh just replaces its content via the normal seeding pipeline, it doesn't create a new topic each time.
+- **Honesty over false permanence.** Its `description` field states plainly when it was last updated, and the content itself teaches *why* that matters and how to verify currency — the lesson isn't just the space news, it's modeling how to treat time-sensitive information.
+- **Refreshing it is real work, not a toggle.** Each refresh means redoing the same research-and-verify process as building a new topic — check current NASA news, verify facts and image URLs are still live, don't rely on memory.
+
+---
+
+## 8. The feedback system
+
+Two independent, simple, one-directional (student → admin) channels:
+
+- **Per-question feedback** (`QuestionFeedback`) — an "💬 Ask a Question" button inline on each MCQ, for issues specific to that exact question. Submission is deliberately independent of quiz session state (only needs the question ID), so it can never break due to an expired session.
+- **General topic feedback** (`TopicFeedback`) — a `💬 Feedback` button on the topic intro page, linking to a **dedicated page** (not an inline collapsible section — that was tried first and discarded because the collapsed form could open below the fold with no scroll-into-view, making it easy to miss).
+
+Admin sees both merged into one inbox (`/admin/feedback`), newest-first, each tagged "Specific question" or "General feedback", with an unresolved-count badge on the dashboard. No threading, no reply-to-student capability, no real-time notification (admin just checks the page) — deliberately scoped this way; see section 10's note on why two-way messaging is a materially bigger feature than this.
+
+---
+
+## 9. Project Structure
 
 ```
 astro-quiz/
 ├── app/
-│   ├── __init__.py            App factory - wires everything together
-│   ├── models.py               All DB tables (see section 5)
-│   ├── bootstrap.py             Shared admin-creation + seeding logic
-│   ├── auth/                    Login/logout
-│   │   ├── routes.py
-│   │   └── forms.py
-│   ├── admin/                    Admin dashboard, create student, view student progress
-│   │   ├── routes.py
-│   │   └── forms.py
-│   ├── quiz/                     Topic intro, revision deck, MCQ quiz engine, results
-│   │   └── routes.py
-│   ├── progress/                  Student's own progress dashboard
-│   │   ├── routes.py
-│   │   └── service.py              Shared calculation logic (used by admin view too)
+│   ├── __init__.py            App factory
+│   ├── models.py              All DB tables (section 5)
+│   ├── bootstrap.py           Admin creation, seeding, SEED_NEW_FILES mechanism
+│   ├── auth/                  Login/logout
+│   ├── admin/                 Dashboard, create student, student progress, feedback inbox
+│   ├── quiz/                  Topic intro, revision, MCQ engine, both feedback flows
+│   ├── progress/              Student's own progress dashboard
 │   ├── templates/
-│   │   ├── base.html                Shared layout, navbar, Bootstrap
-│   │   ├── auth/login.html
-│   │   ├── admin/dashboard.html, create_student.html
-│   │   ├── progress/dashboard.html   (used for both student's own view AND admin's view)
+│   │   ├── base.html
+│   │   ├── auth/, admin/ (incl. feedback.html), progress/
 │   │   └── quiz/
-│   │       ├── choose_topic.html      Subject/topic list
-│   │       ├── topic_intro.html        The "Learning Journey" page (section 3)
-│   │       ├── revise.html              Front/back flashcard deck
-│   │       ├── flashcard.html           The graded MCQ, one question at a time
-│   │       └── results.html             Final score page
-│   └── static/                    (currently empty - Bootstrap loaded via CDN)
+│   │       ├── choose_topic.html      Subject dropdown -> Topic dropdown
+│   │       ├── topic_intro.html       The Learning Journey page
+│   │       ├── topic_feedback.html    Dedicated general-feedback page
+│   │       ├── revise.html            Colorful flip-card flashcard deck
+│   │       ├── flashcard.html         MCQ, one question at a time, incl. per-question feedback
+│   │       └── results.html
+│   └── static/                    (empty - Bootstrap loaded via CDN)
 ├── seed_data/
-│   ├── astronomy_trigonometry.json  Topic 1: 15 MCQs + full rich content
-│   ├── astronomy_gravitation.json   Topic 2: 15 MCQs + full rich content
-│   └── load_seed_data.py             LOCAL DEV ONLY - force-reloads seed JSON into DB.
-│                                      (Production seeding happens automatically via
-│                                      bootstrap.py + AUTO_SEED=true, see section 8.)
-├── config.py                      Reads SECRET_KEY, DATABASE_URL from env;
-│                                    defaults to local SQLite if DATABASE_URL unset
-├── run.py                          Entry point (dev server / what Gunicorn imports)
-├── create_admin.py                  Interactive local admin creation
-├── create_admin_from_env.py          Non-interactive admin creation (env vars)
-├── Dockerfile                        Production container definition
-├── .dockerignore
-├── render.yaml                       Render Blueprint (one-click deploy config)
-├── DEPLOYMENT.md                      Full Neon + Render deployment walkthrough
-├── pyproject.toml / uv.lock           Dependencies, managed by uv (not pip)
-└── .env.example                       Template for local secrets
+│   ├── astronomy_<subject>_<topic>.json    One file per school-subject-connected topic
+│   ├── astronomy_<theme>.json              One file per general-astronomy topic
+│   └── load_seed_data.py                   LOCAL DEV ONLY - force-reloads all seed JSON
+├── config.py, run.py, create_admin.py, create_admin_from_env.py
+├── Dockerfile, .dockerignore, render.yaml, DEPLOYMENT.md
+└── pyproject.toml / uv.lock                Dependencies, managed by uv
 ```
 
----
-
-## 7. Infrastructure relationships — how the pieces talk to each other
-
-| Piece | Talks to | How | Why this shape |
-|---|---|---|---|
-| Browser | Render web service | HTTPS, session cookie for auth | No separate API - server renders full HTML pages |
-| Render (Gunicorn/Flask) | Neon Postgres | `DATABASE_URL` env var, `psycopg2` driver over TLS | Free web hosting doesn't guarantee persistent local disk; DB needs to live somewhere durable and separate |
-| Render (Gunicorn/Flask) | itself, on startup | `db.create_all()` + `app/bootstrap.py`, gated by env vars (`ADMIN_*`, `AUTO_SEED`) | Render's free tier has **no Shell access** - the app must be able to set itself up from environment variables alone, safely, every single restart (idempotent - never duplicates or wipes data after the first run) |
-| Docker image | PyPI (build time only) | `uv sync --frozen` reads `pyproject.toml`/`uv.lock` | Reproducible, cached builds - only rebuilds the dependency layer when those files actually change |
-| `render.yaml` | Render's dashboard | Read once at "New + Blueprint" time | Infrastructure-as-code - avoids manually clicking through service setup |
-
-**On startup, every single time**, in order:
-1. Gunicorn starts, imports `run:app` → calls `create_app()`
-2. `db.create_all()` — creates any tables that don't exist yet (never alters existing ones - see the "Known limitation" below)
-3. `create_admin_if_configured()` — creates an admin **only if** `ADMIN_NAME`/`ADMIN_EMAIL`/`ADMIN_PASSWORD` are set **and** that email doesn't already exist
-4. `seed_questions_if_empty()` — loads `seed_data/*.json` **only if** `AUTO_SEED=true` **and** the `subjects` table is currently empty
-
-Steps 3 and 4 are safe to leave configured permanently in Render - they're no-ops after the first successful run.
+**Seed file naming convention:** `astronomy_<subject>_<topic>.json` for topics tied to a specific school subject/chapter (e.g. `astronomy_physics_optics.json`), or `astronomy_<theme>.json` for general astronomy knowledge (e.g. `astronomy_black_holes.json`).
 
 ---
 
-## 8. Local development setup (WSL)
+## 10. Infrastructure relationships & the bootstrap sequence
+
+On every single startup, in order:
+1. `db.create_all()` — creates any tables that don't exist yet. **Only adds tables/columns, never alters existing ones.**
+2. `create_admin_if_configured()` — creates an admin only if `ADMIN_NAME`/`ADMIN_EMAIL`/`ADMIN_PASSWORD` are set and that email doesn't already exist.
+3. `seed_questions_if_empty()` — loads every file in `SEED_FILES`, but **only if the `subjects` table is currently empty** (gated by `AUTO_SEED=true`). This is a one-time bootstrap, not a sync mechanism.
+4. `ensure_base_subjects()` — always runs; only adds missing Subject rows (Mathematics/Physics/Chemistry/Astronomy), so the dropdown always shows all 4 even before every subject has topics.
+5. `seed_new_topics_from_env()` — only runs if `SEED_NEW_FILES` is set. This is **how new topics get added to a live production DB** without shell access and without wiping anything: set it to a comma-separated file list (or the literal string `all` to reload everything), redeploy once, then remove the env var. Safe to re-run on any file, new or already-loaded — it matches by name and replaces, never duplicates, and never touches the `users` table.
+
+**Why Gunicorn runs 1 worker, not more:** running 2 workers on the free tier's single-CPU allocation created a real, reproduced race condition — both workers independently checking "is the DB empty?" before either had committed, causing a `UniqueViolation` crash on `Subject.name`. Reduced to `${WEB_CONCURRENCY:-1}` (Render's own recommended value), and `seed_questions_if_empty()` also catches `IntegrityError` as defense-in-depth in case this ever runs multi-worker again.
+
+**New tables are simple; new columns on existing tables are not.** Adding `QuestionFeedback`/`TopicFeedback` needed zero manual SQL — `db.create_all()` handles brand-new tables automatically, confirmed by testing against a populated DB before shipping it. Adding a *column* to an existing table (as happened several times with `Topic`/`Question` during content buildout) is the case that needs manual `ALTER TABLE` statements in Neon's SQL Editor, since `db.create_all()` won't touch existing tables.
+
+---
+
+## 11. Local development setup
 
 ```bash
-# One-time: install uv
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# Install dependencies (creates .venv/ automatically)
-uv sync
-
-# Create your admin account (creates DB tables automatically too - no separate step)
-uv run python create_admin.py
-
-# Load the Astronomy question bank + all rich content
-uv run python seed_data/load_seed_data.py
-
-# Run the dev server
-uv run python run.py
+curl -LsSf https://astral.sh/uv/install.sh | sh   # one-time: install uv
+uv sync                                           # install dependencies
+uv run python create_admin.py                     # creates DB tables + your admin account
+uv run python seed_data/load_seed_data.py         # loads all 28 topics + rich content
+uv run python run.py                              # dev server at http://127.0.0.1:5000
 ```
-Then open **http://127.0.0.1:5000**.
 
-### Re-loading content after editing a seed JSON
-`load_seed_data.py` always force-replaces that topic's questions/flashcards/content,
-so the normal workflow while writing questions is: edit the JSON → re-run the script.
-It does **not** touch student accounts or their quiz history.
+Re-running `load_seed_data.py` after editing a seed JSON force-replaces that topic's questions/flashcards/content — it never touches student accounts, quiz history, or feedback.
 
 ---
 
-## 9. Deployment (Neon + Render + Docker)
+## 12. Deployment (Neon + Render + Docker)
 
-Full step-by-step walkthrough is in **`DEPLOYMENT.md`**. Summary:
-1. Create a free Neon Postgres project, copy its connection string
-2. Push this repo to GitHub
-3. Render → New + Blueprint → connect the repo (uses `render.yaml`) → paste in `DATABASE_URL`, set `ADMIN_NAME`/`ADMIN_EMAIL`/`ADMIN_PASSWORD`/`AUTO_SEED=true`
-4. Render builds the `Dockerfile`, deploys, and the app bootstraps itself (section 7) - no Shell access needed anywhere in this process
+Full walkthrough in `DEPLOYMENT.md`. Summary: Neon Postgres project → push to GitHub → Render "New + Blueprint" (uses `render.yaml`) → set `DATABASE_URL`, `ADMIN_NAME`/`ADMIN_EMAIL`/`ADMIN_PASSWORD`, `AUTO_SEED=true` → deploy. No Shell access needed anywhere in this process (Render's free tier doesn't have one) — everything bootstraps itself from environment variables (section 10).
+
+**Adding a new topic to production later:** push the new seed JSON + updated `bootstrap.py`, set `SEED_NEW_FILES=all` (or the specific filename), redeploy, confirm the logs, remove the env var.
 
 ---
 
-## 10. Known limitations / design decisions (read before changing the schema)
+## 13. Known limitations / design decisions (read before changing the schema)
 
-- **No migration tool (no Flask-Migrate/Alembic).** We deliberately removed this early on to keep local dev simple. `db.create_all()` only **adds new tables** — it will **not** alter an existing table if you add/remove a column in `models.py`.
-  - **Local fix:** delete `instance/astro_quiz.db`, restart the app.
-  - **Production fix:** run the equivalent `ALTER TABLE ...` statements manually in Neon's SQL Editor (each schema change so far has shipped with the exact SQL needed - check chat history / commit messages for the specific statements), then trigger a reseed if content also changed.
-  - This is a conscious trade-off for a young project with no real student data at stake yet. Worth revisiting (either real migrations, or a safer in-app "reseed" admin tool) before this has real production usage.
-- **Question order per quiz attempt is stored in the Flask session**, not the database. If a student's session expires mid-quiz, they're asked to restart that topic - their completed attempts and progress history are unaffected.
-- **Server-rendered HTML (Flask + Jinja2), not a React SPA - by deliberate choice.** We evaluated a full React + JSON-API rewrite and chose to stay server-rendered, since the project's priority is content quality for students, not frontend architecture. This keeps deployment to a single Docker service with no CORS/token-auth complexity. Nothing here blocks building a React frontend later as a v2 on top of a stable backend.
-- **Options are shuffled server-side on every question render** (not stored in a fixed order), specifically to prevent a student from gaming the quiz by memorizing option position rather than the actual answer.
+- **No migration tool.** `db.create_all()` only adds new tables/columns, never alters existing ones. New tables (like the feedback tables) are free; changing an existing column's type or adding a column to an existing table needs manual `ALTER TABLE` in Neon's SQL Editor. Worth reconsidering (real migrations, e.g. Alembic) once there's real, valuable production data to protect.
+- **Quiz question order is stored in the Flask session, not the database.** If a session expires mid-quiz, the student restarts that topic; completed attempts and progress history are unaffected.
+- **Server-rendered HTML, not a React SPA — a deliberate choice**, made explicitly to prioritize content quality over frontend architecture for a project this size. Nothing here blocks building a React frontend later on top of a stable backend.
+- **Options are shuffled server-side on every render**, specifically so a student can't game the quiz by memorizing option position.
+- **Feedback is one-directional with no reply capability.** A student can flag an issue; admin can only mark it resolved, not respond. Two-way messaging was scoped and deliberately deferred — it's a materially different kind of feature (write-heavy, user-generated, permanent data with no seed-file source of truth, real-time delivery questions, and a new class of authorization requirements this app hasn't needed before).
+- **Astronomy Current Affairs will go stale without active maintenance.** This is accepted as a reasonable tradeoff *because* the topic is explicit about its own freshness — see section 7.
 
 ---
 
-## 11. Common commands reference
+## 14. Common commands reference
 
 | Task | Command |
 |---|---|
 | Install/update dependencies | `uv sync` |
-| Add a new package | `uv add <package-name>` |
 | Run the app | `uv run python run.py` |
-| Create another admin (interactive) | `uv run python create_admin.py` |
-| Reload/update question content | `uv run python seed_data/load_seed_data.py` |
+| Create another admin | `uv run python create_admin.py` |
+| Reload/update all content | `uv run python seed_data/load_seed_data.py` |
 | Reset local DB from scratch | `rm instance/astro_quiz.db` then restart the app |
 | Build the Docker image locally | `docker build -t astro-quiz .` |
 
 ---
 
-## 12. Roadmap / open items
+## 15. Project status
 
-- Extend the same "Learning Journey" content structure to future topics beyond the current 2
-- Build a proper in-app "reseed" tool for admins (avoids the manual SQL workaround above)
-- Revisit real DB migrations once there's real student data worth protecting
-- Everything else currently lives as open discussion in project chat history, not yet written down here
+All originally-scoped content (Strong + Medium queues, 28 topics total) is complete, verified, and tested. The feedback system gives students a way to flag issues without needing a bigger messaging feature. Remaining open items, in rough priority order if this project resumes:
+
+1. Real DB migrations, once there's production data worth protecting beyond what a reseed can restore
+2. Two-way admin-student messaging (see section 13 for why it's a bigger lift than it looks)
+3. Ongoing quarterly refresh of Astronomy Current Affairs
+4. Whatever new topics come up beyond the original 28

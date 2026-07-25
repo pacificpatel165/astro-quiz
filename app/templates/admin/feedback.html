@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Student Feedback{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h3>💬 Student Feedback</h3>
+    <a href="{{ url_for('admin.dashboard') }}" class="btn btn-outline-secondary">← Back to Dashboard</a>
+</div>
+
+<div class="card shadow-sm mb-4">
+    <div class="card-header bg-dark text-white">
+        <strong>Needs a look ({{ unresolved|length }})</strong>
+    </div>
+    <div class="list-group list-group-flush">
+        {% for fb in unresolved %}
+        <div class="list-group-item">
+            <div class="d-flex justify-content-between align-items-start">
+                <div>
+                    <div class="fw-semibold">
+                        {{ fb.student.name }} <span class="text-muted small">({{ fb.student.email }})</span>
+                        {% if fb.type == 'question' %}
+                        <span class="badge bg-info text-dark ms-1">Specific question</span>
+                        {% else %}
+                        <span class="badge bg-secondary ms-1">General feedback</span>
+                        {% endif %}
+                    </div>
+                    <div class="small text-muted mb-2">
+                        On: {{ fb.topic.subject.name }} / {{ fb.topic.name }} &middot;
+                        {{ fb.created_at.strftime('%d-%b-%Y %H:%M') }}
+                    </div>
+                    {% if fb.question_text %}
+                    <div class="small text-muted fst-italic mb-2">Question: "{{ fb.question_text }}"</div>
+                    {% endif %}
+                    <div class="p-2 bg-light rounded">{{ fb.message }}</div>
+                </div>
+                <form method="POST" action="{{ url_for('admin.resolve_feedback', feedback_type=fb.type, feedback_id=fb.id) }}" class="ms-3">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <button type="submit" class="btn btn-sm btn-outline-success">Mark Resolved</button>
+                </form>
+            </div>
+        </div>
+        {% else %}
+        <div class="list-group-item text-muted">Nothing needs attention right now.</div>
+        {% endfor %}
+    </div>
+</div>
+
+{% if resolved %}
+<div class="card shadow-sm">
+    <div class="card-header">
+        <strong class="text-muted">Resolved (most recent {{ resolved|length }})</strong>
+    </div>
+    <div class="list-group list-group-flush">
+        {% for fb in resolved %}
+        <div class="list-group-item text-muted">
+            <div class="fw-semibold">
+                {{ fb.student.name }} <span class="small">({{ fb.student.email }})</span>
+                {% if fb.type == 'question' %}
+                <span class="badge bg-info text-dark ms-1">Specific question</span>
+                {% else %}
+                <span class="badge bg-secondary ms-1">General feedback</span>
+                {% endif %}
+            </div>
+            <div class="small mb-2">
+                On: {{ fb.topic.subject.name }} / {{ fb.topic.name }} &middot;
+                {{ fb.created_at.strftime('%d-%b-%Y %H:%M') }}
+            </div>
+            {% if fb.question_text %}
+            <div class="small fst-italic mb-2">Question: "{{ fb.question_text }}"</div>
+            {% endif %}
+            <div class="p-2 bg-light rounded">{{ fb.message }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% endblock %}

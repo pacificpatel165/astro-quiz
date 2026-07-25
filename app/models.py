@@ -193,3 +193,44 @@ class AttemptAnswer(db.Model):
 
     def __repr__(self):
         return f"<AttemptAnswer q={self.question_id} correct={self.is_correct}>"
+
+
+class QuestionFeedback(db.Model):
+    """A student's question/feedback about a specific MCQ - submitted from
+    the quiz question page itself. One-directional (student -> admin), no
+    threading."""
+    __tablename__ = "question_feedback"
+
+    id = db.Column(db.Integer, primary_key=True)
+    student_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False)
+    question_id = db.Column(db.Integer, db.ForeignKey("questions.id"), nullable=False)
+    message = db.Column(db.Text, nullable=False)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    is_resolved = db.Column(db.Boolean, default=False)
+
+    student = db.relationship("User")
+    question = db.relationship("Question")
+
+    def __repr__(self):
+        return f"<QuestionFeedback {self.id} student={self.student_id} q={self.question_id}>"
+
+
+class TopicFeedback(db.Model):
+    """A student's overall/general feedback about a topic - submitted from
+    a dedicated feedback page reached from the topic intro page, for
+    anything not tied to one specific question. One-directional
+    (student -> admin), no threading."""
+    __tablename__ = "topic_feedback"
+
+    id = db.Column(db.Integer, primary_key=True)
+    student_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=False)
+    topic_id = db.Column(db.Integer, db.ForeignKey("topics.id"), nullable=False)
+    message = db.Column(db.Text, nullable=False)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    is_resolved = db.Column(db.Boolean, default=False)
+
+    student = db.relationship("User")
+    topic = db.relationship("Topic")
+
+    def __repr__(self):
+        return f"<TopicFeedback {self.id} student={self.student_id} topic={self.topic_id}>"

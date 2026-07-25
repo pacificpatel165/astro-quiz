@@ -4,14 +4,36 @@
 
 <div class="d-flex justify-content-between align-items-center mb-2">
     <h5 class="mb-0">{{ attempt.topic.name }}</h5>
-    <span class="badge bg-secondary">Question {{ index }} of {{ total }}</span>
+    <div class="d-flex align-items-center gap-2">
+        <button class="btn btn-outline-secondary btn-sm" type="button"
+                data-bs-toggle="collapse" data-bs-target="#feedbackForm{{ question.id }}">
+            💬 Ask a Question
+        </button>
+        <span class="badge bg-secondary">Question {{ index }} of {{ total }}</span>
+    </div>
 </div>
+
+<div class="collapse mb-3" id="feedbackForm{{ question.id }}">
+    <div class="card card-body bg-light">
+        <form method="POST" action="{{ url_for('quiz.submit_question_feedback', question_id=question.id) }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <input type="hidden" name="next" value="{{ request.path }}">
+            <label class="form-label small text-muted">Confused by this specific question, or spotted an issue? Send a note to the admin - they'll see which question it's about.</label>
+            <textarea name="message" class="form-control mb-2" rows="2" placeholder="Type your question here..." required></textarea>
+            <button type="submit" class="btn btn-sm btn-primary">Send to Admin</button>
+        </form>
+    </div>
+</div>
+
 <div class="progress mb-4" style="height: 6px;">
     <div class="progress-bar" role="progressbar" style="width: {{ (index / total * 100)|round }}%;"></div>
 </div>
 
 <div class="card shadow-sm card-flash">
     <div class="card-body p-4">
+        {% if question.is_challenge %}
+        <span class="badge bg-danger mb-2">🎯 Challenge Question</span>
+        {% endif %}
         <h5 class="card-title mb-4">{{ question.question_text }}</h5>
 
         {% if not answer %}
@@ -78,6 +100,26 @@
             <div class="card-body">
                 <h6 class="card-subtitle mb-2 text-muted">📘 Explanation</h6>
                 <p class="card-text mb-0">{{ question.explanation_text }}</p>
+            </div>
+        </div>
+        {% endif %}
+
+        {% if question.diagram_svg %}
+        <div class="card border-0 mt-3">
+            <div class="card-body text-center">
+                <h6 class="card-subtitle mb-2 text-muted">📊 Diagram</h6>
+                {{ question.diagram_svg|safe }}
+            </div>
+        </div>
+        {% endif %}
+
+        {% if question.image_url %}
+        <div class="card border-0 mt-3">
+            <div class="card-body text-center">
+                <h6 class="card-subtitle mb-2 text-muted">🖼 Real-World Connection</h6>
+                <img src="{{ question.image_url }}" alt="{{ question.image_caption or 'Astronomy image' }}" class="img-fluid rounded" style="max-height: 320px;">
+                {% if question.image_caption %}<p class="small text-muted mt-2 mb-0">{{ question.image_caption }}</p>{% endif %}
+                {% if question.image_credit %}<p class="small text-muted">{{ question.image_credit }}</p>{% endif %}
             </div>
         </div>
         {% endif %}
