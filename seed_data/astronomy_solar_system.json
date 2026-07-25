@@ -1,0 +1,267 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "The Solar System",
+          "class_level": "11",
+          "description": "Our home in space - the Sun, eight planets, dwarf planets, moons, asteroid belt, and the distant Kuiper Belt and Oort Cloud that mark the edge of the Sun's gravitational influence.",
+          "motivation_text": "Before any of the other topics on this platform - trigonometry measuring star distances, gravitation explaining orbits, atoms revealing what stars are made of - there's the most basic map of all: where we actually are. The Solar System is home base. Understanding its layout, its scale, and its residents is the foundation everything else in astronomy builds on.",
+          "curiosity_questions": [
+            "If you shrank the Sun down to the size of a basketball, how far away would Earth be, and how big would it be?",
+            "Why do Mercury and Venus have no moons, while Saturn has hundreds?",
+            "Pluto used to be called the ninth planet. What actually changed in 2006 - did Pluto move, or did the definition change?",
+            "If the asteroid belt is 'between Mars and Jupiter,' why didn't those rocks ever just form into a planet?",
+            "The Oort Cloud is thought to surround the entire Solar System in a giant sphere - so why have we never actually seen it directly?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Born from a spinning cloud of gas and dust",
+              "text": "About 4.6 billion years ago, a giant cloud of gas and dust - a solar nebula - began to collapse under its own gravity. Most of the material fell toward the center and became the Sun. The rest flattened into a spinning disk, where smaller clumps collided and stuck together over millions of years, growing into planets, moons, and asteroids."
+            },
+            {
+              "title": "Step 2 - Rocky worlds close in, gas giants farther out",
+              "text": "Near the young Sun, it was too hot for gases to stay solid, so only rock and metal could condense - forming the four small, dense terrestrial planets: Mercury, Venus, Earth, Mars. Farther out, beyond the 'frost line,' it was cold enough for ice and gas to accumulate in huge quantities, building the much larger gas giants (Jupiter, Saturn) and ice giants (Uranus, Neptune)."
+            },
+            {
+              "title": "Step 3 - The leftovers didn't go to waste",
+              "text": "Not every clump of material became a planet. Between Mars and Jupiter, Jupiter's powerful gravity kept a band of rocky debris stirred up so it could never merge into a full planet - the asteroid belt. Beyond Neptune, a disk of icy leftovers forms the Kuiper Belt, home to Pluto and other dwarf planets."
+            },
+            {
+              "title": "Step 4 - And a sphere of comets marks the true edge",
+              "text": "Far beyond even the Kuiper Belt - out to roughly a light-year from the Sun - lies the Oort Cloud, a theorized spherical shell of icy bodies left over from the Solar System's formation. It's never been directly observed (it's simply too far and too dark), but long-period comets that swing by every few thousand years are strong evidence it's really out there, marking the outermost edge of the Sun's gravitational influence."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"500\" height=\"220\" fill=\"#0b1020\"/><circle cx=\"30\" cy=\"110\" r=\"18\" fill=\"#ffb703\"/><text x=\"12\" y=\"145\" font-size=\"10\" fill=\"#e8e8e8\">Sun</text><circle cx=\"70\" cy=\"110\" r=\"3\" fill=\"#9c9c9c\"/><circle cx=\"90\" cy=\"110\" r=\"4\" fill=\"#e0c080\"/><circle cx=\"115\" cy=\"110\" r=\"4.5\" fill=\"#4a90d9\"/><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#c1440e\"/><text x=\"55\" y=\"135\" font-size=\"9\" fill=\"#9aa0a6\">Terrestrial planets</text><rect x=\"165\" y=\"90\" width=\"55\" height=\"40\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"168\" y=\"145\" font-size=\"9\" fill=\"#f87171\">Asteroid Belt</text><circle cx=\"260\" cy=\"110\" r=\"11\" fill=\"#d9a066\"/><circle cx=\"310\" cy=\"110\" r=\"10\" fill=\"#e8d5a3\"/><circle cx=\"355\" cy=\"110\" r=\"7\" fill=\"#a3d9e8\"/><circle cx=\"395\" cy=\"110\" r=\"7\" fill=\"#5c7cfa\"/><text x=\"250\" y=\"135\" font-size=\"9\" fill=\"#9aa0a6\">Gas &amp; ice giants</text><rect x=\"415\" y=\"95\" width=\"40\" height=\"30\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"1\" stroke-dasharray=\"3,2\"/><text x=\"410\" y=\"140\" font-size=\"9\" fill=\"#7dd3fc\">Kuiper Belt</text><text x=\"10\" y=\"15\" font-size=\"11\" fill=\"#e8e8e8\">Not to scale - distances compressed for clarity</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00451/PIA00451.jpg",
+              "caption": "The first-ever 'family portrait' of the Solar System, taken by Voyager 1 in February 1990 from beyond Neptune - each planet appears as barely more than a speck of light.",
+              "credit": "Credit: NASA/JPL-Caltech"
+            }
+          ],
+          "space_mission_title": "NASA's Voyager 1",
+          "space_mission_text": "Launched in 1977, Voyager 1 flew past Jupiter and Saturn before heading for the edge of the Solar System. In February 1990, mission scientists commanded it to turn its camera around one last time and photograph the planets it left behind - creating the 'Family Portrait' image, which includes the famous 'Pale Blue Dot' photo of Earth. Voyager 1 entered interstellar space in 2012 and is now the most distant human-made object ever built.",
+          "space_mission_url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+          "mission_fun_fact": "Voyager 1 is now so far away that a radio signal from Earth, traveling at the speed of light, takes over 23 hours to reach it.",
+          "references": [
+            {"title": "NASA - Our Solar System", "url": "https://science.nasa.gov/solar-system/", "category": "External"},
+            {"title": "NASA - The Kuiper Belt", "url": "https://science.nasa.gov/solar-system/kuiper-belt/", "category": "External"},
+            {"title": "NASA - The Oort Cloud", "url": "https://science.nasa.gov/solar-system/oort-cloud/", "category": "External"},
+            {"title": "NASA - Voyager 1 Mission", "url": "https://science.nasa.gov/mission/voyager/voyager-1/", "category": "External"},
+            {"title": "Solar System - Wikipedia", "url": "https://en.wikipedia.org/wiki/Solar_System", "category": "External"}
+          ],
+          "challenge_question_text": "Suppose astronomers discovered a moon 25% larger than Earth's Moon. Without knowing anything else about it, would you guess it orbits one of the terrestrial planets (Mercury, Venus, Earth, Mars) or one of the gas/ice giants (Jupiter, Saturn, Uranus, Neptune) - and why?",
+          "challenge_answer_text": "Almost certainly one of the gas or ice giants.",
+          "challenge_reasoning_text": "Terrestrial planets are small, rocky, and formed close to the Sun where there simply wasn't much raw material available to build a very large moon - Earth's Moon is already unusually large relative to Earth for a terrestrial planet. Gas and ice giants, by contrast, are far more massive, have much stronger gravity wells, and formed farther out where more icy and rocky material was available - which is exactly why the largest moons in the Solar System (like Ganymede and Titan) all orbit gas or ice giants, not terrestrial planets.",
+          "flashcards": [
+            {
+              "front": "What are the four terrestrial (rocky) planets, in order from the Sun?",
+              "back": "Mercury, Venus, Earth, Mars - small, dense, and made mostly of rock and metal."
+            },
+            {
+              "front": "What's the difference between the Kuiper Belt and the Oort Cloud?",
+              "back": "The Kuiper Belt is a flat, disk-shaped region just beyond Neptune, home to Pluto. The Oort Cloud is a much more distant, spherical shell surrounding the entire Solar System, thought to be the source of long-period comets."
+            },
+            {
+              "front": "Why isn't Pluto considered a full planet anymore?",
+              "back": "Since 2006, the IAU's definition of 'planet' requires an object to have cleared its orbital neighborhood of other debris. Pluto hasn't, so it's classified as a 'dwarf planet' instead."
+            },
+            {
+              "front": "Where is the asteroid belt located, and why did it never form into a planet?",
+              "back": "Between Mars and Jupiter. Jupiter's strong gravity kept stirring up the rocky material there, preventing it from ever settling into a single planet."
+            },
+            {
+              "front": "How old is the Solar System, and how did it form?",
+              "back": "About 4.6 billion years old - formed from the gravitational collapse of a giant cloud of gas and dust called the solar nebula."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "What is the correct order of the planets, starting from the Sun?",
+              "difficulty": "easy",
+              "hint_text": "Think of a classic mnemonic like 'My Very Educated Mother Just Served Us Nachos.'",
+              "explanation_text": "The correct order is Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune - the four small rocky planets first, then the four much larger gas and ice giants.",
+              "options": [
+                {"text": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune", "is_correct": true},
+                {"text": "Venus, Mercury, Earth, Mars, Saturn, Jupiter, Neptune, Uranus", "is_correct": false},
+                {"text": "Mercury, Earth, Venus, Mars, Jupiter, Saturn, Neptune, Uranus", "is_correct": false},
+                {"text": "Earth, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Which of these are classified as terrestrial (rocky) planets?",
+              "difficulty": "easy",
+              "hint_text": "These are the four planets closest to the Sun.",
+              "explanation_text": "Mercury, Venus, Earth, and Mars are the terrestrial planets - small, dense, solid-surfaced worlds made mostly of rock and metal, all located in the inner Solar System.",
+              "options": [
+                {"text": "Mercury, Venus, Earth, Mars", "is_correct": true},
+                {"text": "Jupiter, Saturn, Uranus, Neptune", "is_correct": false},
+                {"text": "Earth, Mars, Jupiter, Saturn", "is_correct": false},
+                {"text": "Venus, Earth, Jupiter, Neptune", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Uranus and Neptune are often distinguished from Jupiter and Saturn by being called:",
+              "difficulty": "medium",
+              "hint_text": "Their composition is different - think about what makes up most of their mass.",
+              "explanation_text": "Uranus and Neptune are classified as 'ice giants' rather than 'gas giants' - while they do have hydrogen/helium atmospheres, a much larger proportion of their interior is made of icy materials like water, ammonia, and methane, compared to Jupiter and Saturn.",
+              "options": [
+                {"text": "Ice giants", "is_correct": true},
+                {"text": "Dwarf planets", "is_correct": false},
+                {"text": "Terrestrial planets", "is_correct": false},
+                {"text": "Asteroids", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The asteroid belt is located:",
+              "difficulty": "easy",
+              "hint_text": "It sits right at the boundary between the rocky inner planets and the giant outer planets.",
+              "explanation_text": "The asteroid belt lies between the orbits of Mars and Jupiter. Jupiter's strong gravity is the main reason this material never merged into a full planet.",
+              "options": [
+                {"text": "Between Mars and Jupiter", "is_correct": true},
+                {"text": "Between Earth and Mars", "is_correct": false},
+                {"text": "Between Neptune and the Kuiper Belt", "is_correct": false},
+                {"text": "Between Mercury and Venus", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Since 2006, Pluto has been officially classified as a:",
+              "difficulty": "easy",
+              "hint_text": "It didn't move or change physically - only its official category changed.",
+              "explanation_text": "In 2006, the International Astronomical Union (IAU) redefined 'planet' to require that an object has cleared other debris from its orbital neighborhood. Since Pluto shares its orbital region with many other Kuiper Belt objects, it was reclassified as a 'dwarf planet.'",
+              "options": [
+                {"text": "Dwarf planet", "is_correct": true},
+                {"text": "Asteroid", "is_correct": false},
+                {"text": "Moon of Neptune", "is_correct": false},
+                {"text": "Comet", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Kuiper Belt is best described as:",
+              "difficulty": "medium",
+              "hint_text": "Think of it as similar to the asteroid belt, but far beyond Neptune, and made of ice rather than mostly rock.",
+              "explanation_text": "The Kuiper Belt is a disk-shaped region of icy bodies beyond Neptune's orbit, including the dwarf planet Pluto. It's often compared to the asteroid belt, but is far larger and made mostly of icy material rather than rock.",
+              "options": [
+                {"text": "A disk-shaped region of icy bodies beyond Neptune", "is_correct": true},
+                {"text": "A ring of rock between Mars and Jupiter", "is_correct": false},
+                {"text": "The outer layer of the Sun's atmosphere", "is_correct": false},
+                {"text": "A cloud of gas at the center of the Solar System", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Oort Cloud is thought to be the source of:",
+              "difficulty": "medium",
+              "hint_text": "Some visitors from the outer Solar System take thousands of years to complete one orbit.",
+              "explanation_text": "The Oort Cloud, a distant spherical shell of icy bodies, is believed to be the source of long-period comets - comets that take thousands of years to orbit the Sun, arriving from seemingly random directions in the sky.",
+              "options": [
+                {"text": "Long-period comets", "is_correct": true},
+                {"text": "The asteroid belt", "is_correct": false},
+                {"text": "Solar flares", "is_correct": false},
+                {"text": "Meteor showers only", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Solar System formed approximately how long ago?",
+              "difficulty": "easy",
+              "hint_text": "This is roughly the same age scientists give for the Sun and Earth.",
+              "explanation_text": "The Solar System formed about 4.6 billion years ago, from the gravitational collapse of a giant cloud of gas and dust known as the solar nebula.",
+              "options": [
+                {"text": "About 4.6 billion years ago", "is_correct": true},
+                {"text": "About 4.6 million years ago", "is_correct": false},
+                {"text": "About 100,000 years ago", "is_correct": false},
+                {"text": "About 13.8 billion years ago", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The largest planet in the Solar System is:",
+              "difficulty": "easy",
+              "hint_text": "It's a gas giant, and it's more massive than all the other planets combined.",
+              "explanation_text": "Jupiter is the largest planet in the Solar System - more massive than all the other planets combined, with a diameter about 11 times that of Earth.",
+              "options": [
+                {"text": "Jupiter", "is_correct": true},
+                {"text": "Saturn", "is_correct": false},
+                {"text": "Neptune", "is_correct": false},
+                {"text": "Uranus", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The largest moon in the Solar System, Ganymede, orbits which planet?",
+              "difficulty": "medium",
+              "hint_text": "This moon is actually larger than the planet Mercury.",
+              "explanation_text": "Ganymede orbits Jupiter and is the largest moon in the Solar System - larger even than the planet Mercury, though less massive due to being made largely of ice.",
+              "options": [
+                {"text": "Jupiter", "is_correct": true},
+                {"text": "Saturn", "is_correct": false},
+                {"text": "Earth", "is_correct": false},
+                {"text": "Neptune", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Olympus Mons, the largest known volcano in the Solar System, is found on:",
+              "difficulty": "medium",
+              "hint_text": "It's on a terrestrial planet, and it's nearly three times the height of Mount Everest.",
+              "explanation_text": "Olympus Mons is located on Mars and is the largest known volcano in the Solar System - about 22 km high, nearly three times the height of Mount Everest, made possible by Mars's lack of shifting tectonic plates that would otherwise limit a volcano's growth.",
+              "options": [
+                {"text": "Mars", "is_correct": true},
+                {"text": "Venus", "is_correct": false},
+                {"text": "Earth", "is_correct": false},
+                {"text": "Mercury", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Great Red Spot, a storm that has raged for centuries, is found on:",
+              "difficulty": "easy",
+              "hint_text": "This is the largest planet in the Solar System.",
+              "explanation_text": "The Great Red Spot is a giant, persistent storm on Jupiter - larger than Earth - that has been observed for at least several hundred years.",
+              "options": [
+                {"text": "Jupiter", "is_correct": true},
+                {"text": "Saturn", "is_correct": false},
+                {"text": "Mars", "is_correct": false},
+                {"text": "Neptune", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "As of the mid-2020s, which planet has by far the most known moons?",
+              "difficulty": "medium",
+              "hint_text": "This planet overtook the previous record-holder after several large batches of new moons were confirmed in recent years.",
+              "explanation_text": "Saturn now has by far the most confirmed moons of any planet - having overtaken Jupiter after several large batches of newly discovered small moons were confirmed in recent years. The exact count keeps changing as astronomers confirm more small, faint moons, but Saturn's lead is currently substantial.",
+              "options": [
+                {"text": "Saturn", "is_correct": true},
+                {"text": "Jupiter", "is_correct": false},
+                {"text": "Uranus", "is_correct": false},
+                {"text": "Neptune", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Which of these planets do NOT have a ring system?",
+              "difficulty": "hard",
+              "hint_text": "This is a common misconception - more planets than you might think have rings.",
+              "explanation_text": "All four gas and ice giants - Jupiter, Saturn, Uranus, and Neptune - have ring systems, though Saturn's are by far the most visible and famous. Mercury and Venus, both terrestrial planets, have no rings at all.",
+              "options": [
+                {"text": "Mercury and Venus", "is_correct": true},
+                {"text": "Uranus and Neptune", "is_correct": false},
+                {"text": "Jupiter and Saturn", "is_correct": false},
+                {"text": "None - only Saturn has rings", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Suppose astronomers discovered a moon 25% larger than Earth's Moon. Without knowing anything else, would it more likely orbit a terrestrial planet or a gas/ice giant?",
+              "difficulty": "hard",
+              "hint_text": "Think about which planets are more massive, and which formed with more raw material available to build large moons.",
+              "explanation_text": "Almost certainly a gas or ice giant. Terrestrial planets are small and formed close to the Sun, where there wasn't much material available to build an unusually large moon - Earth's Moon is already large for a terrestrial planet. The largest moons in the Solar System (Ganymede, Titan) all orbit gas or ice giants, which are far more massive and formed with much more material available.",
+              "options": [
+                {"text": "A gas or ice giant", "is_correct": true},
+                {"text": "A terrestrial planet", "is_correct": false},
+                {"text": "Equally likely either way", "is_correct": false},
+                {"text": "The Sun itself", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

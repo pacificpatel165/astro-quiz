@@ -443,6 +443,91 @@
               "image_credit": null,
               "is_challenge": false
             }
+          ],
+          "motivation_text": "In Physics, you learn about blackbody radiation, Wien's Law, and the Stefan-Boltzmann Law as formulas to solve numerically. But astronomers use these exact same relationships as their primary tools for understanding stars - reading a star's temperature, size, and life stage from nothing but its color and brightness, without ever visiting it.",
+          "curiosity_questions": [
+            "Why do hotter stars look blue-white while cooler stars look red - isn't red usually associated with 'hot' in everyday language?",
+            "If a star is twice as hot as the Sun but exactly the same size, how much more luminous is it? (Hint: it's not simply double.)",
+            "How can astronomers detect a planet they can never directly see, just from a tiny wobble in its star?",
+            "Could a distant galaxy's light be redshifted so much that it shifts entirely out of the range humans can see?",
+            "Betelgeuse looks distinctly reddish in the night sky - what does that alone tell you about its temperature compared to the Sun?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Every hot object glows, and its color reveals its temperature",
+              "text": "Any object above absolute zero radiates energy across a range of wavelengths - this is blackbody radiation. Crucially, the wavelength where this radiation peaks depends only on temperature. A cooler object peaks in longer, redder wavelengths; a hotter one peaks in shorter, bluer wavelengths - exactly like a metal rod glowing dull red when warm, then white-hot as it heats further."
+            },
+            {
+              "title": "Step 2 - Wien's Law pins down exactly how much",
+              "text": "Wien's Displacement Law makes this precise: the peak wavelength multiplied by temperature is a constant (λ_max × T = 2.898 × 10⁻³ m·K). Measure a star's peak color, and you can calculate its surface temperature directly - no thermometer required, just a spectrum."
+            },
+            {
+              "title": "Step 3 - Stefan-Boltzmann adds size into the picture",
+              "text": "Temperature alone doesn't tell you how much total light a star puts out - a small hot star and a huge cooler star can be equally bright. The Stefan-Boltzmann Law, L = 4πR²σT⁴, combines a star's radius and temperature to give its true luminosity. Because temperature is raised to the fourth power, even a modest temperature difference has an enormous effect on brightness."
+            },
+            {
+              "title": "Step 4 - Plot every star this way, and patterns emerge",
+              "text": "Plot thousands of stars by temperature (color) against luminosity, and you get the Hertzsprung-Russell diagram - astronomy's single most useful chart. Stars aren't scattered randomly on it; they cluster into a 'main sequence' and distinct giant, supergiant, and white dwarf regions, revealing a star's entire life stage at a glance. Add in the Doppler shift of a star's spectral lines, and astronomers can also read its motion toward or away from us - the same principle used to detect wobbling stars with orbiting exoplanets."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect width=\"480\" height=\"240\" fill=\"#0b1020\"/>\n<line x1=\"50\" y1=\"200\" x2=\"450\" y2=\"200\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/>\n<line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"20\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/>\n<text x=\"200\" y=\"225\" font-size=\"11\" fill=\"#9aa0a6\">Wavelength -&gt;</text>\n<text x=\"15\" y=\"110\" font-size=\"11\" fill=\"#9aa0a6\" transform=\"rotate(-90 15 110)\">Intensity</text>\n<path d=\"M 60 195 Q 110 40 160 195\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"2.5\"/>\n<text x=\"95\" y=\"35\" font-size=\"11\" fill=\"#7dd3fc\">Hotter star (peaks left - blue)</text>\n<path d=\"M 150 198 Q 260 90 370 198\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2.5\"/>\n<text x=\"260\" y=\"85\" font-size=\"11\" fill=\"#f87171\">Cooler star (peaks right - red)</text>\n<text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">Wien's Law: peak wavelength moves left as temperature rises</text>\n</svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2010/10/STScI-01EVSKX7VR3SDDTAM1Z3F2NQJ8.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+              "caption": "Hubble's view into the core of globular cluster Omega Centauri - the different colors of these thousands of stars directly reveal their different surface temperatures.",
+              "credit": "Credit: NASA, ESA, and J. Anderson, R. van der Marel, G. Bacon, and M. Estacion (STScI)"
+            }
+          ],
+          "space_mission_title": "The Hubble Space Telescope",
+          "space_mission_text": "Since 1990, Hubble has captured images like the one above of globular cluster Omega Centauri, precisely measuring the color and brightness of thousands of individual stars at once. Astronomers use exactly this data - color (temperature) plotted against brightness (luminosity) - to build Hertzsprung-Russell diagrams and trace how stars evolve over billions of years.",
+          "space_mission_url": "https://science.nasa.gov/mission/hubble/",
+          "mission_fun_fact": "By comparing Omega Centauri images taken years apart, Hubble has been used to project the motion of its stars 10,000 years into the future - turning single snapshots into a time-lapse of stellar motion.",
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Physics - Thermal Properties of Matter, Waves)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Hertzsprung-Russell Diagram - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell_diagram",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Hubble Space Telescope",
+              "url": "https://science.nasa.gov/mission/hubble/",
+              "category": "External"
+            },
+            {
+              "title": "ESA/Hubble - Hertzsprung-Russell Diagram Animation",
+              "url": "https://esahubble.org/videos/heic1017b/",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "Two stars have exactly the same luminosity, but Star A is much hotter than Star B. Without calculating anything, which star must be physically larger?",
+          "challenge_answer_text": "Star B - the cooler one - must be larger.",
+          "challenge_reasoning_text": "From the Stefan-Boltzmann Law, L = 4πR²σT⁴, temperature is raised to the fourth power - so it dominates luminosity far more than radius does. If Star B is cooler but matches Star A's luminosity, it must compensate with a much larger surface area (radius) to make up for its lower temperature. This is exactly why red giant stars - cool but enormous - can be far more luminous than small, hot stars like white dwarfs.",
+          "flashcards": [
+            {
+              "front": "What does Wien's Displacement Law tell you?",
+              "back": "Hotter objects emit their peak radiation at shorter, bluer wavelengths; cooler objects peak at longer, redder wavelengths. λ_max × T = constant."
+            },
+            {
+              "front": "What does the Stefan-Boltzmann Law relate?",
+              "back": "A star's luminosity to its temperature and size: L = 4πR²σT⁴ - hotter AND bigger stars are more luminous, with temperature having the dominant effect."
+            },
+            {
+              "front": "What is the Hertzsprung-Russell (H-R) diagram used for?",
+              "back": "Plotting stars by temperature (or color) against luminosity - revealing patterns like the main sequence, giants, and white dwarfs, and tracing how stars evolve over time."
+            },
+            {
+              "front": "What causes a redshift in a star's or galaxy's spectral lines?",
+              "back": "The Doppler effect - the light source is moving away from the observer, stretching its light to longer (redder) wavelengths."
+            },
+            {
+              "front": "How do astronomers detect exoplanets using the Doppler effect?",
+              "back": "By measuring the tiny, rhythmic back-and-forth wobble a planet's gravity induces in its star, which shows up as a periodic shift in the star's spectral lines."
+            }
           ]
         }
       ]

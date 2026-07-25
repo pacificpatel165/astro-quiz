@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "Life Cycle of Stars",
+          "class_level": "11",
+          "description": "From a collapsing cloud of gas to a white dwarf, neutron star, or black hole - how a star's mass at birth determines everything about how it lives and dies.",
+          "motivation_text": "Every element heavier than hydrogen and helium in your body - the calcium in your bones, the iron in your blood - was forged inside a star that lived and died long before the Sun existed. Understanding how stars are born, live, and die isn't just abstract astronomy; it's the origin story of the atoms you're made of.",
+          "curiosity_questions": [
+            "If the Sun is 'burning' hydrogen, why won't it just run out and go dark like a candle?",
+            "Why do the most massive stars actually have the shortest lives, not the longest?",
+            "What is left over after a star dies - does it just disappear completely?",
+            "The Crab Nebula's supernova was recorded by astronomers in the year 1054 AD - why can we still see the wreckage almost 1,000 years later?",
+            "Could our Sun ever become a black hole?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Born from a collapsing cloud",
+              "text": "Stars begin as vast clouds of gas and dust called nebulae. When a region of the cloud becomes dense enough, gravity pulls it inward, and the collapsing material heats up, forming a protostar - a star-to-be that isn't yet hot enough at its core to sustain nuclear fusion."
+            },
+            {
+              "title": "Step 2 - The main sequence: a long, stable adulthood",
+              "text": "Once the core reaches about 10 million K, hydrogen fusion ignites, and the star enters the 'main sequence' - a long, stable phase where outward pressure from fusion balances inward gravity. The Sun has spent about 4.6 billion years here, and will spend roughly 5 billion more. Counterintuitively, the most massive stars burn through their fuel so much faster that they have the shortest main-sequence lifetimes of all - some living only a few million years."
+            },
+            {
+              "title": "Step 3 - Old age looks different depending on mass",
+              "text": "Once core hydrogen runs out, a star swells into a giant. For a Sun-like star, this means becoming a red giant, eventually shedding its outer layers into a glowing planetary nebula, leaving behind a slowly cooling white dwarf. Much more massive stars swell into supergiants and keep fusing progressively heavier elements in their cores, right up until iron - which cannot release further fusion energy."
+            },
+            {
+              "title": "Step 4 - Death by mass: white dwarf, neutron star, or black hole",
+              "text": "A star's fate is decided almost entirely by its mass. Low and medium-mass stars like the Sun end gently as white dwarfs. Massive stars end violently in a supernova explosion - if the collapsing core is between about 1.4 and 3 solar masses, it crushes down into an ultra-dense neutron star; beyond that, not even neutron star matter can resist further collapse, and it becomes a black hole."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 500 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"500\" height=\"220\" fill=\"#0b1020\"/><circle cx=\"40\" cy=\"110\" r=\"18\" fill=\"#9aa0a6\" opacity=\"0.6\"/><text x=\"12\" y=\"145\" font-size=\"9\" fill=\"#e8e8e8\">Nebula</text><path d=\"M 65 110 L 100 110\" stroke=\"#e8e8e8\" stroke-width=\"1.5\" marker-end=\"url(#arrow)\"/><circle cx=\"120\" cy=\"110\" r=\"10\" fill=\"#ffb703\"/><text x=\"95\" y=\"145\" font-size=\"9\" fill=\"#e8e8e8\">Main Sequence</text><path d=\"M 135 110 L 180 70\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><path d=\"M 135 110 L 180 150\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"200\" cy=\"60\" r=\"20\" fill=\"#f87171\"/><text x=\"165\" y=\"35\" font-size=\"9\" fill=\"#f87171\">Red Giant (low mass)</text><circle cx=\"200\" cy=\"160\" r=\"26\" fill=\"#dc2626\"/><text x=\"155\" y=\"200\" font-size=\"9\" fill=\"#dc2626\">Red Supergiant (high mass)</text><path d=\"M 220 60 L 280 60\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"310\" cy=\"60\" r=\"6\" fill=\"#e8e8e8\"/><text x=\"290\" y=\"35\" font-size=\"9\" fill=\"#9aa0a6\">White Dwarf</text><path d=\"M 226 160 L 280 130\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"120\" r=\"5\" fill=\"#7dd3fc\"/><text x=\"280\" y=\"105\" font-size=\"9\" fill=\"#7dd3fc\">Neutron Star</text><path d=\"M 226 175 L 280 190\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"195\" r=\"9\" fill=\"#000\" stroke=\"#f5c542\" stroke-width=\"1.5\"/><text x=\"280\" y=\"215\" font-size=\"9\" fill=\"#f5c542\">Black Hole</text><text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">A star's mass at birth decides its entire life story</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/releases/2026/03/STScI-01KJQWS2TX2REXHGQ32X7EJ7V1.jpg",
+              "caption": "Hubble's 2026 image of the Crab Nebula - the wreckage of a star that exploded as a supernova, recorded by astronomers in the year 1054 AD. A rapidly spinning neutron star (pulsar) now powers its glow.",
+              "credit": "Credit: NASA, ESA, STScI, William Blair (JHU); Image Processing: Joseph DePasquale (STScI)"
+            }
+          ],
+          "space_mission_title": "NASA's Chandra X-ray Observatory",
+          "space_mission_text": "Launched in 1999, Chandra is NASA's premier X-ray telescope, built specifically to study extremely hot, high-energy objects - exactly what stellar death leaves behind. Chandra has repeatedly observed the Crab Nebula's central pulsar, imaging the X-ray-emitting particle wind blasting outward from the crushed neutron star at its heart.",
+          "space_mission_url": "https://science.nasa.gov/mission/chandra-x-ray-observatory/",
+          "mission_fun_fact": "The Crab Nebula's pulsar spins about 30 times per second - a neutron star the mass of the Sun, crushed into a sphere only about 20 km across, spinning fast enough to complete a full rotation in the time it takes you to blink.",
+          "references": [
+            {"title": "NASA - The Death Throes of Stars (Hubble)", "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/the-death-throes-of-stars/", "category": "External"},
+            {"title": "NASA - Chandra X-ray Observatory", "url": "https://science.nasa.gov/mission/chandra-x-ray-observatory/", "category": "External"},
+            {"title": "Stellar Evolution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Stellar_evolution", "category": "External"},
+            {"title": "NASA - Stars", "url": "https://science.nasa.gov/universe/stars/", "category": "External"}
+          ],
+          "challenge_question_text": "Two stars begin life at the same time. Star A is 20 times more massive than the Sun; Star B is exactly the same mass as the Sun. Which one will die first, and roughly how differently do their lifespans compare?",
+          "challenge_answer_text": "Star A (the much more massive one) will die first - and dramatically sooner, not later.",
+          "challenge_reasoning_text": "It feels intuitive that 'bigger' should mean 'longer-lasting', but stellar lifespans work the opposite way. More massive stars have far stronger gravity compressing their cores, forcing them to fuse hydrogen at a much faster rate to generate enough outward pressure to resist collapse. A star 20 times the Sun's mass might burn through its fuel in only a few million years, while a Sun-like star lasts around 10 billion years - a difference of roughly a thousand-fold, not a modest head start.",
+          "flashcards": [
+            {
+              "front": "What is a nebula, in the context of star formation?",
+              "back": "A vast cloud of gas and dust in space - the raw material from which stars are born when gravity causes part of it to collapse."
+            },
+            {
+              "front": "What officially marks a protostar becoming a true 'star'?",
+              "back": "The onset of hydrogen fusion in its core, once the core reaches about 10 million Kelvin - this is the start of the main sequence."
+            },
+            {
+              "front": "What single property mostly determines how a star will live and die?",
+              "back": "Its mass. Low-mass stars live long and die gently; high-mass stars live fast and die violently."
+            },
+            {
+              "front": "What are the three possible 'stellar remnants' left after a star dies?",
+              "back": "White dwarf (low/medium-mass stars), neutron star (massive stars), or black hole (the most massive stars)."
+            },
+            {
+              "front": "What produced the Crab Nebula, and when?",
+              "back": "A supernova explosion, recorded by astronomers in the year 1054 AD - the wreckage is still visible and expanding today, powered by the neutron star (pulsar) left at its center."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Stars are born from the gravitational collapse of:",
+              "difficulty": "easy",
+              "hint_text": "Think of the raw material scattered throughout galaxies, waiting to be pulled together.",
+              "explanation_text": "Stars form from nebulae - vast clouds of gas and dust. When a region becomes dense enough, gravity causes it to collapse inward, heating up and eventually forming a protostar.",
+              "options": [
+                {"text": "Clouds of gas and dust (nebulae)", "is_correct": true},
+                {"text": "Solid rock fragments", "is_correct": false},
+                {"text": "Other, fully-formed stars", "is_correct": false},
+                {"text": "Empty vacuum", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A protostar officially becomes a 'main sequence' star when:",
+              "difficulty": "medium",
+              "hint_text": "Something specific has to ignite in its core first.",
+              "explanation_text": "A protostar becomes a main sequence star once its core reaches about 10 million Kelvin and hydrogen fusion ignites. This marks the start of the long, stable phase where fusion's outward pressure balances gravity's inward pull.",
+              "options": [
+                {"text": "Hydrogen fusion ignites in its core", "is_correct": true},
+                {"text": "It stops rotating", "is_correct": false},
+                {"text": "It reaches its maximum possible size", "is_correct": false},
+                {"text": "All the surrounding gas cloud disappears", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The single most important factor determining a star's ultimate fate is its:",
+              "difficulty": "easy",
+              "hint_text": "This one property influences everything else about a star's life.",
+              "explanation_text": "A star's mass is the dominant factor determining its lifespan, how it ages, and what kind of remnant (white dwarf, neutron star, or black hole) it leaves behind.",
+              "options": [
+                {"text": "Mass", "is_correct": true},
+                {"text": "Color at birth", "is_correct": false},
+                {"text": "Distance from Earth", "is_correct": false},
+                {"text": "Rotation speed alone", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Compared to low-mass stars like the Sun, very massive stars have main-sequence lifespans that are:",
+              "difficulty": "medium",
+              "hint_text": "This is a common misconception - bigger doesn't mean longer-lasting here.",
+              "explanation_text": "Massive stars burn through their fuel far faster than low-mass stars, due to their much stronger gravity and hotter cores. A star many times the Sun's mass may live only a few million years, while the Sun lives roughly 10 billion years.",
+              "options": [
+                {"text": "Much shorter", "is_correct": true},
+                {"text": "Much longer", "is_correct": false},
+                {"text": "Exactly the same", "is_correct": false},
+                {"text": "Massive stars never reach the main sequence", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "When a Sun-like star exhausts the hydrogen in its core, it:",
+              "difficulty": "medium",
+              "hint_text": "Think about what happens as the core contracts and outer layers respond.",
+              "explanation_text": "Once core hydrogen is exhausted, the core contracts and heats further while the outer layers expand and cool - the star swells into a red giant, hundreds of times its former size.",
+              "options": [
+                {"text": "Expands into a red giant", "is_correct": true},
+                {"text": "Immediately collapses into a black hole", "is_correct": false},
+                {"text": "Shrinks and disappears instantly", "is_correct": false},
+                {"text": "Stays exactly the same size forever", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "After a Sun-like star sheds its outer layers as a planetary nebula, what remains at its center?",
+              "difficulty": "medium",
+              "hint_text": "This remnant no longer fuses hydrogen, but still glows from residual heat.",
+              "explanation_text": "The remaining core becomes a white dwarf - an extremely dense, Earth-sized remnant supported not by fusion, but by electron degeneracy pressure. It slowly cools over billions of years.",
+              "options": [
+                {"text": "A white dwarf", "is_correct": true},
+                {"text": "A black hole", "is_correct": false},
+                {"text": "Another main-sequence star", "is_correct": false},
+                {"text": "Nothing - the star vanishes completely", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A white dwarf resists further gravitational collapse due to:",
+              "difficulty": "hard",
+              "hint_text": "It's not fusion - the white dwarf has stopped fusing. Something else is holding it up.",
+              "explanation_text": "A white dwarf is supported by electron degeneracy pressure, a quantum mechanical effect that resists further compression, even though nuclear fusion has stopped entirely.",
+              "options": [
+                {"text": "Electron degeneracy pressure", "is_correct": true},
+                {"text": "Ongoing hydrogen fusion", "is_correct": false},
+                {"text": "Its magnetic field alone", "is_correct": false},
+                {"text": "The gravity of nearby stars", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A star far more massive than the Sun ends its life in a:",
+              "difficulty": "easy",
+              "hint_text": "This is a violent, explosive event, not a gentle fade-out.",
+              "explanation_text": "Very massive stars end in a supernova - a catastrophic explosion triggered when the core, having fused all the way to iron, can no longer generate outward pressure and collapses suddenly.",
+              "options": [
+                {"text": "Supernova explosion", "is_correct": true},
+                {"text": "Gentle fade into a white dwarf", "is_correct": false},
+                {"text": "Slow shrinkage with no explosion", "is_correct": false},
+                {"text": "Collision with another star, always", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a collapsing stellar core after a supernova is between about 1.4 and 3 solar masses, it becomes a:",
+              "difficulty": "medium",
+              "hint_text": "This remnant is incredibly dense but not quite dense enough to become a black hole.",
+              "explanation_text": "A core in this mass range collapses into a neutron star - an object so dense that a teaspoon of its material would weigh billions of tons, held up by neutron degeneracy pressure.",
+              "options": [
+                {"text": "Neutron star", "is_correct": true},
+                {"text": "White dwarf", "is_correct": false},
+                {"text": "Black hole", "is_correct": false},
+                {"text": "New main-sequence star", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a collapsing stellar core exceeds roughly 3 solar masses, no known force can stop its collapse, and it becomes a:",
+              "difficulty": "medium",
+              "hint_text": "At this point, not even the extreme density of neutron star matter is enough.",
+              "explanation_text": "Beyond about 3 solar masses, even neutron degeneracy pressure cannot resist further collapse, and the core collapses into a black hole - a region where gravity is so strong that not even light can escape.",
+              "options": [
+                {"text": "Black hole", "is_correct": true},
+                {"text": "White dwarf", "is_correct": false},
+                {"text": "Neutron star", "is_correct": false},
+                {"text": "A new, smaller star", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Crab Nebula is the visible wreckage of a supernova that was recorded by astronomers in:",
+              "difficulty": "medium",
+              "hint_text": "Chinese and Japanese astronomers documented this event nearly a thousand years ago.",
+              "explanation_text": "The supernova that created the Crab Nebula was observed and recorded by astronomers around the world in 1054 AD. The nebula has been expanding ever since, and remains one of the most studied objects in the sky.",
+              "options": [
+                {"text": "1054 AD", "is_correct": true},
+                {"text": "1610 AD", "is_correct": false},
+                {"text": "1969 AD", "is_correct": false},
+                {"text": "2017 AD", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A pulsar, like the neutron star at the center of the Crab Nebula, is best described as:",
+              "difficulty": "medium",
+              "hint_text": "The 'pulsing' isn't the star actually flickering - it's more like a lighthouse effect.",
+              "explanation_text": "A pulsar is a rapidly rotating neutron star that emits beams of radiation from its magnetic poles. As it spins, the beam sweeps past Earth like a lighthouse, appearing to 'pulse' on and off at extremely regular intervals.",
+              "options": [
+                {"text": "A rapidly rotating neutron star emitting beams of radiation", "is_correct": true},
+                {"text": "A star that physically expands and contracts in size", "is_correct": false},
+                {"text": "A newly forming protostar", "is_correct": false},
+                {"text": "A type of black hole", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Chandrasekhar limit (~1.4 solar masses) is most directly relevant to:",
+              "difficulty": "hard",
+              "hint_text": "This limit marks the maximum mass a specific type of stellar remnant can have and still remain stable.",
+              "explanation_text": "The Chandrasekhar limit is the maximum mass a white dwarf can have while still being supported by electron degeneracy pressure. Beyond this limit, a white dwarf cannot remain stable and would collapse further, which is also central to how certain supernovae (Type Ia) are triggered.",
+              "options": [
+                {"text": "The maximum stable mass of a white dwarf", "is_correct": true},
+                {"text": "The minimum mass needed to form a nebula", "is_correct": false},
+                {"text": "The exact mass of every neutron star", "is_correct": false},
+                {"text": "The speed at which pulsars rotate", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Could our Sun ever become a black hole?",
+              "difficulty": "medium",
+              "hint_text": "Recall what mass range is needed for a black hole to form after core collapse.",
+              "explanation_text": "No - the Sun's mass is far below the threshold needed to form a black hole. It will end its life as a white dwarf, following the same low-to-medium-mass path as most stars in the galaxy.",
+              "options": [
+                {"text": "No - it doesn't have nearly enough mass", "is_correct": true},
+                {"text": "Yes - all stars eventually become black holes", "is_correct": false},
+                {"text": "Yes, but only if it collides with another star", "is_correct": false},
+                {"text": "It already is a black hole", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two stars begin life at the same time: Star A is 20 solar masses, Star B is 1 solar mass. Which is more likely to still be alive many billions of years from now?",
+              "difficulty": "hard",
+              "hint_text": "Think about which star burns through its fuel faster, not which one started with more of it.",
+              "explanation_text": "Star B (the Sun-like star) will still be alive. Despite starting with 20 times more fuel, Star A's far stronger gravity forces it to fuse hydrogen at a dramatically faster rate, giving it a main-sequence lifespan of only a few million years - it will have died as a supernova long before Star B even leaves the main sequence.",
+              "options": [
+                {"text": "Star B (1 solar mass) - it burns fuel far more slowly", "is_correct": true},
+                {"text": "Star A (20 solar masses) - it started with more fuel", "is_correct": false},
+                {"text": "Both will die at exactly the same time", "is_correct": false},
+                {"text": "Neither star can survive more than a million years", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
