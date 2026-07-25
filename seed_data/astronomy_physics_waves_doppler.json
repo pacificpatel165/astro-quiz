@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Physics",
+      "topics": [
+        {
+          "name": "Waves, Doppler Effect & the Expanding Universe",
+          "class_level": "11",
+          "description": "How the same Doppler effect that changes an ambulance siren's pitch as it passes you revealed, in 1929, that the entire universe is expanding.",
+          "motivation_text": "You've heard an ambulance siren change pitch as it speeds past you - higher as it approaches, lower as it recedes. That's the Doppler effect, and it's not just a sound phenomenon. Applied to light instead of sound, this exact same principle let one astronomer prove, in 1929, that every distant galaxy is racing away from us - the first evidence that the universe itself is expanding.",
+          "curiosity_questions": [
+            "Why does an ambulance siren sound higher-pitched as it approaches you and lower-pitched as it drives away?",
+            "If light from a galaxy is 'redshifted', does that mean the galaxy is literally red in color?",
+            "Edwin Hubble found that more distant galaxies have larger redshifts. What does that pattern actually tell you?",
+            "Could the Doppler effect be used to detect a planet you can never actually see?",
+            "If the universe is expanding, is a galaxy actually moving through space, or is space itself stretching?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Waves compress and stretch depending on relative motion",
+              "text": "When a wave source moves toward you, each successive wave crest is emitted a little closer to you than the last - compressing the wavelength and raising the frequency (or pitch, for sound). When the source moves away, wavelengths stretch and frequency drops. This is the Doppler effect, and it applies to any kind of wave - sound, light, or otherwise."
+            },
+            {
+              "title": "Step 2 - Applied to light: blueshift and redshift",
+              "text": "For light, a source moving toward you shifts its wavelengths shorter, toward the blue end of the spectrum - a blueshift. A source moving away shifts wavelengths longer, toward red - a redshift. Crucially, this doesn't change what color the object actually is; it shifts the exact positions of its known spectral lines, which astronomers can measure precisely."
+            },
+            {
+              "title": "Step 3 - Hubble's discovery: nearly everything is redshifted",
+              "text": "In 1929, Edwin Hubble measured the spectra of distant galaxies and found something remarkable: almost all of them showed redshift, and the more distant a galaxy was, the larger its redshift. This meant galaxies weren't just moving randomly - they were all receding from us, and the farther ones were receding faster."
+            },
+            {
+              "title": "Step 4 - Not motion through space, but the expansion of space itself",
+              "text": "The modern interpretation isn't that galaxies are flying away from a central point like debris from an explosion - it's that space itself is expanding, stretching the wavelength of light as it travels across it. This is why Hubble's Law (v = H₀d) works the same in every direction: every galaxy sees every other galaxy receding, because the space between all of them is growing."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"200\" fill=\"#0b1020\"/><circle cx=\"60\" cy=\"100\" r=\"12\" fill=\"#f5c542\"/><text x=\"20\" y=\"130\" font-size=\"10\" fill=\"#e8e8e8\">Source</text><path d=\"M 90 100 Q 110 80 130 100 Q 150 120 170 100 Q 190 80 210 100\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"100\" y=\"70\" font-size=\"10\" fill=\"#7dd3fc\">Compressed (blueshift) - approaching</text><path d=\"M 250 100 Q 280 80 310 100 Q 340 120 370 100 Q 400 80 430 100\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/><text x=\"280\" y=\"140\" font-size=\"10\" fill=\"#f87171\">Stretched (redshift) - receding</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">Same source, two directions - the Doppler effect on light</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://science.nasa.gov/wp-content/uploads/2024/09/hubble-redshifted-spectrum.jpg",
+              "caption": "Two absorption spectra: the top shows a normal spectrum with dark absorption lines; the bottom shows the same lines shifted toward the red end - direct visual evidence of cosmological redshift.",
+              "credit": "Credit: NASA"
+            }
+          ],
+          "space_mission_title": "The Vera C. Rubin Observatory's Legacy Survey",
+          "space_mission_text": "In June 2026, the Vera C. Rubin Observatory in Chile officially began its 10-year Legacy Survey of Space and Time - repeatedly imaging the entire southern sky to track billions of galaxies. A central goal is measuring the redshifts of enormous numbers of galaxies at once, to precisely map the universe's expansion and probe the mysterious 'dark energy' that appears to be accelerating it.",
+          "space_mission_url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/",
+          "mission_fun_fact": "The Rubin Observatory's camera is the largest digital camera ever built for astronomy - about 6,600 pounds, roughly the size of a small car - and captures images so large that just one requires hundreds of ultra-high-definition TV screens to display at full resolution.",
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Physics - Waves)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "NASA - Hubble Cosmological Redshift", "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/", "category": "External"},
+            {"title": "NASA StarChild - Redshift and Hubble's Law", "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/redshift.html", "category": "External"},
+            {"title": "Doppler Effect - Wikipedia", "url": "https://en.wikipedia.org/wiki/Doppler_effect", "category": "External"}
+          ],
+          "challenge_question_text": "Two distant galaxies are observed. Galaxy A shows a small redshift; Galaxy B shows a much larger redshift. Based only on Hubble's Law, without any other information, which galaxy is farther away, and how confident can you be?",
+          "challenge_answer_text": "Galaxy B, the one with the larger redshift, is farther away - and Hubble's Law gives strong grounds for this conclusion.",
+          "challenge_reasoning_text": "Hubble's Law (v = H₀d) establishes that recession velocity is directly proportional to distance - the farther away a galaxy is, the faster it appears to recede, and the larger its redshift. Since Galaxy B's redshift is larger, its recession velocity must be greater, and by Hubble's Law, its distance must be greater too. This relationship is precisely what let Hubble - and astronomers ever since - use redshift as a practical tool for estimating cosmic distances that would otherwise be impossible to measure directly.",
+          "flashcards": [
+            {
+              "front": "What is the Doppler effect?",
+              "back": "The change in a wave's observed frequency (and wavelength) caused by relative motion between the source and the observer - waves compress when approaching, stretch when receding."
+            },
+            {
+              "front": "What is a 'redshift' in astronomy?",
+              "back": "A shift of an object's light toward longer, redder wavelengths - caused by the object (or the space between it and us) moving away from the observer."
+            },
+            {
+              "front": "What did Edwin Hubble discover in 1929?",
+              "back": "That almost all distant galaxies show redshift, and more distant galaxies have larger redshifts - the first evidence that the universe is expanding."
+            },
+            {
+              "front": "What is Hubble's Law?",
+              "back": "v = H₀d - a galaxy's recession velocity (v) is directly proportional to its distance (d), with H₀ being the Hubble constant."
+            },
+            {
+              "front": "Is the universe's expansion galaxies moving through space, or space itself expanding?",
+              "back": "Space itself is expanding - galaxies aren't flying outward through a fixed space, the space between them is growing, stretching the light traveling through it."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "The Doppler effect describes:",
+              "difficulty": "easy",
+              "hint_text": "Think about the classic ambulance siren example.",
+              "explanation_text": "The Doppler effect is the change in a wave's observed frequency and wavelength due to relative motion between the source and the observer - this applies to sound, light, and any other wave.",
+              "options": [
+                {"text": "A change in observed frequency/wavelength due to relative motion", "is_correct": true},
+                {"text": "A wave's speed changing based on its color", "is_correct": false},
+                {"text": "Sound waves converting into light waves", "is_correct": false},
+                {"text": "A wave disappearing entirely when its source moves", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "As a wave source moves toward an observer, the observed wavelength:",
+              "difficulty": "easy",
+              "hint_text": "Think about wave crests being emitted closer together.",
+              "explanation_text": "As a source approaches, each new wave crest is emitted slightly closer to the observer than the last, compressing the wavelength - and correspondingly raising the observed frequency.",
+              "options": [
+                {"text": "Becomes shorter (compressed)", "is_correct": true},
+                {"text": "Becomes longer (stretched)", "is_correct": false},
+                {"text": "Stays exactly the same", "is_correct": false},
+                {"text": "Becomes zero", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A 'blueshift' in light occurs when a source is:",
+              "difficulty": "easy",
+              "hint_text": "Blue light has a shorter wavelength than red light.",
+              "explanation_text": "A blueshift occurs when a light source moves toward the observer, compressing its wavelengths toward the shorter, bluer end of the spectrum.",
+              "options": [
+                {"text": "Moving toward the observer", "is_correct": true},
+                {"text": "Moving away from the observer", "is_correct": false},
+                {"text": "Completely stationary", "is_correct": false},
+                {"text": "Actually colored blue", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A galaxy's light being 'redshifted' means:",
+              "difficulty": "medium",
+              "hint_text": "This is about a shift in specific spectral line positions, not the galaxy's actual color.",
+              "explanation_text": "Redshift means the galaxy's known spectral lines are shifted toward longer, redder wavelengths compared to their normal position - it does not mean the galaxy itself is literally colored red.",
+              "options": [
+                {"text": "Its spectral lines are shifted toward longer wavelengths, not that it's colored red", "is_correct": true},
+                {"text": "The galaxy is literally red in color", "is_correct": false},
+                {"text": "The galaxy has stopped emitting any light", "is_correct": false},
+                {"text": "The galaxy is moving toward us", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "In 1929, Edwin Hubble discovered that:",
+              "difficulty": "medium",
+              "hint_text": "This became the first evidence for a huge idea about the universe's overall behavior.",
+              "explanation_text": "Hubble found that almost all distant galaxies show redshift, and that more distant galaxies have larger redshifts - the first observational evidence that the universe is expanding.",
+              "options": [
+                {"text": "Almost all distant galaxies show redshift, larger for more distant ones", "is_correct": true},
+                {"text": "All galaxies are stationary relative to Earth", "is_correct": false},
+                {"text": "Nearby galaxies show larger redshifts than distant ones", "is_correct": false},
+                {"text": "The Milky Way is the only galaxy in the universe", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Hubble's Law, v = H₀d, describes a relationship between a galaxy's:",
+              "difficulty": "medium",
+              "hint_text": "Think about what the two variables v and d represent.",
+              "explanation_text": "Hubble's Law states that a galaxy's recession velocity (v) is directly proportional to its distance (d) from us, with H₀ (the Hubble constant) as the proportionality constant.",
+              "options": [
+                {"text": "Recession velocity and distance", "is_correct": true},
+                {"text": "Mass and temperature", "is_correct": false},
+                {"text": "Color and size", "is_correct": false},
+                {"text": "Age and luminosity", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "According to the modern understanding of cosmic expansion, galaxies are receding from each other primarily because:",
+              "difficulty": "hard",
+              "hint_text": "This is a subtle but important distinction from galaxies simply flying outward through fixed space.",
+              "explanation_text": "The modern interpretation is that space itself is expanding, stretching the distances between galaxies (and the light traveling through that space) - rather than galaxies moving through a fixed, unchanging space like debris from an explosion.",
+              "options": [
+                {"text": "Space itself is expanding, stretching the distances between them", "is_correct": true},
+                {"text": "They are all moving away from a fixed central explosion point through static space", "is_correct": false},
+                {"text": "They are being pushed by an external gas cloud", "is_correct": false},
+                {"text": "This is a measurement error with no real physical cause", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The radial velocity method for detecting exoplanets relies on:",
+              "difficulty": "medium",
+              "hint_text": "Recall the connection between this method and the Doppler effect on a star's spectral lines.",
+              "explanation_text": "The radial velocity method detects a planet indirectly through the tiny Doppler shift in its host star's spectral lines, caused by the star wobbling due to the planet's gravity.",
+              "options": [
+                {"text": "Doppler shifts in a star's spectral lines caused by its wobble", "is_correct": true},
+                {"text": "Directly photographing the planet", "is_correct": false},
+                {"text": "Measuring the planet's own emitted heat only", "is_correct": false},
+                {"text": "Detecting radio signals from the planet", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a star's spectral lines are shifted toward shorter, bluer wavelengths, the star is most likely:",
+              "difficulty": "medium",
+              "hint_text": "Recall which direction of motion causes a blueshift.",
+              "explanation_text": "A blueshift indicates the star (or its light source) is moving toward the observer - the opposite of the redshift caused by a receding source.",
+              "options": [
+                {"text": "Moving toward Earth", "is_correct": true},
+                {"text": "Moving away from Earth", "is_correct": false},
+                {"text": "Perfectly stationary relative to Earth", "is_correct": false},
+                {"text": "Cooling down rapidly", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why does the same Doppler principle apply to both sound waves (like an ambulance siren) and light waves (like a galaxy's spectrum)?",
+              "difficulty": "medium",
+              "hint_text": "Think about what property both sound and light share, despite being very different phenomena.",
+              "explanation_text": "The Doppler effect is a general property of waves - both sound and light are waves, and any wave's observed frequency and wavelength shift depending on the relative motion between source and observer, regardless of what specific type of wave it is.",
+              "options": [
+                {"text": "Both sound and light are waves, and Doppler shifting is a general wave property", "is_correct": true},
+                {"text": "Sound and light are actually the exact same physical phenomenon", "is_correct": false},
+                {"text": "This is purely a coincidence with no shared underlying cause", "is_correct": false},
+                {"text": "Only light experiences a true Doppler effect", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Vera C. Rubin Observatory's Legacy Survey of Space and Time is primarily designed to:",
+              "difficulty": "medium",
+              "hint_text": "Think about the sheer number of objects it aims to track, and what large-scale property it measures.",
+              "explanation_text": "The Legacy Survey repeatedly images the entire southern sky to track billions of galaxies, measuring their redshifts on a massive scale to map cosmic expansion and study dark energy.",
+              "options": [
+                {"text": "Track redshifts of billions of galaxies to map cosmic expansion and study dark energy", "is_correct": true},
+                {"text": "Send a physical probe to a single distant galaxy", "is_correct": false},
+                {"text": "Only study objects within our own solar system", "is_correct": false},
+                {"text": "Photograph individual exoplanets directly", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why is redshift such a useful practical tool for astronomers, beyond just confirming the universe is expanding?",
+              "difficulty": "hard",
+              "hint_text": "Think about what else, besides confirming expansion, Hubble's Law lets you calculate.",
+              "explanation_text": "Because Hubble's Law directly relates redshift to distance, measuring a galaxy's redshift gives astronomers a practical way to estimate distances to objects far too distant to measure by any other direct method.",
+              "options": [
+                {"text": "It provides a practical way to estimate distances to extremely distant objects", "is_correct": true},
+                {"text": "It has no other scientific use beyond the original 1929 discovery", "is_correct": false},
+                {"text": "It only works for objects within our own galaxy", "is_correct": false},
+                {"text": "It directly measures a galaxy's total mass", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A distant galaxy shows an unusually large redshift compared to galaxies at a similar apparent brightness. Based on Hubble's Law, what would this most likely suggest?",
+              "difficulty": "hard",
+              "hint_text": "Think about what large redshift implies about recession velocity, and therefore distance.",
+              "explanation_text": "A larger redshift implies a greater recession velocity, which by Hubble's Law implies a greater distance - meaning the galaxy is likely farther away than its brightness alone might suggest (possibly because it is intrinsically far more luminous than typical galaxies at that apparent brightness).",
+              "options": [
+                {"text": "The galaxy is likely much farther away than its apparent brightness alone suggests", "is_correct": true},
+                {"text": "The galaxy must be moving toward Earth at high speed", "is_correct": false},
+                {"text": "Redshift has no relationship to a galaxy's distance", "is_correct": false},
+                {"text": "The galaxy is definitely closer than average", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two distant galaxies are observed: Galaxy A shows a small redshift, Galaxy B shows a much larger redshift. Which galaxy is farther away?",
+              "difficulty": "medium",
+              "hint_text": "Apply Hubble's Law directly to the relationship between redshift and distance.",
+              "explanation_text": "Galaxy B, with the larger redshift, is farther away. By Hubble's Law, larger redshift corresponds to greater recession velocity, which corresponds to greater distance.",
+              "options": [
+                {"text": "Galaxy B (larger redshift)", "is_correct": true},
+                {"text": "Galaxy A (smaller redshift)", "is_correct": false},
+                {"text": "They must be exactly the same distance away", "is_correct": false},
+                {"text": "Redshift alone cannot indicate relative distance at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two distant galaxies are observed: Galaxy A shows a small redshift; Galaxy B shows a much larger redshift. Based only on Hubble's Law, how confident can you be that Galaxy B is farther away?",
+              "difficulty": "hard",
+              "hint_text": "Consider the direct proportionality Hubble's Law establishes between these two properties.",
+              "explanation_text": "Very confident - Hubble's Law (v = H₀d) establishes a direct proportionality between recession velocity (reflected in redshift) and distance. A significantly larger redshift for Galaxy B directly and reliably implies significantly greater distance, which is exactly why redshift became astronomers' standard tool for estimating cosmic distances.",
+              "options": [
+                {"text": "Very confident - Hubble's Law directly relates larger redshift to greater distance", "is_correct": true},
+                {"text": "Not confident at all - redshift and distance are unrelated", "is_correct": false},
+                {"text": "Confident, but only for galaxies within our own galaxy cluster", "is_correct": false},
+                {"text": "Confident only if the galaxies are also the same apparent brightness", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

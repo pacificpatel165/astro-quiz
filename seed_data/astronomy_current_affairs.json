@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "Astronomy Current Affairs",
+          "class_level": "11",
+          "description": "The biggest real space stories happening right now, verified and refreshed periodically. Last updated: July 2026. Unlike every other topic on this platform, this one is explicitly time-bound - check back for updates, and treat the date above as this topic's expiry warning, not a guarantee of freshness.",
+          "motivation_text": "Every other topic on this platform covers settled, permanent knowledge - trigonometry doesn't change, and neither does Newton's Third Law. This topic is different on purpose: astronomy is a living, moving field, and this is where we cover what's actually happening right now, not what was true when a textbook was printed. Because 'right now' keeps moving, this topic is refreshed periodically rather than being permanent - and we tell you exactly when it was last checked, so you always know how fresh the information is.",
+          "curiosity_questions": [
+            "In April 2026, four astronauts flew around the Moon for the first time in over 50 years. What do you think was actually different about this flight compared to the original Apollo missions?",
+            "A brand-new telescope in Chile just started a 10-year project to photograph the entire sky, over and over, every few nights. What could scientists possibly learn from watching the same sky repeat itself?",
+            "Saturn now has over 280 known moons - nearly three times more than Jupiter. Did Saturn suddenly grow new moons, or is something else going on?",
+            "On August 12, 2026, a total solar eclipse will be visible from Iceland and northern Spain - but not from India, or most of the world. Why can a total eclipse only ever be seen from one narrow strip of Earth at a time?",
+            "If you read this exact topic again in a year, do you expect everything on it to still be accurate?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "April 2026 - Humans return beyond Earth orbit",
+              "text": "NASA's Artemis II mission launched astronauts Reid Wiseman, Victor Glover, Christina Koch, and CSA astronaut Jeremy Hansen on a 10-day journey around the Moon and back - the first time humans have traveled beyond low Earth orbit since the Apollo program ended over 50 years ago. It's a crewed test flight, paving the way for Artemis III, which is planned to land astronauts on the Moon."
+            },
+            {
+              "title": "June 2026 - A new eye on the entire sky",
+              "text": "The Vera C. Rubin Observatory in Chile officially began its 10-year Legacy Survey of Space and Time (LSST) - repeatedly photographing the entire southern sky every few nights to build an ultra-high-definition time-lapse of the universe. Its goals include mapping billions of galaxies to study dark energy, and cataloguing millions of previously-undiscovered asteroids, comets, and other moving objects."
+            },
+            {
+              "title": "Ongoing through 2026 - Saturn's exploding moon count",
+              "text": "Saturn's confirmed moon count has climbed past 285, nearly three times Jupiter's roughly 100 - not because Saturn is gaining new moons, but because improved telescope techniques keep confirming tiny, previously-undetected moons that were already there. This is a genuinely live, still-changing number - the count may well be higher again by the time you read this."
+            },
+            {
+              "title": "Coming up - Total Solar Eclipse, August 12, 2026",
+              "text": "A total solar eclipse will sweep across Greenland, Iceland, and northern Spain on August 12, 2026 - Europe's first mainland total eclipse since 1999. It won't be visible from India, but it's a reminder of how narrow and specific a total eclipse's path always is, since it depends on the Moon's shadow falling on one exact strip of Earth's surface."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 500 160\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"500\" height=\"160\" fill=\"#0b1020\"/><line x1=\"30\" y1=\"90\" x2=\"470\" y2=\"90\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"90\" cy=\"90\" r=\"6\" fill=\"#4ade80\"/><text x=\"55\" y=\"75\" font-size=\"9\" fill=\"#4ade80\">Apr 2026</text><text x=\"40\" y=\"115\" font-size=\"9\" fill=\"#e8e8e8\">Artemis II crewed flyby</text><circle cx=\"220\" cy=\"90\" r=\"6\" fill=\"#7dd3fc\"/><text x=\"185\" y=\"75\" font-size=\"9\" fill=\"#7dd3fc\">Jun 2026</text><text x=\"165\" y=\"115\" font-size=\"9\" fill=\"#e8e8e8\">Rubin Observatory survey begins</text><circle cx=\"350\" cy=\"90\" r=\"6\" fill=\"#f5c542\"/><text x=\"320\" y=\"75\" font-size=\"9\" fill=\"#f5c542\">Ongoing</text><text x=\"300\" y=\"115\" font-size=\"9\" fill=\"#e8e8e8\">Saturn's moon count climbs</text><circle cx=\"450\" cy=\"90\" r=\"6\" fill=\"#f87171\"/><text x=\"415\" y=\"75\" font-size=\"9\" fill=\"#f87171\">Aug 12, 2026</text><text x=\"390\" y=\"115\" font-size=\"9\" fill=\"#e8e8e8\">Total solar eclipse</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">This is a live timeline - it moves forward, unlike every other topic here</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/hpd/eclipse/eclipse_map_20260812.jpg",
+              "caption": "NASA's map of the August 12, 2026 total solar eclipse - the red band shows where totality will be visible (Greenland, Iceland, northern Spain), while yellow curves show the much wider partial-eclipse region.",
+              "credit": "Credit: NASA's Scientific Visualization Studio"
+            }
+          ],
+          "space_mission_title": "Artemis II - Humanity's Return Beyond Earth Orbit",
+          "space_mission_text": "In April 2026, NASA's SLS rocket launched Artemis II, sending four astronauts on a 10-day journey around the Moon and back aboard the Orion spacecraft - the first crewed mission beyond low Earth orbit since the Apollo program, over 50 years earlier. It's a critical test flight for the systems that will eventually carry astronauts to the lunar surface again on Artemis III.",
+          "space_mission_url": "https://www.nasa.gov/mission/artemis-ii/",
+          "mission_fun_fact": "Artemis II broke NASA's own agency streaming record, with millions of people worldwide watching the launch and mission coverage live.",
+          "references": [
+            {"title": "NASA - Artemis II Mission", "url": "https://www.nasa.gov/mission/artemis-ii/", "category": "External"},
+            {"title": "NASA - Total Solar Eclipse on August 12, 2026", "url": "https://science.nasa.gov/eclipses/future-eclipses/total-solar-eclipse-on-august-12-2026/", "category": "External"},
+            {"title": "NASA - What's Up: Skywatching Tips", "url": "https://science.nasa.gov/skywatching/", "category": "External"},
+            {"title": "NASA - Latest Science News", "url": "https://science.nasa.gov/news/", "category": "External"}
+          ],
+          "challenge_question_text": "Unlike every other topic on this platform, this one will eventually become outdated. Before relying on anything in this topic for something important, what should you actually check first?",
+          "challenge_answer_text": "Check the 'Last updated' date at the top of this topic, and if it's more than a few months old, verify the specific fact directly on NASA's current news pages before trusting it.",
+          "challenge_reasoning_text": "This topic is deliberately built differently from the other 20+ topics on this platform - those cover permanent, settled knowledge (like Newton's Laws or trigonometry) that doesn't change. This one covers live, moving events, and is refreshed only periodically. The honest, correct way to use it is to always check its stated update date first - not to assume it's automatically current just because it's inside the same app as the permanent content. Being explicit about this is more trustworthy than quietly letting old information sit unmarked.",
+          "flashcards": [
+            {
+              "front": "What happened with NASA's Artemis II mission in April 2026?",
+              "back": "Four astronauts flew around the Moon and back aboard Orion - the first crewed mission beyond low Earth orbit in over 50 years."
+            },
+            {
+              "front": "What did the Vera C. Rubin Observatory begin in June 2026?",
+              "back": "Its 10-year Legacy Survey of Space and Time (LSST) - repeatedly photographing the entire southern sky to study dark energy and catalog moving objects like asteroids."
+            },
+            {
+              "front": "Why has Saturn's confirmed moon count climbed past 285 recently?",
+              "back": "Not because Saturn gained new moons, but because improved telescope techniques keep confirming tiny moons that were already there but too faint to detect before."
+            },
+            {
+              "front": "When and where is the next total solar eclipse?",
+              "back": "August 12, 2026, visible as a total eclipse across Greenland, Iceland, and northern Spain - Europe's first mainland total eclipse since 1999."
+            },
+            {
+              "front": "Why is this topic different from every other topic on this platform?",
+              "back": "It covers live, changing events rather than permanent knowledge, so it's refreshed periodically instead of staying fixed - always check its 'last updated' date."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "NASA's Artemis II mission, launched in April 2026, was historically significant because it was:",
+              "difficulty": "easy",
+              "hint_text": "Think about how long it had been since humans last traveled this far from Earth.",
+              "explanation_text": "Artemis II was the first crewed mission beyond low Earth orbit in over 50 years, sending four astronauts around the Moon and back aboard the Orion spacecraft.",
+              "options": [
+                {"text": "The first crewed mission beyond low Earth orbit in over 50 years", "is_correct": true},
+                {"text": "The first robotic mission ever sent to the Moon", "is_correct": false},
+                {"text": "The first mission to land humans on Mars", "is_correct": false},
+                {"text": "NASA's very first crewed spaceflight in its history", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "How many astronauts flew on the Artemis II mission around the Moon?",
+              "difficulty": "easy",
+              "hint_text": "Recall the crew included commander, pilot, and two mission specialists, one from Canada.",
+              "explanation_text": "Four astronauts flew on Artemis II: Reid Wiseman, Victor Glover, and Christina Koch from NASA, along with Jeremy Hansen from the Canadian Space Agency.",
+              "options": [
+                {"text": "Four", "is_correct": true},
+                {"text": "One", "is_correct": false},
+                {"text": "Twelve", "is_correct": false},
+                {"text": "Two", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "What did the Vera C. Rubin Observatory officially begin in June 2026?",
+              "difficulty": "medium",
+              "hint_text": "This is a very large-scale, long-duration observing project, not a single quick observation.",
+              "explanation_text": "The Rubin Observatory began its 10-year Legacy Survey of Space and Time (LSST), repeatedly imaging the entire southern sky to track billions of galaxies and millions of solar system objects.",
+              "options": [
+                {"text": "Its 10-year Legacy Survey of Space and Time (LSST)", "is_correct": true},
+                {"text": "A single one-time photograph of the Moon", "is_correct": false},
+                {"text": "A crewed mission to Mars", "is_correct": false},
+                {"text": "The retirement of the Hubble Space Telescope", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "One of the Vera Rubin Observatory's central scientific goals is to study:",
+              "difficulty": "medium",
+              "hint_text": "This relates to the mysterious force thought to be accelerating the universe's expansion.",
+              "explanation_text": "A primary goal of the Rubin Observatory's survey is studying dark energy - the mysterious force behind the accelerating expansion of the universe - by tracking the redshifts of billions of galaxies.",
+              "options": [
+                {"text": "Dark energy and the accelerating expansion of the universe", "is_correct": true},
+                {"text": "The internal composition of Earth's core", "is_correct": false},
+                {"text": "Weather patterns on Venus specifically", "is_correct": false},
+                {"text": "Ocean currents on Earth", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Saturn's confirmed moon count has climbed past 285 in recent years, far surpassing Jupiter. This is primarily because:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether Saturn is physically gaining new moons, or something else is happening.",
+              "explanation_text": "Saturn hasn't actually gained new moons - improved telescope techniques have simply confirmed dozens of tiny, previously undetected moons that were already orbiting Saturn but too small and faint to spot before.",
+              "options": [
+                {"text": "Improved telescope techniques are confirming tiny moons that were already there", "is_correct": true},
+                {"text": "Saturn is physically capturing new moons from nearby space in real time", "is_correct": false},
+                {"text": "Jupiter has been losing moons at the same rate Saturn gains them", "is_correct": false},
+                {"text": "This figure is simply a measurement error with no real basis", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "As of the most recent count discussed in this topic, roughly how does Saturn's moon count compare to Jupiter's?",
+              "difficulty": "medium",
+              "hint_text": "Think about the rough ratio, not an exact number - since this figure is still actively changing.",
+              "explanation_text": "Saturn's moon count (285+) is roughly three times Jupiter's (around 100) - though both numbers are still actively climbing as observation techniques continue to improve, so exact figures should always be checked against a current source.",
+              "options": [
+                {"text": "Saturn has roughly three times as many confirmed moons as Jupiter", "is_correct": true},
+                {"text": "Jupiter has far more confirmed moons than Saturn", "is_correct": false},
+                {"text": "They have exactly the same number of confirmed moons", "is_correct": false},
+                {"text": "Neither planet has any confirmed moons at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The total solar eclipse on August 12, 2026 will be visible as a total eclipse from:",
+              "difficulty": "medium",
+              "hint_text": "Recall the specific narrow path described for this event.",
+              "explanation_text": "The path of totality crosses Greenland, Iceland, and northern Spain (plus a small part of Portugal and northern Russia) - it will not be total anywhere in North America or India.",
+              "options": [
+                {"text": "Greenland, Iceland, and northern Spain", "is_correct": true},
+                {"text": "The entire continental United States", "is_correct": false},
+                {"text": "India and South Asia", "is_correct": false},
+                {"text": "Australia", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why can a total solar eclipse only ever be seen as 'total' from one narrow strip of Earth's surface, rather than everywhere at once?",
+              "difficulty": "hard",
+              "hint_text": "Think about the geometry of the Moon's shadow falling on a curved, spinning Earth.",
+              "explanation_text": "The Moon's shadow that produces totality (the umbra) is a very narrow cone that only intersects a thin strip of Earth's curved surface at any given moment - everywhere outside that narrow path sees only a partial eclipse or none at all.",
+              "options": [
+                {"text": "The Moon's shadow (umbra) is a narrow cone that only touches a thin strip of Earth's surface", "is_correct": true},
+                {"text": "Total eclipses are actually visible from the entire planet simultaneously", "is_correct": false},
+                {"text": "This is a deliberate restriction imposed by international astronomical agreement", "is_correct": false},
+                {"text": "The Sun physically changes shape depending on which country is observing it", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The August 12, 2026 eclipse is notable in Europe because it will be:",
+              "difficulty": "medium",
+              "hint_text": "Think about how recently mainland Europe has experienced a similar event.",
+              "explanation_text": "It will be Europe's first mainland total solar eclipse since 1999 - making it a rare, significant event for European skywatchers specifically.",
+              "options": [
+                {"text": "Europe's first mainland total solar eclipse since 1999", "is_correct": true},
+                {"text": "The very first total solar eclipse ever recorded in Europe", "is_correct": false},
+                {"text": "A completely routine, unremarkable annual event", "is_correct": false},
+                {"text": "Only visible from underwater locations in Europe", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "NASA can predict the exact timing of the August 12, 2026 eclipse down to the minute, years in advance - but nobody could have predicted in advance exactly when Saturn's 285th moon would be confirmed. What best explains this difference?",
+              "difficulty": "hard",
+              "hint_text": "Think about what kind of process each event actually depends on.",
+              "explanation_text": "Eclipses follow precise, deterministic orbital mechanics - the positions of the Sun, Moon, and Earth can be calculated far into the future with extreme accuracy. Moon discoveries, by contrast, depend on when telescope technology and observing campaigns happen to become capable of detecting an object that was already there - a matter of technological and observational timing, not predictable physics.",
+              "options": [
+                {"text": "Eclipses follow predictable orbital mechanics; moon discoveries depend on unpredictable technological timing", "is_correct": true},
+                {"text": "Eclipse timing is actually just as unpredictable as new moon discoveries", "is_correct": false},
+                {"text": "Saturn's moons move according to no known physical laws at all", "is_correct": false},
+                {"text": "Both events are equally impossible to predict in advance", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why is this specific topic - 'Astronomy Current Affairs' - designed and treated differently from every other topic on this platform?",
+              "difficulty": "medium",
+              "hint_text": "Think about the difference between permanent scientific knowledge and live, ongoing events.",
+              "explanation_text": "Unlike topics covering permanent, settled knowledge (like trigonometry or Newton's Laws), this topic covers live, ongoing events that keep changing - so it's refreshed periodically rather than staying fixed, and it explicitly states when it was last updated.",
+              "options": [
+                {"text": "It covers live, changing events rather than permanent, settled knowledge", "is_correct": true},
+                {"text": "It is actually identical in design to every other topic, with no real difference", "is_correct": false},
+                {"text": "It only contains questions with no correct answer", "is_correct": false},
+                {"text": "It is not really about astronomy at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Before relying on a specific fact from this topic for something important, what is the most responsible thing to do?",
+              "difficulty": "medium",
+              "hint_text": "Think about what piece of information on this topic tells you how trustworthy it currently is.",
+              "explanation_text": "Check this topic's stated 'last updated' date, and if it's been a while, verify the specific fact against a current, authoritative source like NASA's own news pages - exactly the same due diligence you'd apply to any other time-sensitive information.",
+              "options": [
+                {"text": "Check the 'last updated' date and verify against a current source if it's old", "is_correct": true},
+                {"text": "Assume it is permanently accurate, exactly like the other topics on this platform", "is_correct": false},
+                {"text": "Ignore the content entirely, since current affairs can never be trusted at all", "is_correct": false},
+                {"text": "Only trust it if it matches something you already believed beforehand", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Artemis II is described as a critical step toward Artemis III. What is Artemis III specifically planned to achieve?",
+              "difficulty": "medium",
+              "hint_text": "Think about what Artemis II tested, and what the next logical step in that campaign would be.",
+              "explanation_text": "Artemis III is planned to land astronauts on the lunar surface - Artemis II was a crewed flyby test of the same systems (SLS rocket, Orion spacecraft) needed to safely carry out that landing.",
+              "options": [
+                {"text": "Landing astronauts on the lunar surface", "is_correct": true},
+                {"text": "Sending the first robotic probe to Mars", "is_correct": false},
+                {"text": "Building a permanent space station orbiting Venus", "is_correct": false},
+                {"text": "Retiring the International Space Station", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a student read this exact topic a full year after its stated 'last updated' date, what would be the most reasonable assumption to make?",
+              "difficulty": "hard",
+              "hint_text": "Think about the realistic likelihood that fast-moving figures, like Saturn's exact moon count, have changed in that time.",
+              "explanation_text": "The most reasonable assumption is that some specific, fast-moving figures (like Saturn's exact moon count, or which missions are currently active) have likely changed, even if the broader story context remains a useful historical record - which is exactly why checking a current source before relying on specific numbers is the responsible approach.",
+              "options": [
+                {"text": "Some specific figures have likely changed and should be verified against a current source", "is_correct": true},
+                {"text": "Every fact is still guaranteed to be exactly accurate, with no need for double-checking", "is_correct": false},
+                {"text": "The entire topic would be automatically deleted after exactly one year", "is_correct": false},
+                {"text": "Nothing in astronomy ever changes, so no verification would ever be necessary", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Unlike every other topic on this platform, this one will eventually become outdated. Before relying on anything in this topic for something important, what should you actually check first?",
+              "difficulty": "hard",
+              "hint_text": "Think about the specific piece of information built into this topic's own description, designed for exactly this purpose.",
+              "explanation_text": "Check the 'Last updated' date stated at the top of this topic first. If it's been more than a few months, verify the specific fact you need directly against a current, authoritative source like NASA's own news pages, rather than assuming this topic is automatically as current as the platform's permanent, evergreen content.",
+              "options": [
+                {"text": "The topic's stated 'last updated' date, then verify against a current source if it's old", "is_correct": true},
+                {"text": "Nothing - this topic is exactly as permanently reliable as every other topic here", "is_correct": false},
+                {"text": "Only the total number of questions in the topic", "is_correct": false},
+                {"text": "Whether the topic's diagram uses your favorite color", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
