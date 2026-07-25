@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "Exoplanets & the Search for Life",
+          "class_level": "12",
+          "description": "How astronomers find planets around other stars without ever seeing them directly, and how they decide which of those thousands of worlds might actually be capable of hosting life.",
+          "motivation_text": "As of today, astronomers have confirmed over 6,000 planets orbiting other stars - and not one of them has ever been photographed up close. Every single one was found through indirect detective work: tiny dips in starlight, tiny wobbles in stellar motion. This topic is about how that detective work actually happens, and how scientists narrow down thousands of worlds to the small handful that might realistically host life.",
+          "curiosity_questions": [
+            "If exoplanets are far too small and faint to see directly next to their blazing-bright host star, how do astronomers find them at all?",
+            "TRAPPIST-1's planets orbit so close to their star that a 'year' there lasts just a few Earth days. Why doesn't that automatically mean they're too hot for liquid water?",
+            "Being inside a star's 'habitable zone' doesn't guarantee a planet actually has life. What else would you need to know?",
+            "Could astronomers ever detect signs of life on a planet light-years away, without ever sending a probe there?",
+            "NASA's TESS mission surveys almost the entire sky at once. Why not just stare really closely at one single star instead?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - The core problem: planets are impossibly faint",
+              "text": "A star is millions to billions of times brighter than any planet orbiting it. Trying to directly photograph an exoplanet next to its star is often compared to trying to spot a firefly next to a lighthouse beam, from thousands of kilometers away. Direct imaging is possible only in rare, favorable cases - astronomers needed indirect methods instead."
+            },
+            {
+              "title": "Step 2 - The transit method: watching for a tiny dip",
+              "text": "If a planet's orbit happens to be aligned edge-on to Earth, it will periodically pass directly in front of its star, blocking a tiny fraction of the starlight - often less than 1%. Missions like Kepler and TESS stare at hundreds of thousands of stars simultaneously, watching for exactly this kind of small, regular, repeating dip in brightness."
+            },
+            {
+              "title": "Step 3 - The radial velocity method: watching for a wobble",
+              "text": "A planet doesn't just orbit its star - its gravity tugs the star into a small orbit of its own. This causes the star to wobble very slightly toward and away from Earth, which shows up as a tiny, periodic Doppler shift in the star's spectral lines - the same spectroscopy principle from earlier topics, applied to detect an invisible planet through its star's motion."
+            },
+            {
+              "title": "Step 4 - Habitable zone and biosignatures",
+              "text": "A planet in the 'habitable zone' - not too close to its star, not too far - could have liquid water on its surface, a key ingredient for life as we know it. But being in that zone is only a starting point, not proof: astronomers also look for 'biosignatures' - specific gases like oxygen or methane in a planet's atmosphere, detected via spectroscopy, that would be difficult to explain without biological activity."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"200\" fill=\"#0b1020\"/><line x1=\"40\" y1=\"140\" x2=\"440\" y2=\"140\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"30\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><text x=\"180\" y=\"165\" font-size=\"11\" fill=\"#9aa0a6\">Time -&gt;</text><text x=\"10\" y=\"85\" font-size=\"11\" fill=\"#9aa0a6\" transform=\"rotate(-90 10 85)\">Brightness</text><path d=\"M 60 55 L 160 55 L 190 90 L 230 90 L 260 55 L 420 55\" fill=\"none\" stroke=\"#f5c542\" stroke-width=\"2.5\"/><text x=\"170\" y=\"110\" font-size=\"10\" fill=\"#f5c542\">Planet transits - tiny brightness dip</text><text x=\"10\" y=\"14\" font-size=\"10\" fill=\"#9aa0a6\">The transit method: a real light curve, greatly exaggerated for clarity</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA21429.jpg",
+              "caption": "An illustration of the TRAPPIST-1 system's seven Earth-sized planets, shown to scale, based on real transit observations from NASA's Spitzer Space Telescope and the ground-based TRAPPIST telescope. Three of these planets lie within the star's habitable zone.",
+              "credit": "Credit: NASA/JPL-Caltech"
+            }
+          ],
+          "space_mission_title": "NASA's TESS (Transiting Exoplanet Survey Satellite)",
+          "space_mission_text": "Launched in 2018, TESS surveys nearly the entire sky, monitoring the brightness of hundreds of thousands of nearby, bright stars for the telltale dips of the transit method. TESS is the direct successor to the historic Kepler mission, which stared deeply at one small patch of sky and alone was responsible for discovering thousands of the roughly 6,000+ exoplanets confirmed so far.",
+          "space_mission_url": "https://science.nasa.gov/missions/tess/nasas-planet-hunting-tess-reveals-dazzling-night-sky/",
+          "mission_fun_fact": "More than half of all confirmed exoplanets discovered to date were found using data from just two NASA missions: the retired Kepler telescope and the still-active TESS.",
+          "references": [
+            {"title": "NASA - Exoplanets", "url": "https://science.nasa.gov/exoplanets/", "category": "External"},
+            {"title": "NASA - 10 Things: All About TRAPPIST-1", "url": "https://science.nasa.gov/universe/exoplanets/10-things-all-about-trappist-1-2/", "category": "External"},
+            {"title": "NASA - The Search for Life in the Universe", "url": "https://science.nasa.gov/universe/search-for-life/", "category": "External"},
+            {"title": "Methods of Detecting Exoplanets - Wikipedia", "url": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets", "category": "External"}
+          ],
+          "challenge_question_text": "TESS detects a star that appears to dim very slightly on a perfectly regular schedule, exactly like a transiting planet would. However, follow-up observations show the dimming is significantly deeper than any reasonable planet could cause, and it comes with a corresponding slight increase in the star's apparent temperature signature. What might be happening instead of a genuine planet transit?",
+          "challenge_answer_text": "The signal is likely a false positive caused by an eclipsing binary star system, not a planet.",
+          "challenge_reasoning_text": "A planet, even a large gas giant, is still far smaller than a star and can only block a very small, shallow fraction of its light. A dip this deep - especially paired with a changing temperature signature - is a classic sign that the 'transiting' object is actually a second, smaller star eclipsing a larger one, not a planet. This is exactly why real transit detections always require careful follow-up observations before being confirmed as genuine exoplanets, rather than accepting the first promising-looking dip in brightness.",
+          "flashcards": [
+            {
+              "front": "What is an exoplanet?",
+              "back": "A planet that orbits a star other than the Sun."
+            },
+            {
+              "front": "What is the transit method for detecting exoplanets?",
+              "back": "Detecting a planet indirectly by the tiny, periodic dip in a star's brightness as the planet passes in front of it."
+            },
+            {
+              "front": "What is the radial velocity method?",
+              "back": "Detecting a planet indirectly by the tiny wobble it causes in its star's motion, revealed through Doppler shifts in the star's spectral lines."
+            },
+            {
+              "front": "What is a star's 'habitable zone'?",
+              "back": "The range of distances from a star where a planet could have liquid water on its surface - not too hot, not too cold."
+            },
+            {
+              "front": "What is TRAPPIST-1, and why is it famous?",
+              "back": "A small, cool star with 7 Earth-sized planets, 3 of which lie within its habitable zone - one of the most studied exoplanet systems ever found."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "An exoplanet is defined as:",
+              "difficulty": "easy",
+              "hint_text": "Think about what makes this different from a planet in our own solar system.",
+              "explanation_text": "An exoplanet is simply a planet that orbits a star other than the Sun - anywhere else in the galaxy or universe.",
+              "options": [
+                {"text": "A planet orbiting a star other than the Sun", "is_correct": true},
+                {"text": "A moon orbiting a planet in our solar system", "is_correct": false},
+                {"text": "A planet with no host star at all", "is_correct": false},
+                {"text": "Any object located outside the Milky Way", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The transit method detects an exoplanet by observing:",
+              "difficulty": "easy",
+              "hint_text": "Think about what happens to a star's light when something passes directly in front of it.",
+              "explanation_text": "The transit method detects a tiny, periodic dip in a star's brightness, caused by a planet passing directly in front of it (from Earth's point of view), blocking a small fraction of the starlight.",
+              "options": [
+                {"text": "A tiny, periodic dip in the star's brightness", "is_correct": true},
+                {"text": "A sudden, permanent increase in the star's brightness", "is_correct": false},
+                {"text": "A direct photograph of the planet itself", "is_correct": false},
+                {"text": "A change in the star's chemical composition", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The radial velocity method detects an exoplanet by observing:",
+              "difficulty": "medium",
+              "hint_text": "This method relies on the planet's gravity affecting the star itself, not the planet's own light.",
+              "explanation_text": "The radial velocity method detects the tiny wobble a planet's gravity induces in its host star, revealed through small, periodic Doppler shifts in the star's spectral lines.",
+              "options": [
+                {"text": "Tiny, periodic Doppler shifts in the star's spectral lines caused by its wobble", "is_correct": true},
+                {"text": "A direct image of the planet's surface", "is_correct": false},
+                {"text": "The planet's own emitted radio signals", "is_correct": false},
+                {"text": "Changes in the planet's rotation speed", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A star's 'habitable zone' is best described as:",
+              "difficulty": "easy",
+              "hint_text": "Think about the key requirement for liquid water to exist on a planet's surface.",
+              "explanation_text": "The habitable zone is the range of orbital distances from a star where a planet's temperature could allow liquid water to exist on its surface - not so close that water boils away, not so far that it freezes solid.",
+              "options": [
+                {"text": "The range of distances where a planet could have liquid surface water", "is_correct": true},
+                {"text": "Any region of space with breathable oxygen already present", "is_correct": false},
+                {"text": "The exact orbital distance of Earth specifically, and nowhere else", "is_correct": false},
+                {"text": "The region immediately surrounding a black hole", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "TRAPPIST-1 is notable because it is a star system with:",
+              "difficulty": "easy",
+              "hint_text": "This system made headlines for having an unusually large number of Earth-sized planets.",
+              "explanation_text": "TRAPPIST-1 is a small, cool star with seven Earth-sized planets, three of which lie within its habitable zone - making it one of the most studied and exciting known exoplanet systems.",
+              "options": [
+                {"text": "Seven Earth-sized planets, three in the habitable zone", "is_correct": true},
+                {"text": "A single Jupiter-sized planet and nothing else", "is_correct": false},
+                {"text": "No confirmed planets at all", "is_correct": false},
+                {"text": "One planet that is confirmed to host life", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "NASA's TESS mission primarily searches for exoplanets by:",
+              "difficulty": "medium",
+              "hint_text": "Recall which detection method TESS is specifically built to use.",
+              "explanation_text": "TESS surveys nearly the entire sky, monitoring the brightness of hundreds of thousands of stars to detect the periodic dimming characteristic of the transit method.",
+              "options": [
+                {"text": "Surveying nearly the whole sky for transit-method brightness dips", "is_correct": true},
+                {"text": "Sending physical probes to each candidate star", "is_correct": false},
+                {"text": "Only using the radial velocity method exclusively", "is_correct": false},
+                {"text": "Directly photographing every planet it finds", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Compared to TESS, NASA's earlier Kepler mission operated by:",
+              "difficulty": "medium",
+              "hint_text": "Think about the tradeoff between surveying a huge area versus a small one very deeply.",
+              "explanation_text": "Kepler stared deeply and continuously at one relatively small patch of sky, rather than surveying nearly the whole sky like TESS - a different strategy that still resulted in thousands of confirmed exoplanet discoveries.",
+              "options": [
+                {"text": "Staring deeply at one small patch of sky", "is_correct": true},
+                {"text": "Surveying the entire sky simultaneously, just like TESS", "is_correct": false},
+                {"text": "Using only the direct-imaging method", "is_correct": false},
+                {"text": "Orbiting Jupiter to study its moons", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The transit method works best (produces the clearest, most detectable signal) for planets that are:",
+              "difficulty": "medium",
+              "hint_text": "Think about which combination of planet size and orbital distance would block the most starlight, most often.",
+              "explanation_text": "Larger planets orbiting close to their star produce deeper, more frequent brightness dips - making them easier to detect than small planets or those in very long, distant orbits.",
+              "options": [
+                {"text": "Large and orbiting close to their star", "is_correct": true},
+                {"text": "Extremely small and orbiting very far from their star", "is_correct": false},
+                {"text": "Planet size and orbital distance make no difference at all", "is_correct": false},
+                {"text": "Only planets with no atmosphere at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A 'biosignature' in exoplanet science refers to:",
+              "difficulty": "medium",
+              "hint_text": "Think about what kind of atmospheric evidence would hint at biological activity, not just habitability.",
+              "explanation_text": "A biosignature is a specific, detectable sign - typically a particular gas like oxygen or methane in a planet's atmosphere - that would be difficult to explain without ongoing biological activity.",
+              "options": [
+                {"text": "A detectable atmospheric sign, like a specific gas, suggestive of biological activity", "is_correct": true},
+                {"text": "Any planet located inside a habitable zone, automatically", "is_correct": false},
+                {"text": "A direct photograph of an alien organism", "is_correct": false},
+                {"text": "The exact mass of a planet", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why does a planet being in its star's habitable zone NOT automatically prove it has life?",
+              "difficulty": "medium",
+              "hint_text": "Think about what other planetary factors matter beyond just orbital distance.",
+              "explanation_text": "The habitable zone only indicates that liquid water COULD exist there in principle - it says nothing about a planet's actual atmosphere, composition, geology, or whether life has ever actually arisen. Many other conditions must also be favorable.",
+              "options": [
+                {"text": "It only means liquid water could exist there, not that all other conditions for life are met", "is_correct": true},
+                {"text": "The habitable zone concept has since been fully disproven", "is_correct": false},
+                {"text": "Every planet in a habitable zone is already confirmed to have life", "is_correct": false},
+                {"text": "Habitable zones do not actually depend on distance from the star", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Spectroscopy - the same technique from earlier topics about reading a star's composition - is applied to exoplanets in order to:",
+              "difficulty": "hard",
+              "hint_text": "Think about what light passing through or reflecting off a planet's atmosphere can reveal.",
+              "explanation_text": "By analyzing starlight that has passed through or reflected off a planet's atmosphere, spectroscopy can reveal which gases are present - the same physics used to determine a star's own composition, now applied to detect a planet's atmospheric makeup and search for potential biosignatures.",
+              "options": [
+                {"text": "Determine the gases present in a planet's atmosphere", "is_correct": true},
+                {"text": "Directly measure a planet's exact age", "is_correct": false},
+                {"text": "Measure a planet's magnetic field strength only", "is_correct": false},
+                {"text": "Take a literal photograph of the planet's surface", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why is direct imaging (simply photographing an exoplanet) so much harder than either the transit or radial velocity methods?",
+              "difficulty": "hard",
+              "hint_text": "Think about the enormous brightness contrast between a star and any planet orbiting it.",
+              "explanation_text": "A star vastly outshines any planet orbiting it - often by factors of millions to billions - making it extremely difficult to distinguish the planet's faint light from the star's overwhelming glare, except in rare, especially favorable cases.",
+              "options": [
+                {"text": "A planet is vastly fainter than its host star, making it very hard to distinguish", "is_correct": true},
+                {"text": "Planets emit no light of any kind whatsoever", "is_correct": false},
+                {"text": "Direct imaging is actually easier, not harder, than the other methods", "is_correct": false},
+                {"text": "Telescopes are physically incapable of pointing at exoplanet systems", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "TESS detects a star dimming on a perfectly regular schedule, but the dip is far deeper than any reasonable planet could cause, alongside a shift in the star's apparent temperature. What does this combination most likely indicate?",
+              "difficulty": "hard",
+              "hint_text": "Think about what else, besides a planet, could periodically block a significant fraction of a star's light.",
+              "explanation_text": "A dip this deep, combined with a temperature signature change, is a classic sign of an eclipsing binary star system rather than a genuine planet - a second star is periodically passing in front of the first, blocking far more light than any planet could.",
+              "options": [
+                {"text": "It is likely an eclipsing binary star system, not a planet", "is_correct": true},
+                {"text": "It confirms an unusually large, confirmed exoplanet", "is_correct": false},
+                {"text": "It indicates a fault in the telescope with no astronomical explanation", "is_correct": false},
+                {"text": "It is definitive proof of life on the transiting object", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Which best explains why real exoplanet detections always require careful follow-up observations before being confirmed, rather than accepting the first candidate signal?",
+              "difficulty": "medium",
+              "hint_text": "Think about what other astronomical phenomena could mimic a genuine planet's signal.",
+              "explanation_text": "Various non-planetary phenomena - such as eclipsing binary stars, stellar activity, or instrumental noise - can produce signals that superficially resemble a transiting planet or a radial-velocity wobble, so follow-up confirmation is essential to rule out these false positives.",
+              "options": [
+                {"text": "Other phenomena, like binary stars, can mimic a planet's signal and must be ruled out", "is_correct": true},
+                {"text": "NASA requires follow-up purely as a bureaucratic formality with no scientific basis", "is_correct": false},
+                {"text": "The transit method never actually produces any false signals", "is_correct": false},
+                {"text": "Follow-up observations are only needed for very distant stars", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "TESS detects a very regular dimming signal from a star, significantly deeper than any planet could cause, along with a corresponding change in the star's temperature signature. What is the most scientifically sound conclusion?",
+              "difficulty": "hard",
+              "hint_text": "Weigh the evidence against what a genuine planet transit would typically look like.",
+              "explanation_text": "This pattern - excessive depth combined with a temperature shift - is the signature of an eclipsing binary star system, not a planet. A planet, however large, cannot block enough starlight to produce this deep a dip, making a second star the far more likely explanation.",
+              "options": [
+                {"text": "The signal is most likely a false positive from an eclipsing binary star system", "is_correct": true},
+                {"text": "This confirms an enormous new exoplanet, larger than any known before", "is_correct": false},
+                {"text": "The star itself must be malfunctioning in some way", "is_correct": false},
+                {"text": "This is conclusive, confirmed evidence of alien technology", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

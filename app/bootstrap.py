@@ -39,6 +39,8 @@ SEED_FILES = [
     "astronomy_maths_conic_sections.json",
     "astronomy_physics_rotational_motion.json",
     "astronomy_black_holes.json",
+    "astronomy_maths_vectors.json",
+    "astronomy_exoplanets.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even

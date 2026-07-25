@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        {
+          "name": "Vectors & Navigating in 3D Space",
+          "class_level": "12",
+          "description": "How vector addition - the same triangle and parallelogram laws from your Vector Algebra chapter - lets spacecraft steal speed from planets for free, and how real navigation always happens in three dimensions, not two.",
+          "motivation_text": "You've learned to add vectors using the triangle law and parallelogram law, and to work in three dimensions with x, y, and z components. Real spacecraft navigators use exactly this math to plan missions - including one genuinely strange trick: stealing speed from a planet's own motion around the Sun, using nothing but vector addition, without burning a single drop of fuel.",
+          "curiosity_questions": [
+            "How can a spacecraft like Voyager gain speed from a planet 'for free', without using any fuel, just by flying past it?",
+            "If you add two vectors that point in exactly opposite directions, what happens to the resultant?",
+            "Mission planners describe a spacecraft's course correction as a 'delta-v vector.' What do you think that phrase actually means?",
+            "Could a gravity assist flyby ever be used to slow a spacecraft down instead of speeding it up?",
+            "Why can't a flat, two-dimensional map ever fully describe how a satellite orbits Earth?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Vectors carry direction; scalars don't",
+              "text": "A scalar quantity, like speed, is just a number. A vector quantity, like velocity, has both a magnitude AND a direction. This distinction matters enormously in space: a spacecraft's speed alone tells you almost nothing useful - you need to know exactly which way it's pointing too."
+            },
+            {
+              "title": "Step 2 - Adding vectors: triangle and parallelogram laws",
+              "text": "To add two vectors, place them head-to-tail (triangle law): the resultant vector runs from the start of the first to the end of the second. This is exactly the tool used to combine a spacecraft's own velocity with an external influence, like a planet's gravity, to find its true resulting motion."
+            },
+            {
+              "title": "Step 3 - The gravity assist: vector addition, for free",
+              "text": "As a spacecraft flies past a planet, the planet's gravity bends the spacecraft's velocity vector - changing its direction significantly, but barely changing its speed, relative to the planet. The real gain in speed comes from a second step: adding the planet's own large velocity vector (as it orbits the Sun) onto the spacecraft's velocity. That vector addition is what gives the spacecraft a genuine, lasting speed boost relative to the Sun - with zero fuel spent."
+            },
+            {
+              "title": "Step 4 - Real navigation always happens in 3D",
+              "text": "A spacecraft's position, velocity, and every course-correction burn must be described with three components - x, y, and z - because space itself is three-dimensional. This is exactly the '3D Geometry' math from your syllabus, applied directly: real mission designers work with 3D position and velocity vectors every single day."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"220\" fill=\"#0b1020\"/><line x1=\"60\" y1=\"180\" x2=\"200\" y2=\"180\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"90\" y=\"200\" font-size=\"10\" fill=\"#7dd3fc\">V_in (spacecraft, toward planet)</text><line x1=\"200\" y1=\"180\" x2=\"320\" y2=\"60\" stroke=\"#f5c542\" stroke-width=\"2\"/><text x=\"320\" y=\"55\" font-size=\"10\" fill=\"#f5c542\">V_planet (Jupiter's own solar orbit)</text><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"60\" stroke=\"#4ade80\" stroke-width=\"3\"/><text x=\"20\" y=\"110\" font-size=\"11\" fill=\"#4ade80\">Resultant: boosted velocity</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">Head-to-tail vector addition: this is the entire gravity-assist trick</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/bosf/images/Gravity-Assist-Cartoon-1095x502-1.png",
+              "caption": "NASA's own educational illustration of a gravity-assist flyby, showing exactly how vector addition of a spacecraft's velocity and a planet's orbital velocity produces a genuine speed boost.",
+              "credit": "Concept by Charles Kohlhase, based on artwork by Gary Hovland. Credit: NASA"
+            }
+          ],
+          "space_mission_title": "Voyager's Gravity-Assisted Grand Tour",
+          "space_mission_text": "Voyager 2's launch vehicle alone could only provide enough energy to reach Jupiter. By carefully timing its launch to use Jupiter's own velocity vector as a boost, then repeating the trick at Saturn and Uranus, Voyager 2 reached Neptune in 12 years instead of the 30 years a direct flight would have taken - entirely through vector addition, without extra fuel.",
+          "space_mission_url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
+          "mission_fun_fact": "The rare planetary alignment that made Voyager's multi-planet gravity-assist tour possible only happens once every 175 years - the next opportunity for a similar tour won't arrive again for well over a century.",
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Mathematics - Vector Algebra, Three Dimensional Geometry)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "NASA - Basics of Spaceflight: A Gravity Assist Primer", "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/", "category": "External"},
+            {"title": "NASA - Planetary Voyage (Voyager Mission)", "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/", "category": "External"},
+            {"title": "Euclidean Vector - Wikipedia", "url": "https://en.wikipedia.org/wiki/Euclidean_vector", "category": "External"}
+          ],
+          "challenge_question_text": "During a gravity-assist flyby, a spacecraft's speed relative to the planet itself barely changes at all - yet the spacecraft ends up genuinely faster relative to the Sun afterward. Without doing any calculation, explain how both of these facts can be true at once.",
+          "challenge_answer_text": "The spacecraft's speed relative to the planet stays nearly the same, but its speed relative to the Sun increases because the planet's own large velocity vector (as it orbits the Sun) gets added onto the spacecraft's velocity.",
+          "challenge_reasoning_text": "These are two different reference frames, and vector addition explains the apparent contradiction. Relative to the planet, gravity only bends the spacecraft's velocity vector's direction - its magnitude in that frame is essentially unchanged. But the planet itself is moving very fast around the Sun. Adding the planet's velocity vector onto the spacecraft's post-flyby velocity (both vectors, added head-to-tail) produces a new resultant vector that is genuinely larger relative to the Sun - a real, lasting speed gain, even though nothing changed relative to the planet.",
+          "flashcards": [
+            {
+              "front": "What's the key difference between a vector and a scalar quantity?",
+              "back": "A vector has both magnitude and direction; a scalar has only magnitude. Velocity is a vector, speed is a scalar."
+            },
+            {
+              "front": "How do you add two vectors using the triangle law?",
+              "back": "Place them head-to-tail; the resultant vector runs directly from the start of the first vector to the end of the second."
+            },
+            {
+              "front": "What is a gravity assist maneuver, described in vector terms?",
+              "back": "Adding a planet's own velocity vector (as it orbits the Sun) onto a spacecraft's velocity vector, boosting the spacecraft's speed without using any fuel."
+            },
+            {
+              "front": "During a flyby, what stays almost unchanged relative to the planet - the spacecraft's speed, or its direction?",
+              "back": "Its speed (magnitude) barely changes relative to the planet; its direction changes significantly - the real speed gain only appears once you add the planet's own velocity vector."
+            },
+            {
+              "front": "Why do real spacecraft navigators always need 3D vectors, not 2D?",
+              "back": "Because spacecraft trajectories exist in three-dimensional space - position, velocity, and course corrections all require three components (x, y, z) to describe accurately."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "The key difference between a vector and a scalar quantity is that a vector has:",
+              "difficulty": "easy",
+              "hint_text": "Think about what velocity tells you that speed alone does not.",
+              "explanation_text": "A vector quantity has both magnitude and direction, unlike a scalar, which has magnitude only. Velocity (a vector) tells you both how fast and which way; speed (a scalar) tells you only how fast.",
+              "options": [
+                {"text": "Both magnitude and direction", "is_correct": true},
+                {"text": "Only magnitude, no direction", "is_correct": false},
+                {"text": "Only direction, no magnitude", "is_correct": false},
+                {"text": "Neither magnitude nor direction", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Which of these is a scalar quantity, not a vector?",
+              "difficulty": "easy",
+              "hint_text": "This quantity only tells you a number, with no sense of direction attached.",
+              "explanation_text": "Speed is a scalar - it's just a number (like 30,000 km/h) with no associated direction. Velocity, displacement, and force are all vectors.",
+              "options": [
+                {"text": "Speed", "is_correct": true},
+                {"text": "Velocity", "is_correct": false},
+                {"text": "Displacement", "is_correct": false},
+                {"text": "Force", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The triangle law of vector addition states that two vectors should be added by:",
+              "difficulty": "medium",
+              "hint_text": "Think about how the vectors are positioned relative to each other before finding the resultant.",
+              "explanation_text": "The triangle law places the two vectors head-to-tail; the resultant vector is drawn from the starting point of the first vector to the ending point of the second.",
+              "options": [
+                {"text": "Placing them head-to-tail and drawing the resultant from start to end", "is_correct": true},
+                {"text": "Multiplying their magnitudes together", "is_correct": false},
+                {"text": "Always placing them at a fixed 90-degree angle", "is_correct": false},
+                {"text": "Simply ignoring their directions entirely", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The primary purpose of a gravity assist maneuver is to:",
+              "difficulty": "easy",
+              "hint_text": "Think about what a spacecraft gains, and what resource it saves by using this technique.",
+              "explanation_text": "A gravity assist boosts a spacecraft's speed (or alters its trajectory) by using a planet's gravity and its own orbital velocity - without expending any spacecraft fuel.",
+              "options": [
+                {"text": "Boost a spacecraft's speed without using fuel", "is_correct": true},
+                {"text": "Permanently trap the spacecraft in orbit around that planet", "is_correct": false},
+                {"text": "Refuel the spacecraft using the planet's atmosphere", "is_correct": false},
+                {"text": "Slow the spacecraft down to a complete stop", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "During a gravity-assist flyby, relative to the planet itself, the spacecraft's speed:",
+              "difficulty": "medium",
+              "hint_text": "Distinguish carefully between what changes and what stays the same, in the planet's own reference frame.",
+              "explanation_text": "Relative to the planet, the spacecraft's speed (magnitude of velocity) is nearly unchanged after the flyby - only its direction changes significantly. The real, lasting speed gain only becomes apparent once you switch to the Sun's reference frame.",
+              "options": [
+                {"text": "Stays nearly the same; only its direction changes", "is_correct": true},
+                {"text": "Increases permanently and dramatically", "is_correct": false},
+                {"text": "Drops to zero", "is_correct": false},
+                {"text": "Becomes negative", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The spacecraft's actual, lasting increase in speed relative to the Sun comes from:",
+              "difficulty": "medium",
+              "hint_text": "Think about which large vector gets added onto the spacecraft's velocity during the flyby.",
+              "explanation_text": "The real speed boost comes from vector-adding the planet's own large orbital velocity (around the Sun) onto the spacecraft's velocity - this is the step that produces a genuinely larger resultant vector relative to the Sun.",
+              "options": [
+                {"text": "Adding the planet's own orbital velocity vector onto the spacecraft's velocity", "is_correct": true},
+                {"text": "The spacecraft's engines firing during the flyby", "is_correct": false},
+                {"text": "Solar radiation pressure alone", "is_correct": false},
+                {"text": "Friction with the planet's atmosphere", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Voyager 2 used gravity assists at which sequence of planets to reach Neptune?",
+              "difficulty": "medium",
+              "hint_text": "Recall the order of the outer planets it needed to pass to complete its 'Grand Tour'.",
+              "explanation_text": "Voyager 2 used successive gravity assists at Jupiter, Saturn, and Uranus to build up enough speed to reach Neptune - reducing the total travel time from roughly 30 years to about 12.",
+              "options": [
+                {"text": "Jupiter, then Saturn, then Uranus", "is_correct": true},
+                {"text": "Only Mars", "is_correct": false},
+                {"text": "Mercury, then Venus", "is_correct": false},
+                {"text": "It used no gravity assists at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If two vectors of equal magnitude point in exactly opposite directions, their vector sum (resultant) is:",
+              "difficulty": "medium",
+              "hint_text": "Think about what happens when they're placed head-to-tail.",
+              "explanation_text": "Two equal-magnitude vectors pointing in exactly opposite directions cancel each other out completely - their resultant vector has a magnitude of zero.",
+              "options": [
+                {"text": "Zero", "is_correct": true},
+                {"text": "Double the magnitude of either vector", "is_correct": false},
+                {"text": "Equal to just one of the original vectors, unchanged", "is_correct": false},
+                {"text": "Impossible to determine", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If two vectors point in exactly the same direction, the magnitude of their resultant is:",
+              "difficulty": "medium",
+              "hint_text": "This is the simplest possible case of vector addition.",
+              "explanation_text": "When two vectors point in the same direction, their magnitudes simply add together - the resultant's magnitude is the sum of the two original magnitudes.",
+              "options": [
+                {"text": "The sum of their two magnitudes", "is_correct": true},
+                {"text": "The difference of their two magnitudes", "is_correct": false},
+                {"text": "Always zero", "is_correct": false},
+                {"text": "The product of their two magnitudes", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Real spacecraft navigation requires vectors described in three dimensions (x, y, z), rather than just two, primarily because:",
+              "difficulty": "medium",
+              "hint_text": "Think about the actual physical space a spacecraft travels through.",
+              "explanation_text": "Spacecraft trajectories exist in genuine three-dimensional space, not on a flat plane - so accurately describing position, velocity, and course corrections requires three components, matching the '3D Geometry' math from the syllabus.",
+              "options": [
+                {"text": "Spacecraft trajectories exist in real three-dimensional space", "is_correct": true},
+                {"text": "Two-dimensional math is mathematically impossible to use", "is_correct": false},
+                {"text": "NASA prefers 3D calculations purely by convention", "is_correct": false},
+                {"text": "It is not actually necessary; 2D is always sufficient", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A 'delta-v vector' in spacecraft navigation most likely refers to:",
+              "difficulty": "hard",
+              "hint_text": "Think about what 'delta' commonly represents in mathematics, combined with 'v' for velocity.",
+              "explanation_text": "'Delta' conventionally represents a change in a quantity, so a 'delta-v vector' represents the change in a spacecraft's velocity vector - typically the result of a planned engine burn or course correction.",
+              "options": [
+                {"text": "The change in a spacecraft's velocity vector, from a burn or maneuver", "is_correct": true},
+                {"text": "The spacecraft's total distance traveled", "is_correct": false},
+                {"text": "The exact color of the spacecraft's hull", "is_correct": false},
+                {"text": "A fixed constant that never changes throughout a mission", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Galileo spacecraft famously used a gravity assist flyby of Jupiter's moon Io to decrease its speed relative to Jupiter, rather than increase it. Based on vector addition, what does this tell you about gravity assists?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether the added vector always has to point in a speed-boosting direction.",
+              "explanation_text": "Gravity assists can be used to either speed up or slow down a spacecraft, depending on the geometry of the flyby - if the moon or planet's velocity vector effectively subtracts from, rather than adds to, the spacecraft's velocity, the maneuver reduces speed instead of boosting it.",
+              "options": [
+                {"text": "Gravity assists can decrease speed just as easily as increase it, depending on flyby geometry", "is_correct": true},
+                {"text": "Gravity assists can only ever increase a spacecraft's speed", "is_correct": false},
+                {"text": "This particular claim about Galileo must be incorrect", "is_correct": false},
+                {"text": "Moons cannot be used for gravity assists, only full-sized planets", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "During a gravity-assist flyby, a spacecraft's velocity vector's DIRECTION changes significantly, but its MAGNITUDE (relative to the planet) barely changes at all. What is the best explanation for why both of these can be true simultaneously?",
+              "difficulty": "hard",
+              "hint_text": "Think about what gravity is actually doing to the spacecraft's path during the encounter, in the planet's own frame.",
+              "explanation_text": "In the planet's own reference frame, gravity acts purely to bend the spacecraft's path (changing direction), while energy conservation in that frame keeps the spacecraft's speed relative to the planet essentially the same before and after the encounter - exactly like a ball rolling into a valley and back out, ending at nearly the same speed it started with, just moving a different way.",
+              "options": [
+                {"text": "In the planet's frame, gravity bends the path (direction) while energy conservation keeps the relative speed nearly the same", "is_correct": true},
+                {"text": "The spacecraft's engines are firing constantly throughout the encounter", "is_correct": false},
+                {"text": "This is a measurement error, and one of the two facts must be false", "is_correct": false},
+                {"text": "Direction and magnitude can never both be described by a single vector", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Vector cross products (used to find a vector perpendicular to two given vectors) have a direct application in spacecraft operations for:",
+              "difficulty": "hard",
+              "hint_text": "Think about what a spacecraft needs to determine about its own physical position in space.",
+              "explanation_text": "Cross products are used in determining a spacecraft's orientation (attitude) in 3D space - for example, finding a vector perpendicular to two known reference directions, which is essential for pointing instruments, solar panels, or antennas correctly.",
+              "options": [
+                {"text": "Determining a spacecraft's orientation (attitude) in 3D space", "is_correct": true},
+                {"text": "Measuring the spacecraft's total fuel remaining", "is_correct": false},
+                {"text": "Calculating the spacecraft's exact launch date", "is_correct": false},
+                {"text": "Determining the color of a planet's surface", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "During a gravity-assist flyby, a spacecraft's speed relative to the planet barely changes - yet the spacecraft ends up genuinely faster relative to the Sun. What resolves this apparent contradiction?",
+              "difficulty": "hard",
+              "hint_text": "Recall the two different reference frames involved, and which vector only appears in one of them.",
+              "explanation_text": "These are two different reference frames. Relative to the planet, only the spacecraft's direction changes meaningfully. But the planet's own large velocity vector (around the Sun) gets added onto the spacecraft's velocity, producing a genuinely larger resultant vector relative to the Sun - explaining the real, lasting speed gain in that frame.",
+              "options": [
+                {"text": "The planet's own orbital velocity vector gets added onto the spacecraft's velocity, boosting it relative to the Sun", "is_correct": true},
+                {"text": "The spacecraft secretly uses fuel during the flyby", "is_correct": false},
+                {"text": "One of the two observations must simply be incorrect", "is_correct": false},
+                {"text": "Speed relative to the Sun and relative to the planet are always identical", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
