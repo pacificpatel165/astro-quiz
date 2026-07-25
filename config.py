@@ -1,4 +1,5 @@
 import os
+
 from dotenv import load_dotenv
 
 basedir = os.path.abspath(os.path.dirname(__file__))
@@ -18,7 +19,9 @@ class Config:
         # Render/Neon sometimes give old-style "postgres://" — SQLAlchemy needs "postgresql://"
         _db_url = _db_url.replace("postgres://", "postgresql://", 1)
 
-    SQLALCHEMY_DATABASE_URI = _db_url or f"sqlite:///{os.path.join(basedir, 'instance', 'astro_quiz.db')}"
+    SQLALCHEMY_DATABASE_URI = (
+        _db_url or f"sqlite:///{os.path.join(basedir, 'instance', 'astro_quiz.db')}"
+    )
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
     # Number of flashcard questions served per quiz session

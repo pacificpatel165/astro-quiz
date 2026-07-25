@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/image-detail/amf-559af112-02bf-42f9-940a-1b98b7f12b6e/",
           "mission_fun_fact": "A single kilonova like GW170817 is estimated to have produced more than 100 Earths' worth of pure gold, silver, platinum, and other heavy elements in the space of just a few seconds.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Chemistry - Classification of Elements and Periodicity)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "Nucleosynthesis - Wikipedia", "url": "https://en.wikipedia.org/wiki/Nucleosynthesis", "category": "External"},
-            {"title": "NASA - Hubble Images of Gravitational Wave Source in NGC 4993", "url": "https://science.nasa.gov/image-detail/amf-559af112-02bf-42f9-940a-1b98b7f12b6e/", "category": "External"},
-            {"title": "NASA - The Big Bang", "url": "https://science.nasa.gov/universe/the-big-bang/", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Classification of Elements and Periodicity)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Nucleosynthesis - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nucleosynthesis",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Hubble Images of Gravitational Wave Source in NGC 4993",
+              "url": "https://science.nasa.gov/image-detail/amf-559af112-02bf-42f9-940a-1b98b7f12b6e/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - The Big Bang",
+              "url": "https://science.nasa.gov/universe/the-big-bang/",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Gold (atomic number 79) is far rarer on Earth than iron (atomic number 26). Based only on what you now know about how elements form, explain why - without looking anything up.",
           "challenge_answer_text": "Iron can be made by ordinary fusion inside any sufficiently massive star, but gold can only be made in far rarer, more extreme events like supernovae and neutron star mergers.",
@@ -83,10 +99,22 @@
               "hint_text": "Only the very lightest elements on the periodic table formed this early.",
               "explanation_text": "The Big Bang produced only hydrogen, helium, and a trace amount of lithium - elements 1, 2, and 3. The universe expanded and cooled too quickly for any heavier elements to form at this stage.",
               "options": [
-                {"text": "Hydrogen, helium, and trace lithium", "is_correct": true},
-                {"text": "All 118 elements at once", "is_correct": false},
-                {"text": "Only carbon and oxygen", "is_correct": false},
-                {"text": "Only heavy elements like gold and uranium", "is_correct": false}
+                {
+                  "text": "Hydrogen, helium, and trace lithium",
+                  "is_correct": true
+                },
+                {
+                  "text": "All 118 elements at once",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only carbon and oxygen",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only heavy elements like gold and uranium",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "This process happens continuously inside every star's core.",
               "explanation_text": "Stellar nucleosynthesis is the process by which stars fuse lighter elements into heavier ones inside their cores - this is how most of the periodic table between helium and iron actually gets built.",
               "options": [
-                {"text": "Stars fusing lighter elements into heavier ones in their cores", "is_correct": true},
-                {"text": "Stars splitting heavy elements into lighter ones", "is_correct": false},
-                {"text": "The formation of stars from gas clouds", "is_correct": false},
-                {"text": "The process of stars losing mass through solar wind", "is_correct": false}
+                {
+                  "text": "Stars fusing lighter elements into heavier ones in their cores",
+                  "is_correct": true
+                },
+                {
+                  "text": "Stars splitting heavy elements into lighter ones",
+                  "is_correct": false
+                },
+                {
+                  "text": "The formation of stars from gas clouds",
+                  "is_correct": false
+                },
+                {
+                  "text": "The process of stars losing mass through solar wind",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about whether fusing iron releases energy or requires energy.",
               "explanation_text": "Fusing elements lighter than iron releases energy, powering the star. But fusing iron into heavier elements actually consumes energy rather than releasing it, so a star's core cannot sustain this process - fusion simply stops at iron.",
               "options": [
-                {"text": "Fusing iron into heavier elements costs energy rather than releasing it", "is_correct": true},
-                {"text": "Iron is too rare to be found in stars", "is_correct": false},
-                {"text": "Stars are not hot enough to fuse any elements at all", "is_correct": false},
-                {"text": "Heavier elements are simply impossible to create anywhere", "is_correct": false}
+                {
+                  "text": "Fusing iron into heavier elements costs energy rather than releasing it",
+                  "is_correct": true
+                },
+                {
+                  "text": "Iron is too rare to be found in stars",
+                  "is_correct": false
+                },
+                {
+                  "text": "Stars are not hot enough to fuse any elements at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Heavier elements are simply impossible to create anywhere",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "These elements require a far more extreme, violent process than ordinary stellar fusion.",
               "explanation_text": "Heavy elements beyond iron form through rapid neutron capture (the r-process), which occurs during extremely violent events like supernova explosions and neutron star mergers - not through ordinary fusion in a stable star's core.",
               "options": [
-                {"text": "Supernova explosions and neutron star mergers", "is_correct": true},
-                {"text": "Ordinary hydrogen fusion in Sun-like stars", "is_correct": false},
-                {"text": "The Big Bang", "is_correct": false},
-                {"text": "Radioactive decay on Earth alone", "is_correct": false}
+                {
+                  "text": "Supernova explosions and neutron star mergers",
+                  "is_correct": true
+                },
+                {
+                  "text": "Ordinary hydrogen fusion in Sun-like stars",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Big Bang",
+                  "is_correct": false
+                },
+                {
+                  "text": "Radioactive decay on Earth alone",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "It involved two extremely dense stellar remnants colliding.",
               "explanation_text": "GW170817 was a neutron star merger, detected first through gravitational waves by LIGO and Virgo, then observed across the electromagnetic spectrum by telescopes including Hubble and Chandra - directly confirming heavy element production in real time.",
               "options": [
-                {"text": "A neutron star merger", "is_correct": true},
-                {"text": "A newly forming star", "is_correct": false},
-                {"text": "The discovery of a new planet", "is_correct": false},
-                {"text": "A comet impact on Earth", "is_correct": false}
+                {
+                  "text": "A neutron star merger",
+                  "is_correct": true
+                },
+                {
+                  "text": "A newly forming star",
+                  "is_correct": false
+                },
+                {
+                  "text": "The discovery of a new planet",
+                  "is_correct": false
+                },
+                {
+                  "text": "A comet impact on Earth",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what it directly confirmed, rather than just theorized.",
               "explanation_text": "GW170817 provided the first direct, real-time observational confirmation that neutron star mergers produce heavy elements like gold and platinum - turning decades of theoretical prediction (the r-process) into confirmed observation.",
               "options": [
-                {"text": "It directly confirmed heavy elements form in neutron star mergers", "is_correct": true},
-                {"text": "It disproved the existence of the periodic table", "is_correct": false},
-                {"text": "It showed that all elements form only on Earth", "is_correct": false},
-                {"text": "It had no connection to chemistry at all", "is_correct": false}
+                {
+                  "text": "It directly confirmed heavy elements form in neutron star mergers",
+                  "is_correct": true
+                },
+                {
+                  "text": "It disproved the existence of the periodic table",
+                  "is_correct": false
+                },
+                {
+                  "text": "It showed that all elements form only on Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "It had no connection to chemistry at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "These are mid-weight elements, well within the range ordinary fusion can reach.",
               "explanation_text": "Carbon and oxygen are produced by ordinary stellar nucleosynthesis - fusion processes well within the range that a star's core can sustain, unlike the much heavier elements that require supernovae or neutron star mergers.",
               "options": [
-                {"text": "Ordinary stellar nucleosynthesis (fusion inside stars)", "is_correct": true},
-                {"text": "Only neutron star mergers", "is_correct": false},
-                {"text": "The Big Bang alone", "is_correct": false},
-                {"text": "Radioactive decay of uranium", "is_correct": false}
+                {
+                  "text": "Ordinary stellar nucleosynthesis (fusion inside stars)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only neutron star mergers",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Big Bang alone",
+                  "is_correct": false
+                },
+                {
+                  "text": "Radioactive decay of uranium",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about how common the process that makes each element actually is.",
               "explanation_text": "Iron forms through ordinary stellar fusion, a routine process happening inside countless massive stars throughout galactic history. Gold requires much rarer, more extreme events - supernovae and neutron star mergers - so far less of it has ever been produced and scattered through the universe.",
               "options": [
-                {"text": "Gold requires much rarer, more violent formation events than iron", "is_correct": true},
-                {"text": "Gold atoms are physically larger and don't fit in rock", "is_correct": false},
-                {"text": "Gold was never actually formed in stars", "is_correct": false},
-                {"text": "Iron is radioactive and gold is not", "is_correct": false}
+                {
+                  "text": "Gold requires much rarer, more violent formation events than iron",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gold atoms are physically larger and don't fit in rock",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gold was never actually formed in stars",
+                  "is_correct": false
+                },
+                {
+                  "text": "Iron is radioactive and gold is not",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about where the heavier elements in your own body originally came from.",
               "explanation_text": "The heavier elements that make up living organisms - carbon, oxygen, calcium, iron, and more - were all originally forged inside stars (or in stellar explosions), long before becoming part of the Earth and eventually living things.",
               "options": [
-                {"text": "The elements in our bodies were originally forged inside stars", "is_correct": true},
-                {"text": "Humans are literally made of visible starlight", "is_correct": false},
-                {"text": "Stars are made of the same material as human skin", "is_correct": false},
-                {"text": "It's purely a poetic phrase with no scientific basis", "is_correct": false}
+                {
+                  "text": "The elements in our bodies were originally forged inside stars",
+                  "is_correct": true
+                },
+                {
+                  "text": "Humans are literally made of visible starlight",
+                  "is_correct": false
+                },
+                {
+                  "text": "Stars are made of the same material as human skin",
+                  "is_correct": false
+                },
+                {
+                  "text": "It's purely a poetic phrase with no scientific basis",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "It's named for the speed at which neutrons are captured, relative to a slower alternative process.",
               "explanation_text": "This is called the r-process (rapid process), where atomic nuclei capture neutrons much faster than the nuclei can radioactively decay, quickly building up very heavy, neutron-rich elements. It contrasts with the slower s-process that also occurs inside some stars.",
               "options": [
-                {"text": "The r-process", "is_correct": true},
-                {"text": "The x-process", "is_correct": false},
-                {"text": "The q-process", "is_correct": false},
-                {"text": "The Big Bang process", "is_correct": false}
+                {
+                  "text": "The r-process",
+                  "is_correct": true
+                },
+                {
+                  "text": "The x-process",
+                  "is_correct": false
+                },
+                {
+                  "text": "The q-process",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Big Bang process",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think through the four stages: Big Bang, ordinary stellar fusion, and violent stellar death events.",
               "explanation_text": "Hydrogen formed in the Big Bang itself. Carbon forms routinely through ordinary stellar fusion inside stars. Gold requires the much rarer, more extreme conditions of supernovae or neutron star mergers - making this the correct cosmic-origin order.",
               "options": [
-                {"text": "Hydrogen (Big Bang) -> Carbon (stellar fusion) -> Gold (supernovae/mergers)", "is_correct": true},
-                {"text": "Gold -> Carbon -> Hydrogen", "is_correct": false},
-                {"text": "All three formed simultaneously in the Big Bang", "is_correct": false},
-                {"text": "Carbon -> Hydrogen -> Gold", "is_correct": false}
+                {
+                  "text": "Hydrogen (Big Bang) -> Carbon (stellar fusion) -> Gold (supernovae/mergers)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gold -> Carbon -> Hydrogen",
+                  "is_correct": false
+                },
+                {
+                  "text": "All three formed simultaneously in the Big Bang",
+                  "is_correct": false
+                },
+                {
+                  "text": "Carbon -> Hydrogen -> Gold",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about which two types of events are actually capable of producing these specific heavy elements.",
               "explanation_text": "Given that gold and platinum require the r-process, this must be a supernova or - as directly observed in GW170817 - a neutron star merger. Ordinary stars, no matter how large, cannot produce these elements through their normal fusion processes alone.",
               "options": [
-                {"text": "A supernova or neutron star merger", "is_correct": true},
-                {"text": "A star simply reaching its main sequence phase", "is_correct": false},
-                {"text": "A planet forming around a young star", "is_correct": false},
-                {"text": "Ordinary sunlight reaching Earth", "is_correct": false}
+                {
+                  "text": "A supernova or neutron star merger",
+                  "is_correct": true
+                },
+                {
+                  "text": "A star simply reaching its main sequence phase",
+                  "is_correct": false
+                },
+                {
+                  "text": "A planet forming around a young star",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ordinary sunlight reaching Earth",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Consider whether one single process could realistically explain every element.",
               "explanation_text": "Different regions of the periodic table have genuinely different cosmic origins - light elements from the Big Bang, mid-weight elements from ordinary stellar fusion, and the heaviest elements from supernovae and neutron star mergers. No single process explains the whole table.",
               "options": [
-                {"text": "Different elements formed through different processes at different points in cosmic history", "is_correct": true},
-                {"text": "All 118 elements formed in the Big Bang", "is_correct": false},
-                {"text": "All elements form only inside living stars, never in explosions", "is_correct": false},
-                {"text": "The periodic table has no connection to astronomy at all", "is_correct": false}
+                {
+                  "text": "Different elements formed through different processes at different points in cosmic history",
+                  "is_correct": true
+                },
+                {
+                  "text": "All 118 elements formed in the Big Bang",
+                  "is_correct": false
+                },
+                {
+                  "text": "All elements form only inside living stars, never in explosions",
+                  "is_correct": false
+                },
+                {
+                  "text": "The periodic table has no connection to astronomy at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about what a small, rocky planet's gravity can and can't hold onto.",
               "explanation_text": "When the solar system formed, hydrogen and helium gas mostly stayed in the Sun or escaped into space - a small, rocky planet like Earth simply doesn't have enough gravity to hold onto light gases. Earth instead formed from the heavier, rockier leftover material in the solar nebula, which is why its crust is dominated by elements like oxygen, silicon, and iron rather than hydrogen and helium.",
               "options": [
-                {"text": "Earth's gravity is too weak to retain light gases like hydrogen and helium", "is_correct": true},
-                {"text": "Hydrogen and helium were never actually present in the solar system", "is_correct": false},
-                {"text": "Earth's crust destroyed all the hydrogen and helium through chemical reactions", "is_correct": false},
-                {"text": "The Sun has no hydrogen or helium, only Earth does", "is_correct": false}
+                {
+                  "text": "Earth's gravity is too weak to retain light gases like hydrogen and helium",
+                  "is_correct": true
+                },
+                {
+                  "text": "Hydrogen and helium were never actually present in the solar system",
+                  "is_correct": false
+                },
+                {
+                  "text": "Earth's crust destroyed all the hydrogen and helium through chemical reactions",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Sun has no hydrogen or helium, only Earth does",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about how common the specific formation process for each element actually is in the universe.",
               "explanation_text": "Iron forms through ordinary stellar fusion - a routine process occurring in countless stars throughout the galaxy. Gold can only form through much rarer, more extreme events (supernovae, neutron star mergers), so dramatically less of it has ever been created and scattered through the universe, making it far rarer on Earth as well.",
               "options": [
-                {"text": "Iron forms through common stellar fusion; gold requires much rarer, more violent events", "is_correct": true},
-                {"text": "Gold atoms are inherently unstable and decay away quickly", "is_correct": false},
-                {"text": "Gold was never actually present when Earth formed", "is_correct": false},
-                {"text": "Iron is simply lighter, so there's more of it by weight", "is_correct": false}
+                {
+                  "text": "Iron forms through common stellar fusion; gold requires much rarer, more violent events",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gold atoms are inherently unstable and decay away quickly",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gold was never actually present when Earth formed",
+                  "is_correct": false
+                },
+                {
+                  "text": "Iron is simply lighter, so there's more of it by weight",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

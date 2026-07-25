@@ -12,15 +12,18 @@ Both functions below are SAFE TO RUN ON EVERY APP STARTUP:
   subsequent restarts/redeploys - this protects real student progress
   data from ever being wiped by an automatic restart.
 """
+
 import json
 import os
 
 from sqlalchemy.exc import IntegrityError
 
 from app import db
-from app.models import Subject, Topic, Question, Option, User, FlashCard
+from app.models import FlashCard, Option, Question, Subject, Topic, User
 
-SEED_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "seed_data")
+SEED_DIR = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "seed_data"
+)
 
 # Naming convention: astronomy_<subject>_<topic>.json for topics that connect
 # Astronomy to a specific school subject/chapter, or astronomy_<theme>.json
@@ -49,12 +52,12 @@ SEED_FILES = [
     "astronomy_maths_differential_equations.json",
     "astronomy_physics_gravitational.json",
     "astronomy_physics_thermal_radiation.json",
-    "astronomy_physics_rotational_motion.json",   
+    "astronomy_physics_rotational_motion.json",
     "astronomy_physics_waves_doppler.json",
     "astronomy_physics_units_measurements.json",
     "astronomy_physics_optics.json",
     "astronomy_physics_rocket_propulsion.json",
-    "astronomy_physics_nuclear.json", 
+    "astronomy_physics_nuclear.json",
     "astronomy_physics_variable_stars.json",
     "astronomy_physics_earth_magnetic_field.json",
 ]
@@ -122,33 +125,42 @@ def load_seed_file(filepath):
             db.session.flush()
 
         for topic_data in subject_data["topics"]:
-            topic = Topic.query.filter_by(subject_id=subject.id, name=topic_data["name"]).first()
+            topic = Topic.query.filter_by(
+                subject_id=subject.id, name=topic_data["name"]
+            ).first()
 
             def topic_kwargs(td):
-                return dict(
-                    description=td.get("description", ""),
-                    motivation_text=td.get("motivation_text"),
-                    curiosity_questions_json=(
-                        json.dumps(td["curiosity_questions"]) if td.get("curiosity_questions") else None
+                return {
+                    "description": td.get("description", ""),
+                    "content_tier": td.get("content_tier"),
+                    "motivation_text": td.get("motivation_text"),
+                    "curiosity_questions_json": (
+                        json.dumps(td["curiosity_questions"])
+                        if td.get("curiosity_questions")
+                        else None
                     ),
-                    concept_explanation_json=(
-                        json.dumps(td["concept_explanation"]) if td.get("concept_explanation") else None
+                    "concept_explanation_json": (
+                        json.dumps(td["concept_explanation"])
+                        if td.get("concept_explanation")
+                        else None
                     ),
-                    topic_diagram_svg=td.get("topic_diagram_svg"),
-                    gallery_images_json=(
-                        json.dumps(td["gallery_images"]) if td.get("gallery_images") else None
+                    "topic_diagram_svg": td.get("topic_diagram_svg"),
+                    "gallery_images_json": (
+                        json.dumps(td["gallery_images"])
+                        if td.get("gallery_images")
+                        else None
                     ),
-                    references_json=(
+                    "references_json": (
                         json.dumps(td["references"]) if td.get("references") else None
                     ),
-                    space_mission_title=td.get("space_mission_title"),
-                    space_mission_text=td.get("space_mission_text"),
-                    space_mission_url=td.get("space_mission_url"),
-                    mission_fun_fact=td.get("mission_fun_fact"),
-                    challenge_question_text=td.get("challenge_question_text"),
-                    challenge_answer_text=td.get("challenge_answer_text"),
-                    challenge_reasoning_text=td.get("challenge_reasoning_text"),
-                )
+                    "space_mission_title": td.get("space_mission_title"),
+                    "space_mission_text": td.get("space_mission_text"),
+                    "space_mission_url": td.get("space_mission_url"),
+                    "mission_fun_fact": td.get("mission_fun_fact"),
+                    "challenge_question_text": td.get("challenge_question_text"),
+                    "challenge_answer_text": td.get("challenge_answer_text"),
+                    "challenge_reasoning_text": td.get("challenge_reasoning_text"),
+                }
 
             if topic:
                 Question.query.filter_by(topic_id=topic.id).delete()
@@ -167,12 +179,14 @@ def load_seed_file(filepath):
                 db.session.flush()
 
             for i, fc_data in enumerate(topic_data.get("flashcards", [])):
-                db.session.add(FlashCard(
-                    topic_id=topic.id,
-                    front_text=fc_data["front"],
-                    back_text=fc_data["back"],
-                    order_index=i,
-                ))
+                db.session.add(
+                    FlashCard(
+                        topic_id=topic.id,
+                        front_text=fc_data["front"],
+                        back_text=fc_data["back"],
+                        order_index=i,
+                    )
+                )
 
             for q_data in topic_data["questions"]:
                 question = Question(
@@ -191,11 +205,13 @@ def load_seed_file(filepath):
                 db.session.flush()
 
                 for opt_data in q_data["options"]:
-                    db.session.add(Option(
-                        question_id=question.id,
-                        option_text=opt_data["text"],
-                        is_correct=opt_data["is_correct"],
-                    ))
+                    db.session.add(
+                        Option(
+                            question_id=question.id,
+                            option_text=opt_data["text"],
+                            is_correct=opt_data["is_correct"],
+                        )
+                    )
 
     db.session.commit()
 
@@ -223,7 +239,9 @@ def seed_new_topics_from_env():
     for filename in filenames:
         filepath = os.path.join(SEED_DIR, filename)
         if not os.path.exists(filepath):
-            print(f"[bootstrap] SEED_NEW_FILES referenced '{filename}' but it doesn't exist - skipped.")
+            print(
+                f"[bootstrap] SEED_NEW_FILES referenced '{filename}' but it doesn't exist - skipped."
+            )
             continue
         try:
             load_seed_file(filepath)
@@ -251,5 +269,7 @@ def seed_questions_if_empty():
             except IntegrityError:
                 # Another worker won the race and already seeded this data.
                 db.session.rollback()
-                print(f"[bootstrap] Skipped {filename} - already seeded by another worker.")
+                print(
+                    f"[bootstrap] Skipped {filename} - already seeded by another worker."
+                )
                 return

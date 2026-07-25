@@ -1,10 +1,29 @@
 import random
+from datetime import UTC, datetime
 
-from flask import Blueprint, render_template, redirect, url_for, flash, request, abort, session
-from flask_login import login_required, current_user
+from flask import (
+    Blueprint,
+    abort,
+    flash,
+    redirect,
+    render_template,
+    request,
+    session,
+    url_for,
+)
+from flask_login import current_user, login_required
 
 from app import db
-from app.models import Subject, Topic, Question, Option, QuizAttempt, AttemptAnswer, QuestionFeedback, TopicFeedback
+from app.models import (
+    AttemptAnswer,
+    Option,
+    Question,
+    QuestionFeedback,
+    QuizAttempt,
+    Subject,
+    Topic,
+    TopicFeedback,
+)
 
 quiz_bp = Blueprint("quiz", __name__, url_prefix="/quiz")
 
@@ -57,7 +76,9 @@ def revise(topic_id):
         colors = [random.choice(pastel_palette) for _ in cards]
     cards_with_colors = list(zip(cards, colors))
 
-    return render_template("quiz/revise.html", topic=topic, cards_with_colors=cards_with_colors)
+    return render_template(
+        "quiz/revise.html", topic=topic, cards_with_colors=cards_with_colors
+    )
 
 
 @quiz_bp.route("/start/<int:topic_id>")
@@ -88,7 +109,9 @@ def start_quiz(topic_id):
     return redirect(url_for("quiz.show_question", attempt_id=attempt.id, index=1))
 
 
-@quiz_bp.route("/attempt/<int:attempt_id>/question/<int:index>", methods=["GET", "POST"])
+@quiz_bp.route(
+    "/attempt/<int:attempt_id>/question/<int:index>", methods=["GET", "POST"]
+)
 @login_required
 def show_question(attempt_id, index):
     attempt = QuizAttempt.query.get_or_404(attempt_id)
@@ -159,14 +182,13 @@ def show_question(attempt_id, index):
 @quiz_bp.route("/attempt/<int:attempt_id>/results")
 @login_required
 def results(attempt_id):
-    from datetime import datetime
 
     attempt = QuizAttempt.query.get_or_404(attempt_id)
     if attempt.student_id != current_user.id:
         abort(403)
 
     if not attempt.completed_at:
-        attempt.completed_at = datetime.utcnow()
+        attempt.completed_at = datetime.now(UTC)
         db.session.commit()
 
     session.pop(_session_key(attempt_id), None)
@@ -180,7 +202,7 @@ def submit_question_feedback(question_id):
     """Student submits a question/feedback about a specific MCQ. Deliberately
     independent of quiz session state (only needs question_id) so it can
     never break due to an expired session."""
-    question = Question.query.get_or_404(question_id)
+    _ = Question.query.get_or_404(question_id)
     message = request.form.get("message", "").strip()
 
     if not message:

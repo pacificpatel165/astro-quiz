@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/mission/webb/",
           "mission_fun_fact": "JWST can detect individual molecules in an exoplanet's atmosphere from over 100 light-years away, using the same absorption-line principle Fraunhofer first measured in sunlight back in 1814.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Class 11 Chemistry - Structure of Atom)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "Fraunhofer Lines - Wikipedia", "url": "https://en.wikipedia.org/wiki/Fraunhofer_lines", "category": "External"},
-            {"title": "NASA - The Solar Spectrum", "url": "https://science.nasa.gov/resource/the-solar-spectrum/", "category": "External"},
-            {"title": "NASA - James Webb Space Telescope", "url": "https://science.nasa.gov/mission/webb/", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Class 11 Chemistry - Structure of Atom)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Fraunhofer Lines - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Fraunhofer_lines",
+              "category": "External"
+            },
+            {
+              "title": "NASA - The Solar Spectrum",
+              "url": "https://science.nasa.gov/resource/the-solar-spectrum/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - James Webb Space Telescope",
+              "url": "https://science.nasa.gov/mission/webb/",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "A star's absorption lines are all shifted slightly toward longer, redder wavelengths compared to the same lines measured in an Earth lab - but the pattern of spacing between the lines exactly matches hydrogen's known spectral series. What can you conclude about the star?",
           "challenge_answer_text": "The star contains hydrogen, and it is moving away from Earth.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about a ladder versus a ramp - can you stand between two rungs?",
               "explanation_text": "Bohr proposed that electrons can only occupy specific, quantized energy levels (orbits) around the nucleus - never any energy value in between. This is the foundation for why atoms absorb and emit light only at exact, specific wavelengths rather than a smooth continuous range.",
               "options": [
-                {"text": "Only specific, quantized energy values", "is_correct": true},
-                {"text": "Any energy value in a continuous range", "is_correct": false},
-                {"text": "No defined energy at all", "is_correct": false},
-                {"text": "The same energy as the nucleus", "is_correct": false}
+                {
+                  "text": "Only specific, quantized energy values",
+                  "is_correct": true
+                },
+                {
+                  "text": "Any energy value in a continuous range",
+                  "is_correct": false
+                },
+                {
+                  "text": "No defined energy at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "The same energy as the nucleus",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Energy has to go somewhere - in atoms, it usually leaves as light.",
               "explanation_text": "The electron emits a photon whose energy exactly equals the difference between the two energy levels (E_photon = E_higher - E_lower). Since this energy corresponds to one specific wavelength, this is exactly how emission spectral lines are produced.",
               "options": [
-                {"text": "It emits a photon with energy equal to the level difference", "is_correct": true},
-                {"text": "It absorbs a photon", "is_correct": false},
-                {"text": "It disappears from the atom", "is_correct": false},
-                {"text": "Nothing happens - electrons cannot change levels", "is_correct": false}
+                {
+                  "text": "It emits a photon with energy equal to the level difference",
+                  "is_correct": true
+                },
+                {
+                  "text": "It absorbs a photon",
+                  "is_correct": false
+                },
+                {
+                  "text": "It disappears from the atom",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nothing happens - electrons cannot change levels",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "It relates energy levels to a specific, measurable property of light.",
               "explanation_text": "The Rydberg formula calculates the exact wavelengths of spectral lines in hydrogen's spectrum, based on the initial and final principal quantum numbers of the electron's transition. It's one of the most direct links between atomic structure and observable spectroscopy.",
               "options": [
-                {"text": "The wavelengths of hydrogen's spectral lines", "is_correct": true},
-                {"text": "The mass of an electron", "is_correct": false},
-                {"text": "The temperature of a star's core", "is_correct": false},
-                {"text": "The number of protons in an atom", "is_correct": false}
+                {
+                  "text": "The wavelengths of hydrogen's spectral lines",
+                  "is_correct": true
+                },
+                {
+                  "text": "The mass of an electron",
+                  "is_correct": false
+                },
+                {
+                  "text": "The temperature of a star's core",
+                  "is_correct": false
+                },
+                {
+                  "text": "The number of protons in an atom",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about what happens when starlight passes through cooler gas on its way to us.",
               "explanation_text": "An absorption spectrum shows dark lines against a bright, continuous rainbow background. This happens when light from a hot source passes through cooler gas, and atoms in that gas absorb their characteristic wavelengths, removing them from the light that reaches the observer.",
               "options": [
-                {"text": "Dark lines on a bright, continuous background", "is_correct": true},
-                {"text": "Bright lines on a dark background", "is_correct": false},
-                {"text": "A completely smooth rainbow with no lines", "is_correct": false},
-                {"text": "A single bright point of light", "is_correct": false}
+                {
+                  "text": "Dark lines on a bright, continuous background",
+                  "is_correct": true
+                },
+                {
+                  "text": "Bright lines on a dark background",
+                  "is_correct": false
+                },
+                {
+                  "text": "A completely smooth rainbow with no lines",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single bright point of light",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "This is the reverse situation of an absorption spectrum.",
               "explanation_text": "An emission spectrum shows bright lines against a dark background. This happens when a hot, low-density gas - like a nebula - is directly excited (for example, by nearby hot stars) and its atoms emit light at their own characteristic wavelengths, with no bright continuous source behind it.",
               "options": [
-                {"text": "Bright lines on a dark background", "is_correct": true},
-                {"text": "Dark lines on a bright background", "is_correct": false},
-                {"text": "A smooth, unbroken rainbow", "is_correct": false},
-                {"text": "Completely black with no light at all", "is_correct": false}
+                {
+                  "text": "Bright lines on a dark background",
+                  "is_correct": true
+                },
+                {
+                  "text": "Dark lines on a bright background",
+                  "is_correct": false
+                },
+                {
+                  "text": "A smooth, unbroken rainbow",
+                  "is_correct": false
+                },
+                {
+                  "text": "Completely black with no light at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what's different between, say, a hydrogen atom and a helium atom.",
               "explanation_text": "Each element has its own unique arrangement and spacing of quantized electron energy levels, determined by its specific number of protons and electrons. Since spectral lines come from transitions between these levels, no two elements produce the same pattern - making spectra a reliable fingerprint for identification.",
               "options": [
-                {"text": "Each element has its own unique set of quantized electron energy levels", "is_correct": true},
-                {"text": "Each element has a naturally different color", "is_correct": false},
-                {"text": "Spectral lines are random and unrelated to the element", "is_correct": false},
-                {"text": "All elements actually produce identical spectra", "is_correct": false}
+                {
+                  "text": "Each element has its own unique set of quantized electron energy levels",
+                  "is_correct": true
+                },
+                {
+                  "text": "Each element has a naturally different color",
+                  "is_correct": false
+                },
+                {
+                  "text": "Spectral lines are random and unrelated to the element",
+                  "is_correct": false
+                },
+                {
+                  "text": "All elements actually produce identical spectra",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Its name comes from the Greek word for the Sun - that's a strong clue.",
               "explanation_text": "Helium was first detected in the Sun's spectrum in 1868, as a bright yellow line that didn't match any known element. It was named after Helios (Greek for 'Sun') and wasn't found on Earth until 1895 - 27 years later.",
               "options": [
-                {"text": "In the Sun's spectrum, before it was found on Earth", "is_correct": true},
-                {"text": "On Earth, before it was found in any star", "is_correct": false},
-                {"text": "Simultaneously on Earth and in the Sun", "is_correct": false},
-                {"text": "It has never actually been detected in the Sun", "is_correct": false}
+                {
+                  "text": "In the Sun's spectrum, before it was found on Earth",
+                  "is_correct": true
+                },
+                {
+                  "text": "On Earth, before it was found in any star",
+                  "is_correct": false
+                },
+                {
+                  "text": "Simultaneously on Earth and in the Sun",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has never actually been detected in the Sun",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about which orbits are closer to the nucleus versus farther away.",
               "explanation_text": "The principal quantum number n determines the size and energy of an electron's orbit - higher n means a larger orbit, farther from the nucleus, and higher energy. Transitions between different n values are exactly what produce an element's spectral lines.",
               "options": [
-                {"text": "The size and energy level of the electron's orbit", "is_correct": true},
-                {"text": "The electron's spin direction", "is_correct": false},
-                {"text": "The charge of the nucleus", "is_correct": false},
-                {"text": "The color of the atom itself", "is_correct": false}
+                {
+                  "text": "The size and energy level of the electron's orbit",
+                  "is_correct": true
+                },
+                {
+                  "text": "The electron's spin direction",
+                  "is_correct": false
+                },
+                {
+                  "text": "The charge of the nucleus",
+                  "is_correct": false
+                },
+                {
+                  "text": "The color of the atom itself",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Consider whether the electron needs to already be in a specific starting state to absorb that particular photon.",
               "explanation_text": "An absorption line only appears if there are electrons available in the correct starting energy level to absorb that particular photon's energy and jump up. This is why different absorption lines can appear or disappear depending on a star's temperature - it affects which energy levels are populated.",
               "options": [
-                {"text": "An energy level where electrons are actually present to absorb that photon", "is_correct": true},
-                {"text": "Any energy level at all, regardless of electron population", "is_correct": false},
-                {"text": "Only the lowest possible energy level in every case", "is_correct": false},
-                {"text": "The nucleus, not an electron energy level", "is_correct": false}
+                {
+                  "text": "An energy level where electrons are actually present to absorb that photon",
+                  "is_correct": true
+                },
+                {
+                  "text": "Any energy level at all, regardless of electron population",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the lowest possible energy level in every case",
+                  "is_correct": false
+                },
+                {
+                  "text": "The nucleus, not an electron energy level",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Recall the Doppler effect - shorter wavelength shifts happen when a source approaches.",
               "explanation_text": "A blueshift - a shift toward shorter wavelengths - occurs when the light source is moving toward the observer, compressing the wavelengths. This is the same Doppler principle used to detect a star's motion, whether toward or away from Earth.",
               "options": [
-                {"text": "Moving toward Earth", "is_correct": true},
-                {"text": "Moving away from Earth", "is_correct": false},
-                {"text": "Not moving relative to Earth", "is_correct": false},
-                {"text": "Cooling down rapidly", "is_correct": false}
+                {
+                  "text": "Moving toward Earth",
+                  "is_correct": true
+                },
+                {
+                  "text": "Moving away from Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Not moving relative to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Cooling down rapidly",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about what kind of object has no distinct atomic transitions limiting it to specific wavelengths.",
               "explanation_text": "A hot, dense object - like the interior of a star, or any blackbody - emits a smooth, continuous range of all wavelengths, following a blackbody curve. This continuous light only develops dark absorption lines after passing through cooler, less dense gas, such as a star's outer atmosphere.",
               "options": [
-                {"text": "A hot, dense object such as a star's interior", "is_correct": true},
-                {"text": "A cool, low-density gas cloud", "is_correct": false},
-                {"text": "Empty space with no matter at all", "is_correct": false},
-                {"text": "Any object at absolute zero temperature", "is_correct": false}
+                {
+                  "text": "A hot, dense object such as a star's interior",
+                  "is_correct": true
+                },
+                {
+                  "text": "A cool, low-density gas cloud",
+                  "is_correct": false
+                },
+                {
+                  "text": "Empty space with no matter at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Any object at absolute zero temperature",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Spectral lines are a direct fingerprint - what does a matching fingerprint tell you?",
               "explanation_text": "Since each element's spectral lines are a unique fingerprint of its electron energy levels, detecting sodium's characteristic yellow line in a star's spectrum is direct evidence that the star's atmosphere contains sodium - the same physics applies whether you're looking at a streetlamp on Earth or a star light-years away.",
               "options": [
-                {"text": "The star's atmosphere contains sodium", "is_correct": true},
-                {"text": "The star is exactly the same temperature as a streetlamp", "is_correct": false},
-                {"text": "The star must be man-made", "is_correct": false},
-                {"text": "This tells us nothing about the star's composition", "is_correct": false}
+                {
+                  "text": "The star's atmosphere contains sodium",
+                  "is_correct": true
+                },
+                {
+                  "text": "The star is exactly the same temperature as a streetlamp",
+                  "is_correct": false
+                },
+                {
+                  "text": "The star must be man-made",
+                  "is_correct": false
+                },
+                {
+                  "text": "This tells us nothing about the star's composition",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about what's actually being compared - the star's light, or the star's matter?",
               "explanation_text": "Because each element's spectral lines are determined purely by its electron energy level structure - a fixed physical property that's identical everywhere in the universe. By comparing the wavelength pattern in starlight to patterns measured from known elements in Earth-based labs, astronomers can match compositions using only light, never needing physical contact with the star.",
               "options": [
-                {"text": "Because each element's spectral fingerprint is identical everywhere, so starlight can be matched to lab-measured patterns", "is_correct": true},
-                {"text": "Because telescopes can physically extract tiny samples of stellar material", "is_correct": false},
-                {"text": "Because all stars are made of exactly the same elements as the Sun", "is_correct": false},
-                {"text": "Because spectral lines are simply guessed based on a star's color", "is_correct": false}
+                {
+                  "text": "Because each element's spectral fingerprint is identical everywhere, so starlight can be matched to lab-measured patterns",
+                  "is_correct": true
+                },
+                {
+                  "text": "Because telescopes can physically extract tiny samples of stellar material",
+                  "is_correct": false
+                },
+                {
+                  "text": "Because all stars are made of exactly the same elements as the Sun",
+                  "is_correct": false
+                },
+                {
+                  "text": "Because spectral lines are simply guessed based on a star's color",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Higher energy transitions involve bigger jumps down to lower n values.",
               "explanation_text": "The Lyman series (transitions down to n=1) involves the largest energy jumps, producing ultraviolet light. The Balmer series (down to n=2) produces visible light - the series most directly observed in stellar spectra. The Paschen series (down to n=3) produces lower-energy infrared light.",
               "options": [
-                {"text": "Lyman (UV) > Balmer (visible) > Paschen (infrared)", "is_correct": true},
-                {"text": "Paschen (infrared) > Balmer (visible) > Lyman (UV)", "is_correct": false},
-                {"text": "Balmer (visible) > Lyman (UV) > Paschen (infrared)", "is_correct": false},
-                {"text": "All three series have identical photon energies", "is_correct": false}
+                {
+                  "text": "Lyman (UV) > Balmer (visible) > Paschen (infrared)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Paschen (infrared) > Balmer (visible) > Lyman (UV)",
+                  "is_correct": false
+                },
+                {
+                  "text": "Balmer (visible) > Lyman (UV) > Paschen (infrared)",
+                  "is_correct": false
+                },
+                {
+                  "text": "All three series have identical photon energies",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Two separate features of the same spectrum are giving you two separate pieces of information here.",
               "explanation_text": "The unshifted spacing pattern identifies the element as hydrogen, since composition is read from relative line spacing, not absolute position. The uniform shift of that entire pattern toward red wavelengths is a Doppler redshift, indicating the star is moving away from Earth. Both facts come from the same spectrum, read in two different ways.",
               "options": [
-                {"text": "The star contains hydrogen and is moving away from Earth", "is_correct": true},
-                {"text": "The star cannot contain hydrogen, since the lines don't match exactly", "is_correct": false},
-                {"text": "The star is stationary and made of an unknown element", "is_correct": false},
-                {"text": "The shift means the star is cooling down, not moving", "is_correct": false}
+                {
+                  "text": "The star contains hydrogen and is moving away from Earth",
+                  "is_correct": true
+                },
+                {
+                  "text": "The star cannot contain hydrogen, since the lines don't match exactly",
+                  "is_correct": false
+                },
+                {
+                  "text": "The star is stationary and made of an unknown element",
+                  "is_correct": false
+                },
+                {
+                  "text": "The shift means the star is cooling down, not moving",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

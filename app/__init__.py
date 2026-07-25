@@ -1,7 +1,8 @@
 import os
+
 from flask import Flask
-from flask_sqlalchemy import SQLAlchemy
 from flask_login import LoginManager
+from flask_sqlalchemy import SQLAlchemy
 from flask_wtf import CSRFProtect
 
 from config import Config
@@ -38,9 +39,9 @@ def create_app(config_class=Config):
 
         from app.bootstrap import (
             create_admin_if_configured,
-            seed_questions_if_empty,
             ensure_base_subjects,
             seed_new_topics_from_env,
+            seed_questions_if_empty,
         )
 
         # Only runs if ADMIN_NAME/ADMIN_EMAIL/ADMIN_PASSWORD env vars are set,
@@ -69,10 +70,10 @@ def create_app(config_class=Config):
         return models.User.query.get(int(user_id))
 
     # Register blueprints
-    from app.auth.routes import auth_bp
     from app.admin.routes import admin_bp
-    from app.quiz.routes import quiz_bp
+    from app.auth.routes import auth_bp
     from app.progress.routes import progress_bp
+    from app.quiz.routes import quiz_bp
 
     app.register_blueprint(auth_bp)
     app.register_blueprint(admin_bp)

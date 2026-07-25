@@ -46,10 +46,26 @@
           "space_mission_url": "https://apod.nasa.gov/apod/ap141110.html",
           "mission_fun_fact": "Among the molecules detected in interstellar space are ethyl formate (which gives raspberries their flavor and rum its smell) and glycolaldehyde, a simple sugar - direct evidence that genuinely complex organic chemistry occurs naturally in the space between stars.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Chemistry - Chemical Bonding and Molecular Structure)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA/APOD - The Protoplanetary Disk of HL Tauri", "url": "https://apod.nasa.gov/apod/ap141110.html", "category": "External"},
-            {"title": "List of Interstellar and Circumstellar Molecules - Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_interstellar_and_circumstellar_molecules", "category": "External"},
-            {"title": "Astrochemistry - Wikipedia", "url": "https://en.wikipedia.org/wiki/Astrochemistry", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Chemical Bonding and Molecular Structure)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA/APOD - The Protoplanetary Disk of HL Tauri",
+              "url": "https://apod.nasa.gov/apod/ap141110.html",
+              "category": "External"
+            },
+            {
+              "title": "List of Interstellar and Circumstellar Molecules - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/List_of_interstellar_and_circumstellar_molecules",
+              "category": "External"
+            },
+            {
+              "title": "Astrochemistry - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Astrochemistry",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Interstellar space is close to a vacuum, at temperatures near absolute zero, with atoms typically separated by enormous average distances. Given all of this, explain how any chemical bonds can form there at all.",
           "challenge_answer_text": "Chemical bonding still occurs because molecular clouds, despite being far less dense than any lab environment, contain enough total gas and dust across enormous volumes for occasional atomic collisions to happen, and dust grain surfaces provide a solid platform where reactions can occur more easily than in open gas alone.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about whether bonding rules change depending on location in the universe.",
               "explanation_text": "Chemical bonds in interstellar space follow the exact same quantum mechanical bonding rules as molecules formed in a laboratory - the underlying physics of covalent bonding doesn't change based on location.",
               "options": [
-                {"text": "The same rules as molecules formed in a laboratory", "is_correct": true},
-                {"text": "A completely different, unrelated set of physical rules", "is_correct": false},
-                {"text": "No consistent rules at all - bonding in space is random", "is_correct": false},
-                {"text": "Rules that only apply to metallic elements", "is_correct": false}
+                {
+                  "text": "The same rules as molecules formed in a laboratory",
+                  "is_correct": true
+                },
+                {
+                  "text": "A completely different, unrelated set of physical rules",
+                  "is_correct": false
+                },
+                {
+                  "text": "No consistent rules at all - bonding in space is random",
+                  "is_correct": false
+                },
+                {
+                  "text": "Rules that only apply to metallic elements",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "This number is genuinely surprising - more than most people would expect from 'empty' space.",
               "explanation_text": "Astronomers have detected over 300 distinct molecules in interstellar space, ranging from simple diatomic molecules to complex organic structures.",
               "options": [
-                {"text": "Over 300", "is_correct": true},
-                {"text": "Exactly 2", "is_correct": false},
-                {"text": "None have ever been detected", "is_correct": false},
-                {"text": "Over 1 million", "is_correct": false}
+                {
+                  "text": "Over 300",
+                  "is_correct": true
+                },
+                {
+                  "text": "Exactly 2",
+                  "is_correct": false
+                },
+                {
+                  "text": "None have ever been detected",
+                  "is_correct": false
+                },
+                {
+                  "text": "Over 1 million",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about how a molecule's structure produces a unique, detectable signal.",
               "explanation_text": "Each molecule's unique bond vibrations and rotations produce a distinct spectral signature, detectable through radio and infrared spectroscopy - letting astronomers identify specific molecules without ever physically sampling them.",
               "options": [
-                {"text": "Radio and infrared spectroscopy, using each molecule's unique spectral signature", "is_correct": true},
-                {"text": "Sending physical probes to directly collect samples from every cloud", "is_correct": false},
-                {"text": "Visual inspection through ordinary optical telescopes alone", "is_correct": false},
-                {"text": "Guessing based on the cloud's overall color", "is_correct": false}
+                {
+                  "text": "Radio and infrared spectroscopy, using each molecule's unique spectral signature",
+                  "is_correct": true
+                },
+                {
+                  "text": "Sending physical probes to directly collect samples from every cloud",
+                  "is_correct": false
+                },
+                {
+                  "text": "Visual inspection through ordinary optical telescopes alone",
+                  "is_correct": false
+                },
+                {
+                  "text": "Guessing based on the cloud's overall color",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about what role tiny solid particles within molecular clouds might play.",
               "explanation_text": "Dust grains within molecular clouds act as solid surfaces where atoms can land and react more easily than in open gas alone - effectively serving as a natural, cold catalytic surface that helps enable bond formation.",
               "options": [
-                {"text": "Dust grains act as solid surfaces that help atoms react", "is_correct": true},
-                {"text": "Interstellar space is actually much denser than any laboratory", "is_correct": false},
-                {"text": "Chemical bonding does not actually occur in interstellar space at all", "is_correct": false},
-                {"text": "Temperature in these clouds is always extremely high", "is_correct": false}
+                {
+                  "text": "Dust grains act as solid surfaces that help atoms react",
+                  "is_correct": true
+                },
+                {
+                  "text": "Interstellar space is actually much denser than any laboratory",
+                  "is_correct": false
+                },
+                {
+                  "text": "Chemical bonding does not actually occur in interstellar space at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Temperature in these clouds is always extremely high",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,22 +195,46 @@
               "hint_text": "Think about the relationship between low density and the enormous scale of these clouds.",
               "explanation_text": "Although the average density is very low, molecular clouds span such enormous volumes that the total number of atoms present is still large enough for occasional productive collisions to occur over the immense timescales available.",
               "options": [
-                {"text": "Their enormous total volume still allows for occasional productive collisions over long timescales", "is_correct": true},
-                {"text": "Density calculations for interstellar clouds have always been fundamentally incorrect", "is_correct": false},
-                {"text": "Molecules in space do not actually require any atomic collisions to form", "is_correct": false},
-                {"text": "These clouds are actually far denser than Earth's own atmosphere", "is_correct": false}
+                {
+                  "text": "Their enormous total volume still allows for occasional productive collisions over long timescales",
+                  "is_correct": true
+                },
+                {
+                  "text": "Density calculations for interstellar clouds have always been fundamentally incorrect",
+                  "is_correct": false
+                },
+                {
+                  "text": "Molecules in space do not actually require any atomic collisions to form",
+                  "is_correct": false
+                },
+                {
+                  "text": "These clouds are actually far denser than Earth's own atmosphere",
+                  "is_correct": false
+                }
               ]
             },
             {
-              "question_text": "Among the molecules detected in interstellar space are ethyl formate and glycolaldehyde (a simple sugar). Their detection is significant because it demonstrates:", 
+              "question_text": "Among the molecules detected in interstellar space are ethyl formate and glycolaldehyde (a simple sugar). Their detection is significant because it demonstrates:",
               "difficulty": "medium",
               "hint_text": "Think about what level of chemical complexity these specific molecules represent.",
               "explanation_text": "These are genuinely complex organic molecules, not just simple diatomic ones - their detection demonstrates that meaningfully complex organic chemistry occurs naturally in interstellar space, not only in controlled laboratory or planetary conditions.",
               "options": [
-                {"text": "Genuinely complex organic chemistry occurs naturally in interstellar space", "is_correct": true},
-                {"text": "Interstellar space contains no chemistry more complex than single atoms", "is_correct": false},
-                {"text": "These molecules can only ever form on a planet's surface", "is_correct": false},
-                {"text": "Sugar and flavor compounds are unique to Earth alone", "is_correct": false}
+                {
+                  "text": "Genuinely complex organic chemistry occurs naturally in interstellar space",
+                  "is_correct": true
+                },
+                {
+                  "text": "Interstellar space contains no chemistry more complex than single atoms",
+                  "is_correct": false
+                },
+                {
+                  "text": "These molecules can only ever form on a planet's surface",
+                  "is_correct": false
+                },
+                {
+                  "text": "Sugar and flavor compounds are unique to Earth alone",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about the specific wavelength range this observatory specializes in.",
               "explanation_text": "ALMA detects the faint radio-wavelength (millimeter/submillimeter) signals emitted by rotating and vibrating molecules in interstellar clouds, using each molecule's spectral fingerprint to identify it.",
               "options": [
-                {"text": "Radio-wavelength signals from rotating and vibrating molecules", "is_correct": true},
-                {"text": "Only visible light reflected off dust particles", "is_correct": false},
-                {"text": "X-rays emitted from black holes", "is_correct": false},
-                {"text": "Sound waves traveling through the vacuum of space", "is_correct": false}
+                {
+                  "text": "Radio-wavelength signals from rotating and vibrating molecules",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only visible light reflected off dust particles",
+                  "is_correct": false
+                },
+                {
+                  "text": "X-rays emitted from black holes",
+                  "is_correct": false
+                },
+                {
+                  "text": "Sound waves traveling through the vacuum of space",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about what stage of star and planet formation this structure represents, and what it might contain.",
               "explanation_text": "A protoplanetary disk represents a region where a young star's leftover material - including complex interstellar molecules - can be inherited by forming planets, potentially passing along pre-existing chemistry to new planetary systems.",
               "options": [
-                {"text": "A region where forming planets may inherit pre-existing interstellar molecules", "is_correct": true},
-                {"text": "A completely molecule-free zone with no chemistry present", "is_correct": false},
-                {"text": "The final stage of a star's life, just before it becomes a black hole", "is_correct": false},
-                {"text": "A region entirely outside any star system", "is_correct": false}
+                {
+                  "text": "A region where forming planets may inherit pre-existing interstellar molecules",
+                  "is_correct": true
+                },
+                {
+                  "text": "A completely molecule-free zone with no chemistry present",
+                  "is_correct": false
+                },
+                {
+                  "text": "The final stage of a star's life, just before it becomes a black hole",
+                  "is_correct": false
+                },
+                {
+                  "text": "A region entirely outside any star system",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about why water specifically matters for the broader question of habitability.",
               "explanation_text": "Water is considered a key ingredient for life as currently understood - its presence in interstellar clouds suggests this essential molecule may already exist before a planetary system even forms, rather than needing to be created entirely from scratch on a young planet.",
               "options": [
-                {"text": "It suggests a key ingredient for life may pre-exist before a planetary system forms", "is_correct": true},
-                {"text": "It proves that life definitely already exists throughout the universe", "is_correct": false},
-                {"text": "Water has no relevance to questions about life beyond Earth", "is_correct": false},
-                {"text": "It disproves that water can form anywhere except on planetary surfaces", "is_correct": false}
+                {
+                  "text": "It suggests a key ingredient for life may pre-exist before a planetary system forms",
+                  "is_correct": true
+                },
+                {
+                  "text": "It proves that life definitely already exists throughout the universe",
+                  "is_correct": false
+                },
+                {
+                  "text": "Water has no relevance to questions about life beyond Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "It disproves that water can form anywhere except on planetary surfaces",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about the practical challenge of physically reaching a molecular cloud light-years away.",
               "explanation_text": "Physically collecting samples from clouds light-years away is far beyond current technological capability, while spectroscopy allows molecules to be identified remotely, from Earth or from orbiting telescopes, based purely on the light signatures their bonds produce.",
               "options": [
-                {"text": "Physical sample collection from light-years away is far beyond current technology", "is_correct": true},
-                {"text": "Spectroscopy is actually a less reliable method than physical sampling", "is_correct": false},
-                {"text": "Physical samples have already been successfully collected from these clouds", "is_correct": false},
-                {"text": "Interstellar molecules cannot be detected by any method at all", "is_correct": false}
+                {
+                  "text": "Physical sample collection from light-years away is far beyond current technology",
+                  "is_correct": true
+                },
+                {
+                  "text": "Spectroscopy is actually a less reliable method than physical sampling",
+                  "is_correct": false
+                },
+                {
+                  "text": "Physical samples have already been successfully collected from these clouds",
+                  "is_correct": false
+                },
+                {
+                  "text": "Interstellar molecules cannot be detected by any method at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about what a spectral signature fundamentally represents about a molecule's structure.",
               "explanation_text": "Since a molecule's spectral signature is a direct consequence of its specific bond structure and vibrational/rotational properties, identical signatures reliably indicate the exact same molecule is present in both locations - the same underlying chemistry, regardless of where in the universe it's found.",
               "options": [
-                {"text": "The exact same molecule is present in both clouds", "is_correct": true},
-                {"text": "The two clouds must be located in exactly the same place", "is_correct": false},
-                {"text": "Spectral signatures provide no reliable information about molecular identity", "is_correct": false},
-                {"text": "The clouds must have identical temperatures, regardless of composition", "is_correct": false}
+                {
+                  "text": "The exact same molecule is present in both clouds",
+                  "is_correct": true
+                },
+                {
+                  "text": "The two clouds must be located in exactly the same place",
+                  "is_correct": false
+                },
+                {
+                  "text": "Spectral signatures provide no reliable information about molecular identity",
+                  "is_correct": false
+                },
+                {
+                  "text": "The clouds must have identical temperatures, regardless of composition",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about whether a new planet's chemistry starts from nothing, or builds on something pre-existing.",
               "explanation_text": "A newly formed planet doesn't necessarily start its chemistry from nothing - it may inherit molecules, including complex organics, that already existed in the molecular cloud and protoplanetary disk from which the entire star system formed.",
               "options": [
-                {"text": "A planet may inherit molecules that already existed before the star system formed", "is_correct": true},
-                {"text": "Every planet's chemistry always starts completely from scratch, with zero inheritance", "is_correct": false},
-                {"text": "There is no meaningful connection between interstellar and planetary chemistry", "is_correct": false},
-                {"text": "Only simple elements, never molecules, can be inherited by a forming planet", "is_correct": false}
+                {
+                  "text": "A planet may inherit molecules that already existed before the star system formed",
+                  "is_correct": true
+                },
+                {
+                  "text": "Every planet's chemistry always starts completely from scratch, with zero inheritance",
+                  "is_correct": false
+                },
+                {
+                  "text": "There is no meaningful connection between interstellar and planetary chemistry",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only simple elements, never molecules, can be inherited by a forming planet",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about the standard bonding classification for a molecule made of two nonmetal atoms.",
               "explanation_text": "Carbon monoxide is held together by a covalent bond (specifically a triple bond) between carbon and oxygen - the same type of bond studied in Class 11 Chemical Bonding, formed by shared electron pairs between two nonmetal atoms.",
               "options": [
-                {"text": "A covalent bond", "is_correct": true},
-                {"text": "An ionic bond", "is_correct": false},
-                {"text": "A metallic bond", "is_correct": false},
-                {"text": "No bond at all - the atoms are simply adjacent", "is_correct": false}
+                {
+                  "text": "A covalent bond",
+                  "is_correct": true
+                },
+                {
+                  "text": "An ionic bond",
+                  "is_correct": false
+                },
+                {
+                  "text": "A metallic bond",
+                  "is_correct": false
+                },
+                {
+                  "text": "No bond at all - the atoms are simply adjacent",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about the difference between finding life's raw ingredients versus finding life itself.",
               "explanation_text": "These discoveries show that many of the basic chemical building blocks associated with life - organic molecules, water, even simple sugars - form naturally and commonly throughout the universe, well before any planet exists. This doesn't prove life exists elsewhere, but it does show the raw ingredients life requires are not rare or Earth-specific, which is a meaningful and distinct question from whether life itself has actually emerged anywhere else.",
               "options": [
-                {"text": "It shows life's basic chemical building blocks form naturally and are not rare or Earth-specific", "is_correct": true},
-                {"text": "It directly proves that microbial life already exists in these clouds", "is_correct": false},
-                {"text": "It has no real connection to questions about the origins of life", "is_correct": false},
-                {"text": "It proves that complex life must exist wherever these molecules are found", "is_correct": false}
+                {
+                  "text": "It shows life's basic chemical building blocks form naturally and are not rare or Earth-specific",
+                  "is_correct": true
+                },
+                {
+                  "text": "It directly proves that microbial life already exists in these clouds",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has no real connection to questions about the origins of life",
+                  "is_correct": false
+                },
+                {
+                  "text": "It proves that complex life must exist wherever these molecules are found",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about the combination of total cloud volume, dust grain surfaces, and available time.",
               "explanation_text": "Despite the extremely low average density, molecular clouds span such enormous volumes that productive atomic collisions still occur over immense timescales, and dust grains provide solid surfaces that make bonding easier than in open gas - together, these factors allow even complex molecules to form under these extreme conditions.",
               "options": [
-                {"text": "Enormous cloud volumes, dust grain surfaces, and vast timescales together enable bonding", "is_correct": true},
-                {"text": "Chemical bonds cannot actually form under these conditions, and detections must be errors", "is_correct": false},
-                {"text": "Interstellar space is actually much warmer and denser than commonly described", "is_correct": false},
-                {"text": "Bonding in space follows entirely different physical laws than on Earth", "is_correct": false}
+                {
+                  "text": "Enormous cloud volumes, dust grain surfaces, and vast timescales together enable bonding",
+                  "is_correct": true
+                },
+                {
+                  "text": "Chemical bonds cannot actually form under these conditions, and detections must be errors",
+                  "is_correct": false
+                },
+                {
+                  "text": "Interstellar space is actually much warmer and denser than commonly described",
+                  "is_correct": false
+                },
+                {
+                  "text": "Bonding in space follows entirely different physical laws than on Earth",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

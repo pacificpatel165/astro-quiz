@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
           "mission_fun_fact": "Before Hubble's precision measurements, the estimated age of the universe ranged wildly from 9.7 billion to 19.5 billion years - a factor-of-two uncertainty. Pinning down the expansion rate narrowed that to a confident 13.8 billion years.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Mathematics - Continuity and Differentiability, Application of Derivatives)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - The Hubble Constant and Hubble Tension", "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/", "category": "External"},
-            {"title": "Hubble's Law - Wikipedia", "url": "https://en.wikipedia.org/wiki/Hubble%27s_law", "category": "External"},
-            {"title": "Hubble Tension - Wikipedia", "url": "https://en.wikipedia.org/wiki/Hubble_tension", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Mathematics - Continuity and Differentiability, Application of Derivatives)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - The Hubble Constant and Hubble Tension",
+              "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/",
+              "category": "External"
+            },
+            {
+              "title": "Hubble's Law - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hubble%27s_law",
+              "category": "External"
+            },
+            {
+              "title": "Hubble Tension - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Hubble_tension",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Two independent methods for measuring the Hubble Constant - one using nearby stars and supernovae, one using the cosmic microwave background - give different answers (about 73 vs. 67 km/s/Mpc), and this gap has persisted despite increasingly precise measurements on both sides. Why do scientists treat this as a potentially exciting discovery rather than simply an error to be fixed?",
           "challenge_answer_text": "Because a persistent, well-measured discrepancy between two independent methods - rather than one improving to match the other - suggests the underlying physical models themselves might be incomplete, potentially pointing to new physics.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about what the two variables v and d represent.",
               "explanation_text": "Hubble's Law relates a galaxy's recession velocity (v) directly and proportionally to its distance (d) from us, with H0 as the proportionality constant.",
               "options": [
-                {"text": "Recession velocity and distance", "is_correct": true},
-                {"text": "Mass and temperature", "is_correct": false},
-                {"text": "Age and luminosity", "is_correct": false},
-                {"text": "Color and rotation speed", "is_correct": false}
+                {
+                  "text": "Recession velocity and distance",
+                  "is_correct": true
+                },
+                {
+                  "text": "Mass and temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "Age and luminosity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Color and rotation speed",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about what a 'rate' fundamentally means - one quantity changing in proportion to another.",
               "explanation_text": "It relates a rate (velocity) directly and proportionally to another quantity (distance), which is structurally the same kind of relationship as any rate-of-change equation, with H0 acting like a constant slope.",
               "options": [
-                {"text": "It relates a rate (velocity) proportionally to a distance, with H0 as a constant slope", "is_correct": true},
-                {"text": "It has no meaningful connection to rates of change at all", "is_correct": false},
-                {"text": "It only applies to objects that are not moving", "is_correct": false},
-                {"text": "Calculus cannot be applied to astronomical relationships", "is_correct": false}
+                {
+                  "text": "It relates a rate (velocity) proportionally to a distance, with H0 as a constant slope",
+                  "is_correct": true
+                },
+                {
+                  "text": "It has no meaningful connection to rates of change at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "It only applies to objects that are not moving",
+                  "is_correct": false
+                },
+                {
+                  "text": "Calculus cannot be applied to astronomical relationships",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about what increases as distance increases, according to Hubble's Law.",
               "explanation_text": "This unit describes how much recession velocity (km/s) increases for each additional unit of distance (megaparsec) - directly reflecting the proportional, rate-based nature of Hubble's Law.",
               "options": [
-                {"text": "How much recession velocity increases per unit of distance", "is_correct": true},
-                {"text": "The exact mass of a typical galaxy", "is_correct": false},
-                {"text": "The temperature of the cosmic microwave background", "is_correct": false},
-                {"text": "The total number of galaxies in the universe", "is_correct": false}
+                {
+                  "text": "How much recession velocity increases per unit of distance",
+                  "is_correct": true
+                },
+                {
+                  "text": "The exact mass of a typical galaxy",
+                  "is_correct": false
+                },
+                {
+                  "text": "The temperature of the cosmic microwave background",
+                  "is_correct": false
+                },
+                {
+                  "text": "The total number of galaxies in the universe",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about what two separate values, both measured at a single moment, can be combined to calculate a rate.",
               "explanation_text": "Astronomers measure a galaxy's redshift (a stand-in for velocity) and its distance at a single point in time, then combine these two values to calculate the expansion rate - similar to calculating an average rate of change from two data points.",
               "options": [
-                {"text": "Measuring redshift and distance at one point in time, then combining them", "is_correct": true},
-                {"text": "Directly timing a galaxy's motion with a stopwatch over years", "is_correct": false},
-                {"text": "Guessing based on the galaxy's apparent color alone", "is_correct": false},
-                {"text": "It is currently considered scientifically impossible to measure", "is_correct": false}
+                {
+                  "text": "Measuring redshift and distance at one point in time, then combining them",
+                  "is_correct": true
+                },
+                {
+                  "text": "Directly timing a galaxy's motion with a stopwatch over years",
+                  "is_correct": false
+                },
+                {
+                  "text": "Guessing based on the galaxy's apparent color alone",
+                  "is_correct": false
+                },
+                {
+                  "text": "It is currently considered scientifically impossible to measure",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about what happens when two different measurement methods don't agree.",
               "explanation_text": "The Hubble Tension is the persistent discrepancy between two independent methods of measuring the universe's expansion rate - roughly 73 km/s/Mpc from nearby stars and supernovae, versus roughly 67 km/s/Mpc from the cosmic microwave background.",
               "options": [
-                {"text": "A persistent discrepancy between two independent measurements of the expansion rate", "is_correct": true},
-                {"text": "A theory that the universe has stopped expanding entirely", "is_correct": false},
-                {"text": "The gravitational pull between two colliding galaxies", "is_correct": false},
-                {"text": "A measurement of the universe's total mass", "is_correct": false}
+                {
+                  "text": "A persistent discrepancy between two independent measurements of the expansion rate",
+                  "is_correct": true
+                },
+                {
+                  "text": "A theory that the universe has stopped expanding entirely",
+                  "is_correct": false
+                },
+                {
+                  "text": "The gravitational pull between two colliding galaxies",
+                  "is_correct": false
+                },
+                {
+                  "text": "A measurement of the universe's total mass",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about the oldest light in the universe, released shortly after the Big Bang.",
               "explanation_text": "The second major method analyzes the cosmic microwave background - the oldest detectable light in the universe - and predicts what the expansion rate should be, based on how the early universe is understood to have evolved.",
               "options": [
-                {"text": "The cosmic microwave background", "is_correct": true},
-                {"text": "Direct radar measurements of nearby planets", "is_correct": false},
-                {"text": "The rotation speed of the Milky Way alone", "is_correct": false},
-                {"text": "Ocean tide patterns on Earth", "is_correct": false}
+                {
+                  "text": "The cosmic microwave background",
+                  "is_correct": true
+                },
+                {
+                  "text": "Direct radar measurements of nearby planets",
+                  "is_correct": false
+                },
+                {
+                  "text": "The rotation speed of the Milky Way alone",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ocean tide patterns on Earth",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about whether this resolved the Hubble Tension or made it more puzzling.",
               "explanation_text": "Webb's sharper measurements confirmed Hubble's original Cepheid-based measurements were accurate, ruling out instrument error - which deepened the mystery of the Hubble Tension rather than resolving it, since the discrepancy remained even with more precise data.",
               "options": [
-                {"text": "It confirmed Hubble's measurements were accurate, deepening the mystery", "is_correct": true},
-                {"text": "It proved Hubble's original measurements had been completely wrong", "is_correct": false},
-                {"text": "It fully resolved the Hubble Tension with a single matching value", "is_correct": false},
-                {"text": "It showed that Cepheid variable stars do not actually exist", "is_correct": false}
+                {
+                  "text": "It confirmed Hubble's measurements were accurate, deepening the mystery",
+                  "is_correct": true
+                },
+                {
+                  "text": "It proved Hubble's original measurements had been completely wrong",
+                  "is_correct": false
+                },
+                {
+                  "text": "It fully resolved the Hubble Tension with a single matching value",
+                  "is_correct": false
+                },
+                {
+                  "text": "It showed that Cepheid variable stars do not actually exist",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about how directly the age of the universe depends on knowing the exact expansion rate.",
               "explanation_text": "The age of the universe is calculated directly from the expansion rate (essentially the inverse of the Hubble Constant) - without a precise value for that rate, the calculated age carried a correspondingly large uncertainty.",
               "options": [
-                {"text": "The age calculation depends directly on knowing a precise expansion rate", "is_correct": true},
-                {"text": "Scientists had not yet discovered that the universe was expanding at all", "is_correct": false},
-                {"text": "The universe's age was considered completely unmeasurable in principle", "is_correct": false},
-                {"text": "This range reflected disagreement about the universe's total mass only", "is_correct": false}
+                {
+                  "text": "The age calculation depends directly on knowing a precise expansion rate",
+                  "is_correct": true
+                },
+                {
+                  "text": "Scientists had not yet discovered that the universe was expanding at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "The universe's age was considered completely unmeasurable in principle",
+                  "is_correct": false
+                },
+                {
+                  "text": "This range reflected disagreement about the universe's total mass only",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about whether this counts as a small rounding difference or a genuinely significant, well-measured gap.",
               "explanation_text": "This is a genuinely significant, well-measured gap between two independent, increasingly precise methods - not a small rounding error, which is exactly what makes the Hubble Tension a serious open question in cosmology rather than a settled minor discrepancy.",
               "options": [
-                {"text": "A genuinely significant, well-measured gap between two independent methods", "is_correct": true},
-                {"text": "A negligible rounding difference with no real scientific significance", "is_correct": false},
-                {"text": "An error that has already been fully resolved and explained", "is_correct": false},
-                {"text": "A difference that only appears in extremely old, outdated measurements", "is_correct": false}
+                {
+                  "text": "A genuinely significant, well-measured gap between two independent methods",
+                  "is_correct": true
+                },
+                {
+                  "text": "A negligible rounding difference with no real scientific significance",
+                  "is_correct": false
+                },
+                {
+                  "text": "An error that has already been fully resolved and explained",
+                  "is_correct": false
+                },
+                {
+                  "text": "A difference that only appears in extremely old, outdated measurements",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about what concept describes the rate of change of a rate of change.",
               "explanation_text": "A changing rate of expansion (acceleration) is described by a second derivative - the rate of change of the rate of change - directly connecting the physical phenomenon of accelerating cosmic expansion to a core Calculus concept.",
               "options": [
-                {"text": "A second derivative (rate of change of a rate of change)", "is_correct": true},
-                {"text": "A simple average with no derivative involved", "is_correct": false},
-                {"text": "This situation cannot be described using Calculus concepts", "is_correct": false},
-                {"text": "Only basic algebra is needed, with no calculus required", "is_correct": false}
+                {
+                  "text": "A second derivative (rate of change of a rate of change)",
+                  "is_correct": true
+                },
+                {
+                  "text": "A simple average with no derivative involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "This situation cannot be described using Calculus concepts",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only basic algebra is needed, with no calculus required",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about what kind of change to current scientific understanding each of these would represent.",
               "explanation_text": "All of these proposed explanations would require modifying or extending current physical models of the universe - reflecting that the Hubble Tension may point toward genuinely new physics not yet accounted for in standard cosmological models.",
               "options": [
-                {"text": "They would each require modifying or extending current physical models of the universe", "is_correct": true},
-                {"text": "They all suggest the expansion rate has actually been measured incorrectly", "is_correct": false},
-                {"text": "They are all completely unrelated ideas with no shared implication", "is_correct": false},
-                {"text": "They all disprove that the universe is expanding at all", "is_correct": false}
+                {
+                  "text": "They would each require modifying or extending current physical models of the universe",
+                  "is_correct": true
+                },
+                {
+                  "text": "They all suggest the expansion rate has actually been measured incorrectly",
+                  "is_correct": false
+                },
+                {
+                  "text": "They are all completely unrelated ideas with no shared implication",
+                  "is_correct": false
+                },
+                {
+                  "text": "They all disprove that the universe is expanding at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what property of these stars lets astronomers determine how far away they are.",
               "explanation_text": "Cepheid variable stars have a known relationship between how they pulse (brighten and dim) and their true intrinsic brightness - by comparing this known brightness to how bright they appear from Earth, astronomers can calculate their distance.",
               "options": [
-                {"text": "Their pulsing pattern reveals their true brightness, letting astronomers calculate distance", "is_correct": true},
-                {"text": "They are the closest stars to Earth in every galaxy", "is_correct": false},
-                {"text": "They emit no light at all, making them easy to detect by their absence", "is_correct": false},
-                {"text": "Their mass can be measured directly from Earth with no calculation needed", "is_correct": false}
+                {
+                  "text": "Their pulsing pattern reveals their true brightness, letting astronomers calculate distance",
+                  "is_correct": true
+                },
+                {
+                  "text": "They are the closest stars to Earth in every galaxy",
+                  "is_correct": false
+                },
+                {
+                  "text": "They emit no light at all, making them easy to detect by their absence",
+                  "is_correct": false
+                },
+                {
+                  "text": "Their mass can be measured directly from Earth with no calculation needed",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about what other fundamental properties of the universe depend on knowing the expansion rate precisely.",
               "explanation_text": "The expansion rate is directly tied to fundamental questions like the precise age, size, and ultimate fate of the universe - resolving the tension would refine or potentially transform our understanding of these foundational cosmological questions.",
               "options": [
-                {"text": "It's directly tied to fundamental questions about the universe's age, size, and fate", "is_correct": true},
-                {"text": "It has no practical or scientific significance beyond mere curiosity", "is_correct": false},
-                {"text": "It only affects measurements of objects within our own solar system", "is_correct": false},
-                {"text": "It is purely a historical curiosity with no ongoing relevance", "is_correct": false}
+                {
+                  "text": "It's directly tied to fundamental questions about the universe's age, size, and fate",
+                  "is_correct": true
+                },
+                {
+                  "text": "It has no practical or scientific significance beyond mere curiosity",
+                  "is_correct": false
+                },
+                {
+                  "text": "It only affects measurements of objects within our own solar system",
+                  "is_correct": false
+                },
+                {
+                  "text": "It is purely a historical curiosity with no ongoing relevance",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Recall that Hubble's Law is a direct proportionality - v scales linearly with d.",
               "explanation_text": "Since v = H0d is a direct proportionality, tripling the distance triples the velocity: 70 km/s × 3 ≈ 210 km/s. This is exactly the kind of straightforward scaling that makes Hubble's Law such a practical tool once H0 is known.",
               "options": [
-                {"text": "About 210 km/s", "is_correct": true},
-                {"text": "About 70 km/s (unchanged)", "is_correct": false},
-                {"text": "About 23 km/s", "is_correct": false},
-                {"text": "It cannot be estimated without further information", "is_correct": false}
+                {
+                  "text": "About 210 km/s",
+                  "is_correct": true
+                },
+                {
+                  "text": "About 70 km/s (unchanged)",
+                  "is_correct": false
+                },
+                {
+                  "text": "About 23 km/s",
+                  "is_correct": false
+                },
+                {
+                  "text": "It cannot be estimated without further information",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about what a persistent, well-measured discrepancy - rather than a shrinking one - might imply about current scientific models.",
               "explanation_text": "If the discrepancy were simple measurement error, it should have narrowed as instruments improved - instead it has persisted under increasing scrutiny, which historically is often exactly the kind of signal that points toward genuinely new, currently unaccounted-for physics rather than a mundane calibration issue.",
               "options": [
-                {"text": "A persistent, well-measured discrepancy suggests current physical models may be incomplete", "is_correct": true},
-                {"text": "Scientists actually believe the discrepancy is unimportant and not worth investigating", "is_correct": false},
-                {"text": "The discrepancy has already fully disappeared with modern instruments", "is_correct": false},
-                {"text": "This kind of disagreement between methods is entirely normal and never scientifically meaningful", "is_correct": false}
+                {
+                  "text": "A persistent, well-measured discrepancy suggests current physical models may be incomplete",
+                  "is_correct": true
+                },
+                {
+                  "text": "Scientists actually believe the discrepancy is unimportant and not worth investigating",
+                  "is_correct": false
+                },
+                {
+                  "text": "The discrepancy has already fully disappeared with modern instruments",
+                  "is_correct": false
+                },
+                {
+                  "text": "This kind of disagreement between methods is entirely normal and never scientifically meaningful",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

@@ -15,6 +15,7 @@ Usage:
     ADMIN_NAME="Your Name" ADMIN_EMAIL="you@example.com" ADMIN_PASSWORD="temp-password" \
         python create_admin_from_env.py
 """
+
 from app import create_app
 from app.bootstrap import create_admin_if_configured
 

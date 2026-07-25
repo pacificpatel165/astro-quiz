@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
           "mission_fun_fact": "NASA's trajectory designers still refer to the underlying mathematics as the 'n-body problem' - and while two-body systems like a single planet orbiting the Sun can be solved exactly, adding just one more significant gravitational influence (a third body) generally cannot be solved with a clean formula at all, and must be approximated numerically instead.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Mathematics - Differential Equations)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Basics of Spaceflight: A Gravity Assist Primer", "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/", "category": "External"},
-            {"title": "Kepler's Laws of Planetary Motion - Wikipedia", "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion", "category": "External"},
-            {"title": "Two-Body Problem - Wikipedia", "url": "https://en.wikipedia.org/wiki/Two-body_problem", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Mathematics - Differential Equations)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Basics of Spaceflight: A Gravity Assist Primer",
+              "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
+              "category": "External"
+            },
+            {
+              "title": "Kepler's Laws of Planetary Motion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion",
+              "category": "External"
+            },
+            {
+              "title": "Two-Body Problem - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Two-body_problem",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Kepler discovered his three laws purely by fitting curves to decades of Tycho Brahe's observational data, without any underlying physical theory of why planets should move that way. Newton later derived the same three laws mathematically, starting only from his law of gravitation. Why was Newton's achievement considered so much more powerful than simply confirming what Kepler already knew?",
           "challenge_answer_text": "Because Newton showed the laws weren't just an accurate empirical pattern - they were a necessary, provable mathematical consequence of a single, more fundamental physical law, one that could also predict entirely new situations Kepler's data never covered.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about what mathematical tool describes how position changes over time under a force.",
               "explanation_text": "Combined with F=ma, Newton's Law of Gravitation can be written as a second-order differential equation describing how a planet's position changes over time under the Sun's gravitational pull.",
               "options": [
-                {"text": "A second-order differential equation of motion", "is_correct": true},
-                {"text": "A simple linear algebraic equation with no rates involved", "is_correct": false},
-                {"text": "A statement with no mathematical form at all", "is_correct": false},
-                {"text": "A purely geometric statement with no equation attached", "is_correct": false}
+                {
+                  "text": "A second-order differential equation of motion",
+                  "is_correct": true
+                },
+                {
+                  "text": "A simple linear algebraic equation with no rates involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "A statement with no mathematical form at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "A purely geometric statement with no equation attached",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Recall Kepler's First Law, but now derived mathematically rather than just observed.",
               "explanation_text": "Solving the equation proves that closed, bound orbits must be ellipses with the Sun at one focus - exactly matching Kepler's First Law, but now shown to be a mathematical necessity rather than just an observed pattern.",
               "options": [
-                {"text": "Ellipses, with the Sun at one focus", "is_correct": true},
-                {"text": "Perfect circles only, with the Sun at the center", "is_correct": false},
-                {"text": "Squares with rounded corners", "is_correct": false},
-                {"text": "Random, unpredictable shapes", "is_correct": false}
+                {
+                  "text": "Ellipses, with the Sun at one focus",
+                  "is_correct": true
+                },
+                {
+                  "text": "Perfect circles only, with the Sun at the center",
+                  "is_correct": false
+                },
+                {
+                  "text": "Squares with rounded corners",
+                  "is_correct": false
+                },
+                {
+                  "text": "Random, unpredictable shapes",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Recall the conservation law connected to a planet's orbital motion around a central body.",
               "explanation_text": "Kepler's Second Law is a direct mathematical consequence of conservation of angular momentum, which is built into the structure of the same differential equation describing gravitational orbital motion.",
               "options": [
-                {"text": "Conservation of angular momentum", "is_correct": true},
-                {"text": "Conservation of electric charge", "is_correct": false},
-                {"text": "The planet's exact chemical composition", "is_correct": false},
-                {"text": "A completely separate, unrelated physical law", "is_correct": false}
+                {
+                  "text": "Conservation of angular momentum",
+                  "is_correct": true
+                },
+                {
+                  "text": "Conservation of electric charge",
+                  "is_correct": false
+                },
+                {
+                  "text": "The planet's exact chemical composition",
+                  "is_correct": false
+                },
+                {
+                  "text": "A completely separate, unrelated physical law",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about whether he started from a physical theory or from raw data.",
               "explanation_text": "Kepler discovered his laws purely by analyzing decades of observational data (much of it originally collected by Tycho Brahe), without any underlying physical theory explaining why planets should move that way.",
               "options": [
-                {"text": "Fitting curves to decades of observational data", "is_correct": true},
-                {"text": "Deriving them mathematically from Newton's law of gravitation", "is_correct": false},
-                {"text": "Guessing randomly with no supporting evidence", "is_correct": false},
-                {"text": "Direct measurement using modern space telescopes", "is_correct": false}
+                {
+                  "text": "Fitting curves to decades of observational data",
+                  "is_correct": true
+                },
+                {
+                  "text": "Deriving them mathematically from Newton's law of gravitation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Guessing randomly with no supporting evidence",
+                  "is_correct": false
+                },
+                {
+                  "text": "Direct measurement using modern space telescopes",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about the difference between describing a pattern and explaining why it must occur.",
               "explanation_text": "Newton showed that Kepler's laws weren't just an accurate empirical pattern, but a necessary, provable mathematical consequence of a single deeper physical law (gravitation) - transforming a description into an explanation.",
               "options": [
-                {"text": "Showed the laws were a necessary mathematical consequence of gravitation itself", "is_correct": true},
-                {"text": "Simply repeated Kepler's original observations with no new insight", "is_correct": false},
-                {"text": "Proved that Kepler's laws were actually incorrect", "is_correct": false},
-                {"text": "Discovered the laws independently before Kepler did", "is_correct": false}
+                {
+                  "text": "Showed the laws were a necessary mathematical consequence of gravitation itself",
+                  "is_correct": true
+                },
+                {
+                  "text": "Simply repeated Kepler's original observations with no new insight",
+                  "is_correct": false
+                },
+                {
+                  "text": "Proved that Kepler's laws were actually incorrect",
+                  "is_correct": false
+                },
+                {
+                  "text": "Discovered the laws independently before Kepler did",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about how today's much more complex equations relate to Newton's original ones.",
               "explanation_text": "Modern trajectory design uses more complex versions of the same differential equations of motion Newton originally derived - now accounting for multiple gravitational sources, thrust, and drag, and solved numerically by computer.",
               "options": [
-                {"text": "More complex versions of the same equations of motion, solved numerically", "is_correct": true},
-                {"text": "A completely different mathematical framework unrelated to Newton's work", "is_correct": false},
-                {"text": "Pure trial and error with no equations involved at all", "is_correct": false},
-                {"text": "Pattern-matching against Kepler's original historical data only", "is_correct": false}
+                {
+                  "text": "More complex versions of the same equations of motion, solved numerically",
+                  "is_correct": true
+                },
+                {
+                  "text": "A completely different mathematical framework unrelated to Newton's work",
+                  "is_correct": false
+                },
+                {
+                  "text": "Pure trial and error with no equations involved at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Pattern-matching against Kepler's original historical data only",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about how small errors typically behave when a system evolves over a very long time.",
               "explanation_text": "Small errors in a trajectory calculation tend to compound significantly over long time periods, which is exactly why extreme precision in solving these equations - and periodic course corrections - are essential for missions spanning years.",
               "options": [
-                {"text": "Compound significantly, potentially causing the spacecraft to miss its target entirely", "is_correct": true},
-                {"text": "Have no meaningful effect on the mission's outcome at all", "is_correct": false},
-                {"text": "Automatically correct itself over time without any intervention", "is_correct": false},
-                {"text": "Only affect the spacecraft's onboard clock, not its position", "is_correct": false}
+                {
+                  "text": "Compound significantly, potentially causing the spacecraft to miss its target entirely",
+                  "is_correct": true
+                },
+                {
+                  "text": "Have no meaningful effect on the mission's outcome at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Automatically correct itself over time without any intervention",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only affect the spacecraft's onboard clock, not its position",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about how this compares to problems involving three or more significant gravitational bodies.",
               "explanation_text": "The two-body problem can be solved exactly, producing a clean mathematical formula (an ellipse) - but adding even one more significant gravitational body generally makes the problem impossible to solve with a clean formula, requiring numerical approximation instead.",
               "options": [
-                {"text": "It can be solved exactly, unlike problems with three or more significant bodies", "is_correct": true},
-                {"text": "It is actually more difficult to solve than problems with three or more bodies", "is_correct": false},
-                {"text": "It has no real mathematical solution of any kind", "is_correct": false},
-                {"text": "It only applies to artificial satellites, never to natural planets", "is_correct": false}
+                {
+                  "text": "It can be solved exactly, unlike problems with three or more significant bodies",
+                  "is_correct": true
+                },
+                {
+                  "text": "It is actually more difficult to solve than problems with three or more bodies",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has no real mathematical solution of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "It only applies to artificial satellites, never to natural planets",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about what T and r represent in orbital mechanics.",
               "explanation_text": "Kepler's Third Law relates a planet's orbital period (T) to its average orbital distance (r) from the Sun - farther planets take disproportionately longer to complete an orbit.",
               "options": [
-                {"text": "Orbital period and average distance from the Sun", "is_correct": true},
-                {"text": "Mass and surface temperature", "is_correct": false},
-                {"text": "Color and rotational speed", "is_correct": false},
-                {"text": "Number of moons and axial tilt", "is_correct": false}
+                {
+                  "text": "Orbital period and average distance from the Sun",
+                  "is_correct": true
+                },
+                {
+                  "text": "Mass and surface temperature",
+                  "is_correct": false
+                },
+                {
+                  "text": "Color and rotational speed",
+                  "is_correct": false
+                },
+                {
+                  "text": "Number of moons and axial tilt",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about the difference between three unrelated coincidences and three consequences of one underlying cause.",
               "explanation_text": "It shows that all three seemingly separate observational patterns are actually different facets of the exact same underlying physical law - a much more elegant and powerful kind of explanation than three unrelated coincidences, since it also predicts how the laws would apply to situations Kepler never observed.",
               "options": [
-                {"text": "It shows all three patterns are different facets of one single underlying physical law", "is_correct": true},
-                {"text": "It proves the three laws are actually unrelated coincidences", "is_correct": false},
-                {"text": "It has no particular significance beyond mathematical convenience", "is_correct": false},
-                {"text": "It means only one of the three laws is actually correct", "is_correct": false}
+                {
+                  "text": "It shows all three patterns are different facets of one single underlying physical law",
+                  "is_correct": true
+                },
+                {
+                  "text": "It proves the three laws are actually unrelated coincidences",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has no particular significance beyond mathematical convenience",
+                  "is_correct": false
+                },
+                {
+                  "text": "It means only one of the three laws is actually correct",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about whether this represents entirely new mathematics or an extension of a much older idea.",
               "explanation_text": "They are, at their core, the same type of differential equation of motion Newton first derived from his law of gravitation - just extended to account for more gravitational bodies, thrust, and other real-world complications, and solved numerically rather than by hand.",
               "options": [
-                {"text": "An extended version of Newton's original differential equation of motion", "is_correct": true},
-                {"text": "A completely unrelated modern mathematical framework", "is_correct": false},
-                {"text": "Based purely on trial-and-error testing with no equations at all", "is_correct": false},
-                {"text": "Identical to Kepler's original equations, with nothing added by Newton", "is_correct": false}
+                {
+                  "text": "An extended version of Newton's original differential equation of motion",
+                  "is_correct": true
+                },
+                {
+                  "text": "A completely unrelated modern mathematical framework",
+                  "is_correct": false
+                },
+                {
+                  "text": "Based purely on trial-and-error testing with no equations at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Identical to Kepler's original equations, with nothing added by Newton",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Recall the connection between conic sections and total orbital energy from earlier topics.",
               "explanation_text": "An open, unbound solution corresponds to a hyperbolic trajectory - exactly the situation for an object like the interstellar visitor 'Oumuamua, which has more than enough energy to escape the Sun's gravity permanently rather than settling into a closed orbit.",
               "options": [
-                {"text": "An object like 'Oumuamua, on a hyperbolic, unbound trajectory", "is_correct": true},
-                {"text": "A normal planet in a stable, permanent orbit", "is_correct": false},
-                {"text": "This situation is mathematically impossible under any circumstances", "is_correct": false},
-                {"text": "A star collapsing into a black hole", "is_correct": false}
+                {
+                  "text": "An object like 'Oumuamua, on a hyperbolic, unbound trajectory",
+                  "is_correct": true
+                },
+                {
+                  "text": "A normal planet in a stable, permanent orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "This situation is mathematically impossible under any circumstances",
+                  "is_correct": false
+                },
+                {
+                  "text": "A star collapsing into a black hole",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about the practical constraints of reaching a precise target position at a precise time, years in the future.",
               "explanation_text": "Each planetary flyby required arriving at an extremely precise position and time to achieve the intended gravity assist - this level of precision, over a multi-year journey, required the trajectory equations to be solved with extreme accuracy well in advance, not adjusted casually along the way.",
               "options": [
-                {"text": "Each flyby required extremely precise timing and positioning, planned years ahead", "is_correct": true},
-                {"text": "Spacecraft cannot be controlled or adjusted at all once launched", "is_correct": false},
-                {"text": "The math involved was actually simple and required no advance planning", "is_correct": false},
-                {"text": "Gravity assists have no real timing requirements at all", "is_correct": false}
+                {
+                  "text": "Each flyby required extremely precise timing and positioning, planned years ahead",
+                  "is_correct": true
+                },
+                {
+                  "text": "Spacecraft cannot be controlled or adjusted at all once launched",
+                  "is_correct": false
+                },
+                {
+                  "text": "The math involved was actually simple and required no advance planning",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gravity assists have no real timing requirements at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about what specific starting information a differential equation's general solution always needs to become one particular answer.",
               "explanation_text": "The general solution of a differential equation describes a whole family of possible curves; pinning down one specific orbit requires initial conditions - the object's exact position and velocity at some starting moment. This is a general feature of differential equations, not unique to orbital mechanics: the equation gives the shape of all possible solutions, and initial conditions select the one that actually applies.",
               "options": [
-                {"text": "Initial conditions - the object's exact position and velocity at a starting moment", "is_correct": true},
-                {"text": "No further information is needed beyond the differential equation itself", "is_correct": false},
-                {"text": "The object's exact chemical composition", "is_correct": false},
-                {"text": "The current date on Earth's calendar", "is_correct": false}
+                {
+                  "text": "Initial conditions - the object's exact position and velocity at a starting moment",
+                  "is_correct": true
+                },
+                {
+                  "text": "No further information is needed beyond the differential equation itself",
+                  "is_correct": false
+                },
+                {
+                  "text": "The object's exact chemical composition",
+                  "is_correct": false
+                },
+                {
+                  "text": "The current date on Earth's calendar",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about what a derived law can do that a purely observed pattern cannot.",
               "explanation_text": "Newton's derivation transformed the laws from a purely descriptive pattern into a genuine explanation - since the laws now followed necessarily from gravitation itself, the same equations could predict the behavior of orbiting bodies in situations Kepler's original data never covered, such as comets, moons, and spacecraft trajectories.",
               "options": [
-                {"text": "It showed the laws were a necessary mathematical consequence of gravitation, able to predict new situations", "is_correct": true},
-                {"text": "It was not actually considered more significant than Kepler's original discovery", "is_correct": false},
-                {"text": "It proved that Kepler's original laws were fundamentally wrong", "is_correct": false},
-                {"text": "It only applied to the exact planets Kepler had already studied, nothing more", "is_correct": false}
+                {
+                  "text": "It showed the laws were a necessary mathematical consequence of gravitation, able to predict new situations",
+                  "is_correct": true
+                },
+                {
+                  "text": "It was not actually considered more significant than Kepler's original discovery",
+                  "is_correct": false
+                },
+                {
+                  "text": "It proved that Kepler's original laws were fundamentally wrong",
+                  "is_correct": false
+                },
+                {
+                  "text": "It only applied to the exact planets Kepler had already studied, nothing more",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

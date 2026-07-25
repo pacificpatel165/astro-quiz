@@ -46,10 +46,26 @@
           "space_mission_url": "https://www.nasa.gov/mission/artemis-ii/",
           "mission_fun_fact": "SLS's four RS-25 engines, reused and modified from the Space Shuttle program, together with its two solid rocket boosters, produce about 8.8 million pounds of thrust at liftoff - roughly 15% more powerful than the Saturn V rockets that launched the original Apollo missions to the Moon.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Physics - Laws of Motion)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Artemis II", "url": "https://www.nasa.gov/mission/artemis-ii/", "category": "External"},
-            {"title": "NASA - Space Launch System (SLS)", "url": "https://www.nasa.gov/humans-in-space/space-launch-system/", "category": "External"},
-            {"title": "Newton's Laws of Motion - Wikipedia", "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Physics - Laws of Motion)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Artemis II",
+              "url": "https://www.nasa.gov/mission/artemis-ii/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Space Launch System (SLS)",
+              "url": "https://www.nasa.gov/humans-in-space/space-launch-system/",
+              "category": "External"
+            },
+            {
+              "title": "Newton's Laws of Motion - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "A rocket in the vacuum of deep space, far from any planet, fires its engine. There is no air, no ground, and nothing nearby to push against. Explain, using only Newton's Third Law, how the rocket is still able to accelerate.",
           "challenge_answer_text": "The rocket doesn't need anything external to push against - it pushes against its own expelled exhaust gas, and the exhaust gas pushes back on the rocket with equal and opposite force.",
@@ -83,10 +99,22 @@
               "hint_text": "This is the fundamental law behind all rocket propulsion.",
               "explanation_text": "Newton's Third Law states that for every action force, there is an equal and opposite reaction force - this is the entire physical basis of rocket propulsion.",
               "options": [
-                {"text": "For every action, there is an equal and opposite reaction", "is_correct": true},
-                {"text": "Objects in motion stay in motion unless acted upon by a force", "is_correct": false},
-                {"text": "Force equals mass times acceleration", "is_correct": false},
-                {"text": "Energy cannot be created or destroyed", "is_correct": false}
+                {
+                  "text": "For every action, there is an equal and opposite reaction",
+                  "is_correct": true
+                },
+                {
+                  "text": "Objects in motion stay in motion unless acted upon by a force",
+                  "is_correct": false
+                },
+                {
+                  "text": "Force equals mass times acceleration",
+                  "is_correct": false
+                },
+                {
+                  "text": "Energy cannot be created or destroyed",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about what direction the exhaust travels relative to the rocket's direction of motion.",
               "explanation_text": "A rocket engine expels exhaust gas backward at high speed; by Newton's Third Law, this exerts an equal and opposite forward force on the rocket itself.",
               "options": [
-                {"text": "Expelling exhaust gas backward, producing an equal forward reaction force", "is_correct": true},
-                {"text": "Pushing directly against the air around it", "is_correct": false},
-                {"text": "Pulling itself forward using magnetic attraction to Earth", "is_correct": false},
-                {"text": "Reducing its own weight to zero instantly", "is_correct": false}
+                {
+                  "text": "Expelling exhaust gas backward, producing an equal forward reaction force",
+                  "is_correct": true
+                },
+                {
+                  "text": "Pushing directly against the air around it",
+                  "is_correct": false
+                },
+                {
+                  "text": "Pulling itself forward using magnetic attraction to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Reducing its own weight to zero instantly",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about what jets and propellers need that rockets do not.",
               "explanation_text": "Rockets push against their own expelled exhaust gas, requiring no external medium like air. Jet engines and propellers, by contrast, need air to push against and cannot function in a vacuum.",
               "options": [
-                {"text": "They push against their own exhaust gas, needing no external air", "is_correct": true},
-                {"text": "Space contains a special kind of air that only rockets can use", "is_correct": false},
-                {"text": "Rockets do not actually follow the laws of physics in space", "is_correct": false},
-                {"text": "Rockets convert to a completely different propulsion method in space", "is_correct": false}
+                {
+                  "text": "They push against their own exhaust gas, needing no external air",
+                  "is_correct": true
+                },
+                {
+                  "text": "Space contains a special kind of air that only rockets can use",
+                  "is_correct": false
+                },
+                {
+                  "text": "Rockets do not actually follow the laws of physics in space",
+                  "is_correct": false
+                },
+                {
+                  "text": "Rockets convert to a completely different propulsion method in space",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about what's physically happening as fuel is consumed and expelled.",
               "explanation_text": "A rocket's mass decreases as it burns and expels fuel - since the same thrust acting on a lighter rocket produces greater acceleration, this is a key reason rockets tend to accelerate more as a flight progresses.",
               "options": [
-                {"text": "Decreases", "is_correct": true},
-                {"text": "Increases", "is_correct": false},
-                {"text": "Stays exactly constant throughout the flight", "is_correct": false},
-                {"text": "Becomes infinite", "is_correct": false}
+                {
+                  "text": "Decreases",
+                  "is_correct": true
+                },
+                {
+                  "text": "Increases",
+                  "is_correct": false
+                },
+                {
+                  "text": "Stays exactly constant throughout the flight",
+                  "is_correct": false
+                },
+                {
+                  "text": "Becomes infinite",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about what happens to a stage's empty fuel tanks once its fuel is spent.",
               "explanation_text": "Multi-stage rockets jettison spent stages (with their now-useless empty tanks and engines), so the remaining stages don't have to keep accelerating that unnecessary dead weight - a significant efficiency gain.",
               "options": [
-                {"text": "Avoid accelerating the dead weight of spent, empty fuel tanks and engines", "is_correct": true},
-                {"text": "Make the rocket look more visually impressive during launch", "is_correct": false},
-                {"text": "Allow the rocket to change its chemical composition mid-flight", "is_correct": false},
-                {"text": "Reduce the total amount of fuel the rocket needs to carry to zero", "is_correct": false}
+                {
+                  "text": "Avoid accelerating the dead weight of spent, empty fuel tanks and engines",
+                  "is_correct": true
+                },
+                {
+                  "text": "Make the rocket look more visually impressive during launch",
+                  "is_correct": false
+                },
+                {
+                  "text": "Allow the rocket to change its chemical composition mid-flight",
+                  "is_correct": false
+                },
+                {
+                  "text": "Reduce the total amount of fuel the rocket needs to carry to zero",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what quantity stays constant for the combined rocket-and-exhaust system.",
               "explanation_text": "This is conservation of momentum: the total momentum of the rocket-plus-exhaust system remains constant, so as mass is expelled backward at high velocity, the rocket must gain forward velocity to balance it out.",
               "options": [
-                {"text": "Conservation of momentum", "is_correct": true},
-                {"text": "Conservation of electric charge", "is_correct": false},
-                {"text": "The law of universal gravitation", "is_correct": false},
-                {"text": "The photoelectric effect", "is_correct": false}
+                {
+                  "text": "Conservation of momentum",
+                  "is_correct": true
+                },
+                {
+                  "text": "Conservation of electric charge",
+                  "is_correct": false
+                },
+                {
+                  "text": "The law of universal gravitation",
+                  "is_correct": false
+                },
+                {
+                  "text": "The photoelectric effect",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about what specific milestone this mission represented for human spaceflight.",
               "explanation_text": "Artemis II was the first crewed mission to travel beyond low Earth orbit in over 50 years, sending four astronauts on a flyby around the Moon and back aboard the Orion spacecraft.",
               "options": [
-                {"text": "The first crewed mission beyond low Earth orbit in over 50 years", "is_correct": true},
-                {"text": "The first-ever robotic mission to the Moon", "is_correct": false},
-                {"text": "The first mission to land humans on Mars", "is_correct": false},
-                {"text": "The very first crewed spaceflight in NASA's history", "is_correct": false}
+                {
+                  "text": "The first crewed mission beyond low Earth orbit in over 50 years",
+                  "is_correct": true
+                },
+                {
+                  "text": "The first-ever robotic mission to the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first mission to land humans on Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "The very first crewed spaceflight in NASA's history",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "This is described as the most powerful rocket NASA has ever built.",
               "explanation_text": "Artemis II launched on NASA's SLS (Space Launch System), currently the most powerful rocket NASA has ever built, carrying the Orion spacecraft and its crew.",
               "options": [
-                {"text": "SLS (Space Launch System)", "is_correct": true},
-                {"text": "Saturn V", "is_correct": false},
-                {"text": "Space Shuttle", "is_correct": false},
-                {"text": "Falcon Heavy", "is_correct": false}
+                {
+                  "text": "SLS (Space Launch System)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Saturn V",
+                  "is_correct": false
+                },
+                {
+                  "text": "Space Shuttle",
+                  "is_correct": false
+                },
+                {
+                  "text": "Falcon Heavy",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about how momentum is calculated, and which combinations of mass and velocity can produce an equivalent momentum change.",
               "explanation_text": "Since momentum equals mass multiplied by velocity, a small mass expelled at very high velocity can transfer the same total momentum change as a larger mass at lower velocity - which is exactly why rocket engineers care intensely about exhaust velocity, not just the total quantity of propellant.",
               "options": [
-                {"text": "They can produce an equivalent reaction force if the total momentum transferred is the same", "is_correct": true},
-                {"text": "Exhaust velocity has no effect on the reaction force produced", "is_correct": false},
-                {"text": "Only the total mass of exhaust matters, never its velocity", "is_correct": false},
-                {"text": "Low-velocity exhaust always produces a greater reaction force", "is_correct": false}
+                {
+                  "text": "They can produce an equivalent reaction force if the total momentum transferred is the same",
+                  "is_correct": true
+                },
+                {
+                  "text": "Exhaust velocity has no effect on the reaction force produced",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the total mass of exhaust matters, never its velocity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Low-velocity exhaust always produces a greater reaction force",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about what the rocket is actually pushing against, according to Newton's Third Law.",
               "explanation_text": "Yes - the rocket pushes against its own expelled exhaust gas, not against any external medium. This action-reaction pair requires nothing external at all, which is exactly why rockets work in the vacuum of space.",
               "options": [
-                {"text": "Yes - it pushes against its own expelled exhaust gas", "is_correct": true},
-                {"text": "No - there is nothing external to push against, so it cannot move", "is_correct": false},
-                {"text": "Only if there happens to be a nearby planet's gravity to assist it", "is_correct": false},
-                {"text": "Only if the rocket is still within Earth's atmosphere", "is_correct": false}
+                {
+                  "text": "Yes - it pushes against its own expelled exhaust gas",
+                  "is_correct": true
+                },
+                {
+                  "text": "No - there is nothing external to push against, so it cannot move",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only if there happens to be a nearby planet's gravity to assist it",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only if the rocket is still within Earth's atmosphere",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about how fast the propellant is being expelled, not just how much of it there is.",
               "explanation_text": "Exhaust velocity - how fast the propellant is expelled - most directly determines a rocket engine's efficiency. A higher exhaust velocity means each unit of propellant mass contributes more momentum change (and therefore more thrust) than the same mass expelled slowly, which is why engineers work hard to maximize it.",
               "options": [
-                {"text": "Exhaust velocity", "is_correct": true},
-                {"text": "The rocket's total height", "is_correct": false},
-                {"text": "The color of the exhaust plume", "is_correct": false},
-                {"text": "The number of astronauts on board", "is_correct": false}
+                {
+                  "text": "Exhaust velocity",
+                  "is_correct": true
+                },
+                {
+                  "text": "The rocket's total height",
+                  "is_correct": false
+                },
+                {
+                  "text": "The color of the exhaust plume",
+                  "is_correct": false
+                },
+                {
+                  "text": "The number of astronauts on board",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what the rocket must overcome just to leave the ground in the first place.",
               "explanation_text": "At liftoff, the rocket's engines must generate enough thrust to overcome the combined weight (from gravity) of the entire fully-fueled rocket, spacecraft, and crew - an enormous mass that requires an correspondingly enormous force to accelerate upward.",
               "options": [
-                {"text": "It must overcome the weight of the entire fully-fueled rocket and spacecraft", "is_correct": true},
-                {"text": "Space itself provides significant resistance that must be overcome", "is_correct": false},
-                {"text": "Thrust requirements are unrelated to the rocket's total mass", "is_correct": false},
-                {"text": "This amount of thrust is purely a safety margin with no functional necessity", "is_correct": false}
+                {
+                  "text": "It must overcome the weight of the entire fully-fueled rocket and spacecraft",
+                  "is_correct": true
+                },
+                {
+                  "text": "Space itself provides significant resistance that must be overcome",
+                  "is_correct": false
+                },
+                {
+                  "text": "Thrust requirements are unrelated to the rocket's total mass",
+                  "is_correct": false
+                },
+                {
+                  "text": "This amount of thrust is purely a safety margin with no functional necessity",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about the relationship between force, mass, and acceleration as fuel is consumed.",
               "explanation_text": "As the rocket burns fuel, its total mass decreases while thrust remains roughly constant. Since acceleration equals force divided by mass (F = ma, so a = F/m), a decreasing mass with constant force produces increasing acceleration over the course of the burn.",
               "options": [
-                {"text": "Its mass decreases while thrust stays roughly constant, increasing acceleration (a = F/m)", "is_correct": true},
-                {"text": "The rocket's engines automatically produce more thrust over time", "is_correct": false},
-                {"text": "Gravity's effect on the rocket increases the higher it travels", "is_correct": false},
-                {"text": "Acceleration actually stays exactly constant throughout every rocket burn", "is_correct": false}
+                {
+                  "text": "Its mass decreases while thrust stays roughly constant, increasing acceleration (a = F/m)",
+                  "is_correct": true
+                },
+                {
+                  "text": "The rocket's engines automatically produce more thrust over time",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gravity's effect on the rocket increases the higher it travels",
+                  "is_correct": false
+                },
+                {
+                  "text": "Acceleration actually stays exactly constant throughout every rocket burn",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about both exhaust velocity and minimizing unnecessary mass throughout the flight.",
               "explanation_text": "Maximizing exhaust velocity (to get more momentum transfer per unit of fuel mass) combined with shedding spent stages as early as possible (to avoid accelerating unnecessary dead weight) together maximize the rocket's achievable final velocity for a given total fuel supply.",
               "options": [
-                {"text": "Maximize exhaust velocity and shed spent stages as early as possible", "is_correct": true},
-                {"text": "Keep all stages attached for the entire flight, regardless of fuel status", "is_correct": false},
-                {"text": "Minimize exhaust velocity to conserve fuel mass", "is_correct": false},
-                {"text": "Exhaust velocity and staging have no meaningful effect on final velocity", "is_correct": false}
+                {
+                  "text": "Maximize exhaust velocity and shed spent stages as early as possible",
+                  "is_correct": true
+                },
+                {
+                  "text": "Keep all stages attached for the entire flight, regardless of fuel status",
+                  "is_correct": false
+                },
+                {
+                  "text": "Minimize exhaust velocity to conserve fuel mass",
+                  "is_correct": false
+                },
+                {
+                  "text": "Exhaust velocity and staging have no meaningful effect on final velocity",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Focus on what specific pair of objects the action and reaction forces actually act between.",
               "explanation_text": "The rocket needs nothing external at all - it pushes against its own expelled exhaust gas (the action), and by Newton's Third Law, the exhaust gas pushes back on the rocket with an equal and opposite force (the reaction). This action-reaction pair exists entirely between the rocket and its own exhaust, requiring no air, ground, or any other external medium.",
               "options": [
-                {"text": "It pushes against its own exhaust gas; the exhaust pushes back with equal, opposite force", "is_correct": true},
-                {"text": "It is actually pushing against the faint gravitational pull of distant stars", "is_correct": false},
-                {"text": "Newton's Third Law does not apply in the vacuum of space", "is_correct": false},
-                {"text": "The rocket cannot accelerate at all without something external to push against", "is_correct": false}
+                {
+                  "text": "It pushes against its own exhaust gas; the exhaust pushes back with equal, opposite force",
+                  "is_correct": true
+                },
+                {
+                  "text": "It is actually pushing against the faint gravitational pull of distant stars",
+                  "is_correct": false
+                },
+                {
+                  "text": "Newton's Third Law does not apply in the vacuum of space",
+                  "is_correct": false
+                },
+                {
+                  "text": "The rocket cannot accelerate at all without something external to push against",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

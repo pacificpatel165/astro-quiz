@@ -46,10 +46,26 @@
           "space_mission_url": "https://www.nasa.gov/mission/artemis-ii/",
           "mission_fun_fact": "Sputnik 1, the object that started the entire Space Race in 1957, was small enough to hold in your arms - about 58 cm across - yet its simple radio beep was enough to convince the world that space travel had genuinely begun.",
           "references": [
-            {"title": "NASA - Artemis II Mission", "url": "https://www.nasa.gov/mission/artemis-ii/", "category": "External"},
-            {"title": "NASA History - Sputnik and The Dawn of the Space Age", "url": "https://www.nasa.gov/history/", "category": "External"},
-            {"title": "Timeline of Space Exploration - Wikipedia", "url": "https://en.wikipedia.org/wiki/Timeline_of_space_exploration", "category": "External"},
-            {"title": "Apollo 11 - Wikipedia", "url": "https://en.wikipedia.org/wiki/Apollo_11", "category": "External"}
+            {
+              "title": "NASA - Artemis II Mission",
+              "url": "https://www.nasa.gov/mission/artemis-ii/",
+              "category": "External"
+            },
+            {
+              "title": "NASA History - Sputnik and The Dawn of the Space Age",
+              "url": "https://www.nasa.gov/history/",
+              "category": "External"
+            },
+            {
+              "title": "Timeline of Space Exploration - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Timeline_of_space_exploration",
+              "category": "External"
+            },
+            {
+              "title": "Apollo 11 - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Apollo_11",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Apollo 11 landed humans on the Moon in 1969, just 12 years after Sputnik 1's launch - yet Artemis II, in April 2026, was only a lunar flyby, not a landing, despite over 50 years of additional technological progress since Apollo. Why would the more modern mission be deliberately more cautious than the much earlier one?",
           "challenge_answer_text": "Because Artemis is a staged, methodical program designed to validate each new piece of hardware (SLS, Orion) individually and safely before attempting a landing, rather than racing toward a single dramatic goal, which was closer to the Apollo program's Cold War-driven urgency.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about what this object proved was possible for the very first time.",
               "explanation_text": "Sputnik 1 was the first artificial satellite ever launched, proving that humans could successfully put an object into orbit around Earth - a landmark first achievement that started the Space Race.",
               "options": [
-                {"text": "The first artificial satellite ever launched", "is_correct": true},
-                {"text": "The first crewed spacecraft", "is_correct": false},
-                {"text": "The first spacecraft to land on the Moon", "is_correct": false},
-                {"text": "The first space station", "is_correct": false}
+                {
+                  "text": "The first artificial satellite ever launched",
+                  "is_correct": true
+                },
+                {
+                  "text": "The first crewed spacecraft",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first spacecraft to land on the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first space station",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about what specific human milestone this flight represented.",
               "explanation_text": "Yuri Gagarin became the first human in space, completing one orbit of Earth in 108 minutes on April 12, 1961 - a landmark achievement in human spaceflight.",
               "options": [
-                {"text": "Becoming the first human in space", "is_correct": true},
-                {"text": "Being the first human to land on the Moon", "is_correct": false},
-                {"text": "Launching the first artificial satellite", "is_correct": false},
-                {"text": "Completing the first spacewalk", "is_correct": false}
+                {
+                  "text": "Becoming the first human in space",
+                  "is_correct": true
+                },
+                {
+                  "text": "Being the first human to land on the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "Launching the first artificial satellite",
+                  "is_correct": false
+                },
+                {
+                  "text": "Completing the first spacewalk",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Recall the specific historic first accomplished by this particular mission.",
               "explanation_text": "Apollo 11 achieved the first crewed landing on the Moon, with astronauts Neil Armstrong and Buzz Aldrin becoming the first humans to set foot on another celestial body.",
               "options": [
-                {"text": "The first crewed landing on the Moon", "is_correct": true},
-                {"text": "The first satellite launched into orbit", "is_correct": false},
-                {"text": "The first continuously crewed space station", "is_correct": false},
-                {"text": "The first uncrewed mission to Mars", "is_correct": false}
+                {
+                  "text": "The first crewed landing on the Moon",
+                  "is_correct": true
+                },
+                {
+                  "text": "The first satellite launched into orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first continuously crewed space station",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first uncrewed mission to Mars",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about the kind of missions that characterized the Space Shuttle era and the International Space Station.",
               "explanation_text": "Human spaceflight shifted toward long-duration missions in low Earth orbit - the Space Shuttle program and the International Space Station - representing sustained presence in space rather than single dramatic destinations.",
               "options": [
-                {"text": "Long-duration missions in low Earth orbit, like the Space Shuttle and ISS", "is_correct": true},
-                {"text": "Continuous, uninterrupted crewed missions to Mars", "is_correct": false},
-                {"text": "No human spaceflight activity occurred at all during this period", "is_correct": false},
-                {"text": "Repeated additional crewed landings on the Moon", "is_correct": false}
+                {
+                  "text": "Long-duration missions in low Earth orbit, like the Space Shuttle and ISS",
+                  "is_correct": true
+                },
+                {
+                  "text": "Continuous, uninterrupted crewed missions to Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "No human spaceflight activity occurred at all during this period",
+                  "is_correct": false
+                },
+                {
+                  "text": "Repeated additional crewed landings on the Moon",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Recall the specific year this milestone began.",
               "explanation_text": "The ISS has been continuously crewed since November 2000, representing one of humanity's longest-running achievements in sustained space presence.",
               "options": [
-                {"text": "November 2000", "is_correct": true},
-                {"text": "1969, immediately after Apollo 11", "is_correct": false},
-                {"text": "1957, immediately after Sputnik 1", "is_correct": false},
-                {"text": "It has never actually been continuously crewed", "is_correct": false}
+                {
+                  "text": "November 2000",
+                  "is_correct": true
+                },
+                {
+                  "text": "1969, immediately after Apollo 11",
+                  "is_correct": false
+                },
+                {
+                  "text": "1957, immediately after Sputnik 1",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has never actually been continuously crewed",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Recall the specific historic milestone this particular mission represented.",
               "explanation_text": "Artemis II was the first crewed mission beyond low Earth orbit since Apollo - a lunar flyby, carrying four astronauts around the Moon and back, without landing.",
               "options": [
-                {"text": "The first crewed mission beyond low Earth orbit since Apollo", "is_correct": true},
-                {"text": "The first crewed landing on Mars", "is_correct": false},
-                {"text": "The very first satellite ever launched into orbit", "is_correct": false},
-                {"text": "The first spacewalk in human history", "is_correct": false}
+                {
+                  "text": "The first crewed mission beyond low Earth orbit since Apollo",
+                  "is_correct": true
+                },
+                {
+                  "text": "The first crewed landing on Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "The very first satellite ever launched into orbit",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first spacewalk in human history",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about the specific difference between a flyby mission and a landing mission.",
               "explanation_text": "Artemis II was deliberately designed as a flyby mission around the Moon, not a landing - validating the SLS rocket and Orion spacecraft before Artemis III attempts an actual lunar landing.",
               "options": [
-                {"text": "An actual landing on the lunar surface", "is_correct": true},
-                {"text": "Any astronauts on board at all", "is_correct": false},
-                {"text": "Travel toward the Moon of any kind", "is_correct": false},
-                {"text": "Use of the SLS rocket system", "is_correct": false}
+                {
+                  "text": "An actual landing on the lunar surface",
+                  "is_correct": true
+                },
+                {
+                  "text": "Any astronauts on board at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Travel toward the Moon of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "Use of the SLS rocket system",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about the different priorities and pace driving the Apollo era versus the modern Artemis program.",
               "explanation_text": "Artemis follows a staged, methodical approach, validating each new piece of hardware (SLS, Orion) individually and safely before attempting a landing - a different philosophy from Apollo's Cold War-driven urgency, which accepted higher risk to achieve a landing quickly.",
               "options": [
-                {"text": "Artemis follows a staged approach, validating hardware safely before attempting a landing", "is_correct": true},
-                {"text": "NASA currently lacks the technological capability to land on the Moon at all", "is_correct": false},
-                {"text": "There was no meaningful difference in approach between the two missions", "is_correct": false},
-                {"text": "Landing on the Moon is now considered scientifically unnecessary", "is_correct": false}
+                {
+                  "text": "Artemis follows a staged approach, validating hardware safely before attempting a landing",
+                  "is_correct": true
+                },
+                {
+                  "text": "NASA currently lacks the technological capability to land on the Moon at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "There was no meaningful difference in approach between the two missions",
+                  "is_correct": false
+                },
+                {
+                  "text": "Landing on the Moon is now considered scientifically unnecessary",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about the pace of technological progress from the very first satellite to a crewed lunar landing.",
               "explanation_text": "This gap demonstrates the remarkably rapid pace of progress during the early Space Race - advancing from the first basic satellite to a crewed lunar landing in just about 12 years, driven substantially by intense Cold War competition.",
               "options": [
-                {"text": "The remarkably rapid pace of progress during the early Space Race", "is_correct": true},
-                {"text": "That space technology actually advanced very slowly during this period", "is_correct": false},
-                {"text": "That Sputnik 1 and Apollo 11 were part of the exact same single mission", "is_correct": false},
-                {"text": "That no meaningful progress occurred between these two events", "is_correct": false}
+                {
+                  "text": "The remarkably rapid pace of progress during the early Space Race",
+                  "is_correct": true
+                },
+                {
+                  "text": "That space technology actually advanced very slowly during this period",
+                  "is_correct": false
+                },
+                {
+                  "text": "That Sputnik 1 and Apollo 11 were part of the exact same single mission",
+                  "is_correct": false
+                },
+                {
+                  "text": "That no meaningful progress occurred between these two events",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think through the sequence: satellite, first human in space, Moon landing, continuous space station.",
               "explanation_text": "The correct chronological order is: Sputnik 1 (1957), Yuri Gagarin's flight (1961), Apollo 11's Moon landing (1969), and the ISS becoming continuously crewed (2000).",
               "options": [
-                {"text": "Sputnik 1 -> Gagarin's flight -> Apollo 11 -> ISS continuously crewed", "is_correct": true},
-                {"text": "Apollo 11 -> Sputnik 1 -> ISS continuously crewed -> Gagarin's flight", "is_correct": false},
-                {"text": "ISS continuously crewed -> Apollo 11 -> Gagarin's flight -> Sputnik 1", "is_correct": false},
-                {"text": "All four milestones occurred in the exact same year", "is_correct": false}
+                {
+                  "text": "Sputnik 1 -> Gagarin's flight -> Apollo 11 -> ISS continuously crewed",
+                  "is_correct": true
+                },
+                {
+                  "text": "Apollo 11 -> Sputnik 1 -> ISS continuously crewed -> Gagarin's flight",
+                  "is_correct": false
+                },
+                {
+                  "text": "ISS continuously crewed -> Apollo 11 -> Gagarin's flight -> Sputnik 1",
+                  "is_correct": false
+                },
+                {
+                  "text": "All four milestones occurred in the exact same year",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about the difference between a reusable vehicle for repeated missions versus a one-time-use spacecraft for a single dramatic destination.",
               "explanation_text": "The Space Shuttle represented a shift toward reusable spacecraft capable of repeated missions to low Earth orbit, rather than the single-use spacecraft built for one specific, dramatic destination like the Moon during the Apollo era.",
               "options": [
-                {"text": "A shift toward reusable spacecraft for repeated missions to low Earth orbit", "is_correct": true},
-                {"text": "A continuation of crewed landings on the Moon", "is_correct": false},
-                {"text": "The very first human spaceflight program of any kind", "is_correct": false},
-                {"text": "An exclusively uncrewed robotic exploration program", "is_correct": false}
+                {
+                  "text": "A shift toward reusable spacecraft for repeated missions to low Earth orbit",
+                  "is_correct": true
+                },
+                {
+                  "text": "A continuation of crewed landings on the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "The very first human spaceflight program of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "An exclusively uncrewed robotic exploration program",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what this simple object proved was now technologically possible, rather than what scientific data it actually returned.",
               "explanation_text": "Its significance came not from its scientific instruments (it had essentially none) but from what it proved was now technologically achievable - successfully placing an object into orbit demonstrated a capability with major geopolitical and technological implications, well beyond the modest object itself.",
               "options": [
-                {"text": "It proved orbital spaceflight was now technologically achievable, regardless of its simple design", "is_correct": true},
-                {"text": "It contained extremely advanced scientific instruments that revolutionized astronomy", "is_correct": false},
-                {"text": "It carried the first human passenger into space", "is_correct": false},
-                {"text": "It had no real significance at all at the time", "is_correct": false}
+                {
+                  "text": "It proved orbital spaceflight was now technologically achievable, regardless of its simple design",
+                  "is_correct": true
+                },
+                {
+                  "text": "It contained extremely advanced scientific instruments that revolutionized astronomy",
+                  "is_correct": false
+                },
+                {
+                  "text": "It carried the first human passenger into space",
+                  "is_correct": false
+                },
+                {
+                  "text": "It had no real significance at all at the time",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about the shift from a fast-paced race to a single destination, through sustained orbital presence, to a renewed, more measured push toward deep space.",
               "explanation_text": "The overall pattern moves from a rapid Cold War-driven race to a single dramatic destination (the Moon), through several decades focused on sustained presence in low Earth orbit (Space Shuttle, ISS), and finally to a renewed, more methodical and staged effort to return to deep space exploration (Artemis).",
               "options": [
-                {"text": "A rapid race to the Moon, followed by sustained orbital presence, then a renewed, staged push into deep space", "is_correct": true},
-                {"text": "Continuous, uninterrupted progress toward Mars with no shifts in focus at all", "is_correct": false},
-                {"text": "A steady decline in space exploration activity from 1957 to the present", "is_correct": false},
-                {"text": "No meaningful pattern exists across this history at all", "is_correct": false}
+                {
+                  "text": "A rapid race to the Moon, followed by sustained orbital presence, then a renewed, staged push into deep space",
+                  "is_correct": true
+                },
+                {
+                  "text": "Continuous, uninterrupted progress toward Mars with no shifts in focus at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "A steady decline in space exploration activity from 1957 to the present",
+                  "is_correct": false
+                },
+                {
+                  "text": "No meaningful pattern exists across this history at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about what critical human need a robotic spacecraft does not require.",
               "explanation_text": "Robotic missions don't need to keep any crew alive, meaning no life support systems, no return trip requirement in many cases, and generally lower risk to human life - allowing them to travel farther, operate longer, and take on more extreme risks than crewed missions typically can.",
               "options": [
-                {"text": "They don't require life support systems or a safe return for a crew", "is_correct": true},
-                {"text": "They are always significantly faster than any crewed mission", "is_correct": false},
-                {"text": "They require no funding or engineering effort whatsoever", "is_correct": false},
-                {"text": "They can never fail or experience any technical problems", "is_correct": false}
+                {
+                  "text": "They don't require life support systems or a safe return for a crew",
+                  "is_correct": true
+                },
+                {
+                  "text": "They are always significantly faster than any crewed mission",
+                  "is_correct": false
+                },
+                {
+                  "text": "They require no funding or engineering effort whatsoever",
+                  "is_correct": false
+                },
+                {
+                  "text": "They can never fail or experience any technical problems",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about the different priorities driving each program, rather than differences in available technology.",
               "explanation_text": "Apollo's rapid pace was driven substantially by Cold War competition, creating pressure to reach the Moon quickly and accepting a level of risk reflecting that era's priorities. Artemis follows a different philosophy, deliberately validating each new system (SLS, Orion) individually and safely after a 50-year gap in deep-space human spaceflight, before attempting an actual landing on Artemis III - a genuine difference in program philosophy and risk tolerance, not a lack of technological capability.",
               "options": [
-                {"text": "Artemis deliberately validates each new system safely and methodically, reflecting different priorities than Apollo's Cold War urgency", "is_correct": true},
-                {"text": "Modern space technology is actually far less capable than 1960s Apollo-era technology", "is_correct": false},
-                {"text": "NASA has permanently abandoned any plans to land humans on the Moon again", "is_correct": false},
-                {"text": "There is no meaningful difference between the two missions' approaches", "is_correct": false}
+                {
+                  "text": "Artemis deliberately validates each new system safely and methodically, reflecting different priorities than Apollo's Cold War urgency",
+                  "is_correct": true
+                },
+                {
+                  "text": "Modern space technology is actually far less capable than 1960s Apollo-era technology",
+                  "is_correct": false
+                },
+                {
+                  "text": "NASA has permanently abandoned any plans to land humans on the Moon again",
+                  "is_correct": false
+                },
+                {
+                  "text": "There is no meaningful difference between the two missions' approaches",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

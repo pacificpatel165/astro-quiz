@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
           "mission_fun_fact": "The rare planetary alignment that made Voyager's multi-planet gravity-assist tour possible only happens once every 175 years - the next opportunity for a similar tour won't arrive again for well over a century.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Mathematics - Vector Algebra, Three Dimensional Geometry)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Basics of Spaceflight: A Gravity Assist Primer", "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/", "category": "External"},
-            {"title": "NASA - Planetary Voyage (Voyager Mission)", "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/", "category": "External"},
-            {"title": "Euclidean Vector - Wikipedia", "url": "https://en.wikipedia.org/wiki/Euclidean_vector", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Mathematics - Vector Algebra, Three Dimensional Geometry)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Basics of Spaceflight: A Gravity Assist Primer",
+              "url": "https://science.nasa.gov/learn/basics-of-space-flight/primer/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Planetary Voyage (Voyager Mission)",
+              "url": "https://science.nasa.gov/mission/voyager/planetary-voyage/",
+              "category": "External"
+            },
+            {
+              "title": "Euclidean Vector - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Euclidean_vector",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "During a gravity-assist flyby, a spacecraft's speed relative to the planet itself barely changes at all - yet the spacecraft ends up genuinely faster relative to the Sun afterward. Without doing any calculation, explain how both of these facts can be true at once.",
           "challenge_answer_text": "The spacecraft's speed relative to the planet stays nearly the same, but its speed relative to the Sun increases because the planet's own large velocity vector (as it orbits the Sun) gets added onto the spacecraft's velocity.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about what velocity tells you that speed alone does not.",
               "explanation_text": "A vector quantity has both magnitude and direction, unlike a scalar, which has magnitude only. Velocity (a vector) tells you both how fast and which way; speed (a scalar) tells you only how fast.",
               "options": [
-                {"text": "Both magnitude and direction", "is_correct": true},
-                {"text": "Only magnitude, no direction", "is_correct": false},
-                {"text": "Only direction, no magnitude", "is_correct": false},
-                {"text": "Neither magnitude nor direction", "is_correct": false}
+                {
+                  "text": "Both magnitude and direction",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only magnitude, no direction",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only direction, no magnitude",
+                  "is_correct": false
+                },
+                {
+                  "text": "Neither magnitude nor direction",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "This quantity only tells you a number, with no sense of direction attached.",
               "explanation_text": "Speed is a scalar - it's just a number (like 30,000 km/h) with no associated direction. Velocity, displacement, and force are all vectors.",
               "options": [
-                {"text": "Speed", "is_correct": true},
-                {"text": "Velocity", "is_correct": false},
-                {"text": "Displacement", "is_correct": false},
-                {"text": "Force", "is_correct": false}
+                {
+                  "text": "Speed",
+                  "is_correct": true
+                },
+                {
+                  "text": "Velocity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Displacement",
+                  "is_correct": false
+                },
+                {
+                  "text": "Force",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about how the vectors are positioned relative to each other before finding the resultant.",
               "explanation_text": "The triangle law places the two vectors head-to-tail; the resultant vector is drawn from the starting point of the first vector to the ending point of the second.",
               "options": [
-                {"text": "Placing them head-to-tail and drawing the resultant from start to end", "is_correct": true},
-                {"text": "Multiplying their magnitudes together", "is_correct": false},
-                {"text": "Always placing them at a fixed 90-degree angle", "is_correct": false},
-                {"text": "Simply ignoring their directions entirely", "is_correct": false}
+                {
+                  "text": "Placing them head-to-tail and drawing the resultant from start to end",
+                  "is_correct": true
+                },
+                {
+                  "text": "Multiplying their magnitudes together",
+                  "is_correct": false
+                },
+                {
+                  "text": "Always placing them at a fixed 90-degree angle",
+                  "is_correct": false
+                },
+                {
+                  "text": "Simply ignoring their directions entirely",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about what a spacecraft gains, and what resource it saves by using this technique.",
               "explanation_text": "A gravity assist boosts a spacecraft's speed (or alters its trajectory) by using a planet's gravity and its own orbital velocity - without expending any spacecraft fuel.",
               "options": [
-                {"text": "Boost a spacecraft's speed without using fuel", "is_correct": true},
-                {"text": "Permanently trap the spacecraft in orbit around that planet", "is_correct": false},
-                {"text": "Refuel the spacecraft using the planet's atmosphere", "is_correct": false},
-                {"text": "Slow the spacecraft down to a complete stop", "is_correct": false}
+                {
+                  "text": "Boost a spacecraft's speed without using fuel",
+                  "is_correct": true
+                },
+                {
+                  "text": "Permanently trap the spacecraft in orbit around that planet",
+                  "is_correct": false
+                },
+                {
+                  "text": "Refuel the spacecraft using the planet's atmosphere",
+                  "is_correct": false
+                },
+                {
+                  "text": "Slow the spacecraft down to a complete stop",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Distinguish carefully between what changes and what stays the same, in the planet's own reference frame.",
               "explanation_text": "Relative to the planet, the spacecraft's speed (magnitude of velocity) is nearly unchanged after the flyby - only its direction changes significantly. The real, lasting speed gain only becomes apparent once you switch to the Sun's reference frame.",
               "options": [
-                {"text": "Stays nearly the same; only its direction changes", "is_correct": true},
-                {"text": "Increases permanently and dramatically", "is_correct": false},
-                {"text": "Drops to zero", "is_correct": false},
-                {"text": "Becomes negative", "is_correct": false}
+                {
+                  "text": "Stays nearly the same; only its direction changes",
+                  "is_correct": true
+                },
+                {
+                  "text": "Increases permanently and dramatically",
+                  "is_correct": false
+                },
+                {
+                  "text": "Drops to zero",
+                  "is_correct": false
+                },
+                {
+                  "text": "Becomes negative",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about which large vector gets added onto the spacecraft's velocity during the flyby.",
               "explanation_text": "The real speed boost comes from vector-adding the planet's own large orbital velocity (around the Sun) onto the spacecraft's velocity - this is the step that produces a genuinely larger resultant vector relative to the Sun.",
               "options": [
-                {"text": "Adding the planet's own orbital velocity vector onto the spacecraft's velocity", "is_correct": true},
-                {"text": "The spacecraft's engines firing during the flyby", "is_correct": false},
-                {"text": "Solar radiation pressure alone", "is_correct": false},
-                {"text": "Friction with the planet's atmosphere", "is_correct": false}
+                {
+                  "text": "Adding the planet's own orbital velocity vector onto the spacecraft's velocity",
+                  "is_correct": true
+                },
+                {
+                  "text": "The spacecraft's engines firing during the flyby",
+                  "is_correct": false
+                },
+                {
+                  "text": "Solar radiation pressure alone",
+                  "is_correct": false
+                },
+                {
+                  "text": "Friction with the planet's atmosphere",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Recall the order of the outer planets it needed to pass to complete its 'Grand Tour'.",
               "explanation_text": "Voyager 2 used successive gravity assists at Jupiter, Saturn, and Uranus to build up enough speed to reach Neptune - reducing the total travel time from roughly 30 years to about 12.",
               "options": [
-                {"text": "Jupiter, then Saturn, then Uranus", "is_correct": true},
-                {"text": "Only Mars", "is_correct": false},
-                {"text": "Mercury, then Venus", "is_correct": false},
-                {"text": "It used no gravity assists at all", "is_correct": false}
+                {
+                  "text": "Jupiter, then Saturn, then Uranus",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mercury, then Venus",
+                  "is_correct": false
+                },
+                {
+                  "text": "It used no gravity assists at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about what happens when they're placed head-to-tail.",
               "explanation_text": "Two equal-magnitude vectors pointing in exactly opposite directions cancel each other out completely - their resultant vector has a magnitude of zero.",
               "options": [
-                {"text": "Zero", "is_correct": true},
-                {"text": "Double the magnitude of either vector", "is_correct": false},
-                {"text": "Equal to just one of the original vectors, unchanged", "is_correct": false},
-                {"text": "Impossible to determine", "is_correct": false}
+                {
+                  "text": "Zero",
+                  "is_correct": true
+                },
+                {
+                  "text": "Double the magnitude of either vector",
+                  "is_correct": false
+                },
+                {
+                  "text": "Equal to just one of the original vectors, unchanged",
+                  "is_correct": false
+                },
+                {
+                  "text": "Impossible to determine",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "This is the simplest possible case of vector addition.",
               "explanation_text": "When two vectors point in the same direction, their magnitudes simply add together - the resultant's magnitude is the sum of the two original magnitudes.",
               "options": [
-                {"text": "The sum of their two magnitudes", "is_correct": true},
-                {"text": "The difference of their two magnitudes", "is_correct": false},
-                {"text": "Always zero", "is_correct": false},
-                {"text": "The product of their two magnitudes", "is_correct": false}
+                {
+                  "text": "The sum of their two magnitudes",
+                  "is_correct": true
+                },
+                {
+                  "text": "The difference of their two magnitudes",
+                  "is_correct": false
+                },
+                {
+                  "text": "Always zero",
+                  "is_correct": false
+                },
+                {
+                  "text": "The product of their two magnitudes",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about the actual physical space a spacecraft travels through.",
               "explanation_text": "Spacecraft trajectories exist in genuine three-dimensional space, not on a flat plane - so accurately describing position, velocity, and course corrections requires three components, matching the '3D Geometry' math from the syllabus.",
               "options": [
-                {"text": "Spacecraft trajectories exist in real three-dimensional space", "is_correct": true},
-                {"text": "Two-dimensional math is mathematically impossible to use", "is_correct": false},
-                {"text": "NASA prefers 3D calculations purely by convention", "is_correct": false},
-                {"text": "It is not actually necessary; 2D is always sufficient", "is_correct": false}
+                {
+                  "text": "Spacecraft trajectories exist in real three-dimensional space",
+                  "is_correct": true
+                },
+                {
+                  "text": "Two-dimensional math is mathematically impossible to use",
+                  "is_correct": false
+                },
+                {
+                  "text": "NASA prefers 3D calculations purely by convention",
+                  "is_correct": false
+                },
+                {
+                  "text": "It is not actually necessary; 2D is always sufficient",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about what 'delta' commonly represents in mathematics, combined with 'v' for velocity.",
               "explanation_text": "'Delta' conventionally represents a change in a quantity, so a 'delta-v vector' represents the change in a spacecraft's velocity vector - typically the result of a planned engine burn or course correction.",
               "options": [
-                {"text": "The change in a spacecraft's velocity vector, from a burn or maneuver", "is_correct": true},
-                {"text": "The spacecraft's total distance traveled", "is_correct": false},
-                {"text": "The exact color of the spacecraft's hull", "is_correct": false},
-                {"text": "A fixed constant that never changes throughout a mission", "is_correct": false}
+                {
+                  "text": "The change in a spacecraft's velocity vector, from a burn or maneuver",
+                  "is_correct": true
+                },
+                {
+                  "text": "The spacecraft's total distance traveled",
+                  "is_correct": false
+                },
+                {
+                  "text": "The exact color of the spacecraft's hull",
+                  "is_correct": false
+                },
+                {
+                  "text": "A fixed constant that never changes throughout a mission",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about whether the added vector always has to point in a speed-boosting direction.",
               "explanation_text": "Gravity assists can be used to either speed up or slow down a spacecraft, depending on the geometry of the flyby - if the moon or planet's velocity vector effectively subtracts from, rather than adds to, the spacecraft's velocity, the maneuver reduces speed instead of boosting it.",
               "options": [
-                {"text": "Gravity assists can decrease speed just as easily as increase it, depending on flyby geometry", "is_correct": true},
-                {"text": "Gravity assists can only ever increase a spacecraft's speed", "is_correct": false},
-                {"text": "This particular claim about Galileo must be incorrect", "is_correct": false},
-                {"text": "Moons cannot be used for gravity assists, only full-sized planets", "is_correct": false}
+                {
+                  "text": "Gravity assists can decrease speed just as easily as increase it, depending on flyby geometry",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gravity assists can only ever increase a spacecraft's speed",
+                  "is_correct": false
+                },
+                {
+                  "text": "This particular claim about Galileo must be incorrect",
+                  "is_correct": false
+                },
+                {
+                  "text": "Moons cannot be used for gravity assists, only full-sized planets",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about what gravity is actually doing to the spacecraft's path during the encounter, in the planet's own frame.",
               "explanation_text": "In the planet's own reference frame, gravity acts purely to bend the spacecraft's path (changing direction), while energy conservation in that frame keeps the spacecraft's speed relative to the planet essentially the same before and after the encounter - exactly like a ball rolling into a valley and back out, ending at nearly the same speed it started with, just moving a different way.",
               "options": [
-                {"text": "In the planet's frame, gravity bends the path (direction) while energy conservation keeps the relative speed nearly the same", "is_correct": true},
-                {"text": "The spacecraft's engines are firing constantly throughout the encounter", "is_correct": false},
-                {"text": "This is a measurement error, and one of the two facts must be false", "is_correct": false},
-                {"text": "Direction and magnitude can never both be described by a single vector", "is_correct": false}
+                {
+                  "text": "In the planet's frame, gravity bends the path (direction) while energy conservation keeps the relative speed nearly the same",
+                  "is_correct": true
+                },
+                {
+                  "text": "The spacecraft's engines are firing constantly throughout the encounter",
+                  "is_correct": false
+                },
+                {
+                  "text": "This is a measurement error, and one of the two facts must be false",
+                  "is_correct": false
+                },
+                {
+                  "text": "Direction and magnitude can never both be described by a single vector",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about what a spacecraft needs to determine about its own physical position in space.",
               "explanation_text": "Cross products are used in determining a spacecraft's orientation (attitude) in 3D space - for example, finding a vector perpendicular to two known reference directions, which is essential for pointing instruments, solar panels, or antennas correctly.",
               "options": [
-                {"text": "Determining a spacecraft's orientation (attitude) in 3D space", "is_correct": true},
-                {"text": "Measuring the spacecraft's total fuel remaining", "is_correct": false},
-                {"text": "Calculating the spacecraft's exact launch date", "is_correct": false},
-                {"text": "Determining the color of a planet's surface", "is_correct": false}
+                {
+                  "text": "Determining a spacecraft's orientation (attitude) in 3D space",
+                  "is_correct": true
+                },
+                {
+                  "text": "Measuring the spacecraft's total fuel remaining",
+                  "is_correct": false
+                },
+                {
+                  "text": "Calculating the spacecraft's exact launch date",
+                  "is_correct": false
+                },
+                {
+                  "text": "Determining the color of a planet's surface",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Recall the two different reference frames involved, and which vector only appears in one of them.",
               "explanation_text": "These are two different reference frames. Relative to the planet, only the spacecraft's direction changes meaningfully. But the planet's own large velocity vector (around the Sun) gets added onto the spacecraft's velocity, producing a genuinely larger resultant vector relative to the Sun - explaining the real, lasting speed gain in that frame.",
               "options": [
-                {"text": "The planet's own orbital velocity vector gets added onto the spacecraft's velocity, boosting it relative to the Sun", "is_correct": true},
-                {"text": "The spacecraft secretly uses fuel during the flyby", "is_correct": false},
-                {"text": "One of the two observations must simply be incorrect", "is_correct": false},
-                {"text": "Speed relative to the Sun and relative to the planet are always identical", "is_correct": false}
+                {
+                  "text": "The planet's own orbital velocity vector gets added onto the spacecraft's velocity, boosting it relative to the Sun",
+                  "is_correct": true
+                },
+                {
+                  "text": "The spacecraft secretly uses fuel during the flyby",
+                  "is_correct": false
+                },
+                {
+                  "text": "One of the two observations must simply be incorrect",
+                  "is_correct": false
+                },
+                {
+                  "text": "Speed relative to the Sun and relative to the planet are always identical",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

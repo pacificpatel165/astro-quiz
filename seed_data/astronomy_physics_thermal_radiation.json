@@ -528,7 +528,8 @@
               "front": "How do astronomers detect exoplanets using the Doppler effect?",
               "back": "By measuring the tiny, rhythmic back-and-forth wobble a planet's gravity induces in its star, which shows up as a periodic shift in the star's spectral lines."
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/photojournal/planck-and-the-cosmic-microwave-background-artist-concept/",
           "mission_fun_fact": "The cosmic microwave background has a temperature of just 2.7 Kelvin - about -270°C, only a few degrees above absolute zero - the faint, cooled remnant of what was once an unimaginably hot, dense early universe.",
           "references": [
-            {"title": "NASA - The Big Bang", "url": "https://science.nasa.gov/universe/the-big-bang/", "category": "External"},
-            {"title": "NASA - WMAP Overview", "url": "https://science.nasa.gov/mission/wmap/wmap-overview/", "category": "External"},
-            {"title": "Cosmic Microwave Background - Wikipedia", "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background", "category": "External"},
-            {"title": "Big Bang Nucleosynthesis - Wikipedia", "url": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis", "category": "External"}
+            {
+              "title": "NASA - The Big Bang",
+              "url": "https://science.nasa.gov/universe/the-big-bang/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - WMAP Overview",
+              "url": "https://science.nasa.gov/mission/wmap/wmap-overview/",
+              "category": "External"
+            },
+            {
+              "title": "Cosmic Microwave Background - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
+              "category": "External"
+            },
+            {
+              "title": "Big Bang Nucleosynthesis - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Three completely independent lines of evidence - cosmic expansion, the cosmic microwave background, and the measured abundance of hydrogen and helium - all point to the same Big Bang origin roughly 13.8 billion years ago. Why does this convergence of independent evidence matter more than if scientists just had one single, very convincing piece of evidence?",
           "challenge_answer_text": "Because independent lines of evidence, discovered through completely different methods, are extremely unlikely to all agree by coincidence - their convergence provides a much stronger, more reliable form of confirmation than any single measurement could offer on its own.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about what must be true of the universe's size and density further and further back in time.",
               "explanation_text": "Running the expansion backward implies the universe must have been progressively smaller, hotter, and denser in the past, all the way back to an extremely hot, dense state roughly 13.8 billion years ago.",
               "options": [
-                {"text": "The universe was once in an extremely hot, dense state", "is_correct": true},
-                {"text": "The universe has always been exactly the same size", "is_correct": false},
-                {"text": "The universe is actually shrinking, not expanding", "is_correct": false},
-                {"text": "Nothing meaningful can be inferred from cosmic expansion", "is_correct": false}
+                {
+                  "text": "The universe was once in an extremely hot, dense state",
+                  "is_correct": true
+                },
+                {
+                  "text": "The universe has always been exactly the same size",
+                  "is_correct": false
+                },
+                {
+                  "text": "The universe is actually shrinking, not expanding",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nothing meaningful can be inferred from cosmic expansion",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about what makes this particular light uniquely significant to cosmology.",
               "explanation_text": "The cosmic microwave background is the oldest light in the universe, released about 380,000 years after the Big Bang - the earliest light it's physically possible to observe.",
               "options": [
-                {"text": "The oldest light in the universe, released about 380,000 years after the Big Bang", "is_correct": true},
-                {"text": "Light currently being emitted by the Sun", "is_correct": false},
-                {"text": "A theoretical concept with no observational evidence", "is_correct": false},
-                {"text": "Light released at the exact instant of the Big Bang itself", "is_correct": false}
+                {
+                  "text": "The oldest light in the universe, released about 380,000 years after the Big Bang",
+                  "is_correct": true
+                },
+                {
+                  "text": "Light currently being emitted by the Sun",
+                  "is_correct": false
+                },
+                {
+                  "text": "A theoretical concept with no observational evidence",
+                  "is_correct": false
+                },
+                {
+                  "text": "Light released at the exact instant of the Big Bang itself",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about what kind of particles were present in the very early, extremely hot universe.",
               "explanation_text": "The universe was so hot and dense that light was constantly scattered by charged particles, preventing it from traveling freely - only once the universe cooled enough for neutral atoms to form could light finally travel unimpeded.",
               "options": [
-                {"text": "It was constantly scattered by charged particles in the hot, dense early universe", "is_correct": true},
-                {"text": "No light existed anywhere in the universe at that time", "is_correct": false},
-                {"text": "The universe was completely empty, with nothing to scatter light", "is_correct": false},
-                {"text": "Light did not yet exist as a physical phenomenon", "is_correct": false}
+                {
+                  "text": "It was constantly scattered by charged particles in the hot, dense early universe",
+                  "is_correct": true
+                },
+                {
+                  "text": "No light existed anywhere in the universe at that time",
+                  "is_correct": false
+                },
+                {
+                  "text": "The universe was completely empty, with nothing to scatter light",
+                  "is_correct": false
+                },
+                {
+                  "text": "Light did not yet exist as a physical phenomenon",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about whether observation and prediction line up, or significantly disagree.",
               "explanation_text": "Observed element abundances (roughly 75% hydrogen, 25% helium by mass) closely match what Big Bang nucleosynthesis predicts, providing independent confirmation of a hot early universe.",
               "options": [
-                {"text": "Closely match the predicted ratio", "is_correct": true},
-                {"text": "Completely contradict the predicted ratio", "is_correct": false},
-                {"text": "Have never actually been measured", "is_correct": false},
-                {"text": "Show the universe contains no hydrogen or helium at all", "is_correct": false}
+                {
+                  "text": "Closely match the predicted ratio",
+                  "is_correct": true
+                },
+                {
+                  "text": "Completely contradict the predicted ratio",
+                  "is_correct": false
+                },
+                {
+                  "text": "Have never actually been measured",
+                  "is_correct": false
+                },
+                {
+                  "text": "Show the universe contains no hydrogen or helium at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about the three separate pieces of evidence discussed across this topic.",
               "explanation_text": "Cosmic expansion, the cosmic microwave background, and primordial element abundances are three independently-discovered lines of evidence that all converge on the same Big Bang origin.",
               "options": [
-                {"text": "Cosmic expansion, the cosmic microwave background, and element abundances", "is_correct": true},
-                {"text": "Only a single photograph of the early universe", "is_correct": false},
-                {"text": "Direct video footage of the Big Bang itself", "is_correct": false},
-                {"text": "A single scientist's personal opinion", "is_correct": false}
+                {
+                  "text": "Cosmic expansion, the cosmic microwave background, and element abundances",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only a single photograph of the early universe",
+                  "is_correct": false
+                },
+                {
+                  "text": "Direct video footage of the Big Bang itself",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single scientist's personal opinion",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about the likelihood of multiple independent methods, each with different potential errors, agreeing purely by coincidence.",
               "explanation_text": "Independent methods, each subject to entirely different potential sources of error, are extremely unlikely to all agree by coincidence - their convergence provides much stronger confirmation than any single measurement could offer alone.",
               "options": [
-                {"text": "Independent methods with different potential errors are unlikely to all agree by coincidence", "is_correct": true},
-                {"text": "More evidence is always automatically better, with no deeper reasoning involved", "is_correct": false},
-                {"text": "This convergence is actually just a coincidence with no scientific significance", "is_correct": false},
-                {"text": "Only one of the three lines of evidence is actually considered reliable", "is_correct": false}
+                {
+                  "text": "Independent methods with different potential errors are unlikely to all agree by coincidence",
+                  "is_correct": true
+                },
+                {
+                  "text": "More evidence is always automatically better, with no deeper reasoning involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "This convergence is actually just a coincidence with no scientific significance",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only one of the three lines of evidence is actually considered reliable",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about what specific ancient signal this mission was designed to map with high precision.",
               "explanation_text": "Planck mapped the cosmic microwave background across the entire sky with extraordinary precision, measuring tiny temperature variations that reveal the density fluctuations which eventually grew into today's galaxies.",
               "options": [
-                {"text": "Precisely mapping the cosmic microwave background across the entire sky", "is_correct": true},
-                {"text": "Taking direct photographs of the Big Bang itself", "is_correct": false},
-                {"text": "Landing on and sampling material from the early universe", "is_correct": false},
-                {"text": "Measuring only the temperature of the Sun", "is_correct": false}
+                {
+                  "text": "Precisely mapping the cosmic microwave background across the entire sky",
+                  "is_correct": true
+                },
+                {
+                  "text": "Taking direct photographs of the Big Bang itself",
+                  "is_correct": false
+                },
+                {
+                  "text": "Landing on and sampling material from the early universe",
+                  "is_correct": false
+                },
+                {
+                  "text": "Measuring only the temperature of the Sun",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about what these tiny density variations eventually grew into, over billions of years.",
               "explanation_text": "These tiny fluctuations represent slight density variations in the early universe that, over billions of years, grew under gravity into the galaxies and galaxy clusters observed today - essentially the 'seeds' of all future large-scale structure.",
               "options": [
-                {"text": "Represent the 'seeds' that eventually grew into today's galaxies", "is_correct": true},
-                {"text": "Are simply measurement errors with no physical significance", "is_correct": false},
-                {"text": "Show that the universe has always been perfectly uniform", "is_correct": false},
-                {"text": "Prove that the Big Bang never actually occurred", "is_correct": false}
+                {
+                  "text": "Represent the 'seeds' that eventually grew into today's galaxies",
+                  "is_correct": true
+                },
+                {
+                  "text": "Are simply measurement errors with no physical significance",
+                  "is_correct": false
+                },
+                {
+                  "text": "Show that the universe has always been perfectly uniform",
+                  "is_correct": false
+                },
+                {
+                  "text": "Prove that the Big Bang never actually occurred",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about how much this ancient, once-extremely-hot light has cooled after billions of years of cosmic expansion.",
               "explanation_text": "The cosmic microwave background has cooled to approximately 2.7 Kelvin - just a few degrees above absolute zero - as the universe has expanded dramatically since this light was first released.",
               "options": [
-                {"text": "About 2.7 Kelvin (close to absolute zero)", "is_correct": true},
-                {"text": "About 2.7 million Kelvin", "is_correct": false},
-                {"text": "Exactly the same temperature as the Sun's surface", "is_correct": false},
-                {"text": "It has no measurable temperature at all", "is_correct": false}
+                {
+                  "text": "About 2.7 Kelvin (close to absolute zero)",
+                  "is_correct": true
+                },
+                {
+                  "text": "About 2.7 million Kelvin",
+                  "is_correct": false
+                },
+                {
+                  "text": "Exactly the same temperature as the Sun's surface",
+                  "is_correct": false
+                },
+                {
+                  "text": "It has no measurable temperature at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about what the Big Bang is understood to represent about the nature of time itself.",
               "explanation_text": "The Big Bang is understood as the beginning of space and time themselves, not an event happening within a pre-existing space and timeline - so asking what happened 'before' it may not be a meaningful question within our current physical understanding, since 'before' itself requires time to already exist.",
               "options": [
-                {"text": "The Big Bang represents the beginning of time itself, not an event within pre-existing time", "is_correct": true},
-                {"text": "Scientists have already definitively answered this question with full certainty", "is_correct": false},
-                {"text": "This phrase is actually completely unproblematic and well-defined", "is_correct": false},
-                {"text": "The Big Bang is now considered to be a complete scientific myth", "is_correct": false}
+                {
+                  "text": "The Big Bang represents the beginning of time itself, not an event within pre-existing time",
+                  "is_correct": true
+                },
+                {
+                  "text": "Scientists have already definitively answered this question with full certainty",
+                  "is_correct": false
+                },
+                {
+                  "text": "This phrase is actually completely unproblematic and well-defined",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Big Bang is now considered to be a complete scientific myth",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about the common misconception involving an explosion happening at one point within existing space.",
               "explanation_text": "The Big Bang is more accurately understood as the beginning and subsequent expansion of space and time themselves, rather than an explosion occurring at one specific point within a pre-existing, empty space.",
               "options": [
-                {"text": "The beginning and expansion of space and time themselves", "is_correct": true},
-                {"text": "An explosion that occurred at one specific point within pre-existing empty space", "is_correct": false},
-                {"text": "A collision between two pre-existing galaxies", "is_correct": false},
-                {"text": "An event with no connection to the universe's current expansion", "is_correct": false}
+                {
+                  "text": "The beginning and expansion of space and time themselves",
+                  "is_correct": true
+                },
+                {
+                  "text": "An explosion that occurred at one specific point within pre-existing empty space",
+                  "is_correct": false
+                },
+                {
+                  "text": "A collision between two pre-existing galaxies",
+                  "is_correct": false
+                },
+                {
+                  "text": "An event with no connection to the universe's current expansion",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what happened to light before the cosmic microwave background was released.",
               "explanation_text": "Yes - because light could not travel freely before the cosmic microwave background was released (about 380,000 years after the Big Bang), that moment represents a fundamental limit to how far back in time light-based observations can directly see.",
               "options": [
-                {"text": "Yes - light cannot be observed from before the cosmic microwave background was released", "is_correct": true},
-                {"text": "No - telescopes can observe light from the exact instant of the Big Bang itself", "is_correct": false},
-                {"text": "No such limit exists in principle, given a powerful enough telescope", "is_correct": false},
-                {"text": "This question has no meaningful answer in astronomy", "is_correct": false}
+                {
+                  "text": "Yes - light cannot be observed from before the cosmic microwave background was released",
+                  "is_correct": true
+                },
+                {
+                  "text": "No - telescopes can observe light from the exact instant of the Big Bang itself",
+                  "is_correct": false
+                },
+                {
+                  "text": "No such limit exists in principle, given a powerful enough telescope",
+                  "is_correct": false
+                },
+                {
+                  "text": "This question has no meaningful answer in astronomy",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Recall which specific light elements were formed during this extremely brief early period.",
               "explanation_text": "Big Bang nucleosynthesis primarily produced hydrogen, helium, and a trace amount of lithium - the universe expanded and cooled too quickly for any heavier elements to form during this brief early period.",
               "options": [
-                {"text": "Hydrogen, helium, and trace lithium", "is_correct": true},
-                {"text": "All 118 known elements simultaneously", "is_correct": false},
-                {"text": "Only heavy elements like gold and uranium", "is_correct": false},
-                {"text": "Complex organic molecules", "is_correct": false}
+                {
+                  "text": "Hydrogen, helium, and trace lithium",
+                  "is_correct": true
+                },
+                {
+                  "text": "All 118 known elements simultaneously",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only heavy elements like gold and uranium",
+                  "is_correct": false
+                },
+                {
+                  "text": "Complex organic molecules",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about how science generally responds to genuinely new, credible, conflicting evidence.",
               "explanation_text": "The scientifically appropriate response would be to carefully investigate the new evidence and reconsider or refine the model as needed - science progresses by incorporating new, credible evidence, even when it complicates or challenges a well-established model, rather than dismissing it outright.",
               "options": [
-                {"text": "Carefully investigate the new evidence and reconsider or refine the model as needed", "is_correct": true},
-                {"text": "Ignore the new evidence entirely, regardless of its quality", "is_correct": false},
-                {"text": "Immediately discard the Big Bang model without further investigation", "is_correct": false},
-                {"text": "Assume the new evidence must be fabricated without any actual review", "is_correct": false}
+                {
+                  "text": "Carefully investigate the new evidence and reconsider or refine the model as needed",
+                  "is_correct": true
+                },
+                {
+                  "text": "Ignore the new evidence entirely, regardless of its quality",
+                  "is_correct": false
+                },
+                {
+                  "text": "Immediately discard the Big Bang model without further investigation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Assume the new evidence must be fabricated without any actual review",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Focus on the statistical unlikelihood of independent methods agreeing purely by chance.",
               "explanation_text": "Independent lines of evidence, discovered through completely different methods with entirely different potential sources of error, are extremely unlikely to all agree by coincidence - their convergence provides a much stronger, more reliable form of confirmation than any single measurement could offer on its own, which is exactly why the Big Bang model is considered so well-established.",
               "options": [
-                {"text": "Independent methods with different potential errors are extremely unlikely to all agree by coincidence", "is_correct": true},
-                {"text": "A single, very convincing piece of evidence is always considered more reliable than three separate ones", "is_correct": false},
-                {"text": "This convergence is purely a statistical coincidence with no real significance", "is_correct": false},
-                {"text": "Only the most recently discovered evidence actually matters scientifically", "is_correct": false}
+                {
+                  "text": "Independent methods with different potential errors are extremely unlikely to all agree by coincidence",
+                  "is_correct": true
+                },
+                {
+                  "text": "A single, very convincing piece of evidence is always considered more reliable than three separate ones",
+                  "is_correct": false
+                },
+                {
+                  "text": "This convergence is purely a statistical coincidence with no real significance",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the most recently discovered evidence actually matters scientifically",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

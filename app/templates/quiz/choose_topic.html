@@ -19,13 +19,14 @@
 </form>
 
 {% if selected_subject %}
-<form method="get" action="" class="mb-4" style="max-width: 500px;" id="topic-form">
+<form method="get" action="" class="mb-2" style="max-width: 500px;" id="topic-form">
     <label for="topic" class="form-label fw-semibold">Topic</label>
     <select name="topic" id="topic" class="form-select form-select-lg"
             onchange="if(this.value){ window.location = this.value; }">
         <option value="">-- Choose a topic in {{ selected_subject.name }} --</option>
         {% for topic in selected_subject.topics %}
         <option value="{{ url_for('quiz.topic_intro', topic_id=topic.id) }}">
+            {% if topic.content_tier == 'strong' %}🟢{% elif topic.content_tier == 'medium' %}🟡{% elif topic.content_tier == 'current' %}🔵{% endif %}
             {{ topic.name }} (Class {{ topic.class_level }} &middot; {{ topic.questions|length }} questions)
         </option>
         {% else %}
@@ -34,6 +35,10 @@
     </select>
     <p class="text-muted small mt-2 mb-0">Select a topic above to see its details and start the quiz.</p>
 </form>
+
+{% if selected_subject.topics %}
+<p class="text-muted small mb-4">🟢 Strong - core syllabus connection &middot; 🟡 Medium - secondary connection &middot; 🔵 Current - refreshed periodically, check its "last updated" date</p>
+{% endif %}
 {% endif %}
 
 {% endif %}

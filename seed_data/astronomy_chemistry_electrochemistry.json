@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/image-detail/perseverance-rtg-on-mars/",
           "mission_fun_fact": "The plutonium-238 fuel for Perseverance's MMRTG is assembled and tested at the U.S. Department of Energy's Idaho National Laboratory, then transported across the country in a specially designed cooled transport system before final integration at the launch site in Florida.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Chemistry - Electrochemistry)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Power for Perseverance", "url": "https://science.nasa.gov/image-detail/perseverance-rtg-cleanroom/", "category": "External"},
-            {"title": "NASA - Radioisotope Power Systems", "url": "https://science.nasa.gov/gallery/radioisotope-power-systems/", "category": "External"},
-            {"title": "Lithium-ion Battery - Wikipedia", "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Electrochemistry)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Power for Perseverance",
+              "url": "https://science.nasa.gov/image-detail/perseverance-rtg-cleanroom/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Radioisotope Power Systems",
+              "url": "https://science.nasa.gov/gallery/radioisotope-power-systems/",
+              "category": "External"
+            },
+            {
+              "title": "Lithium-ion Battery - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "A student claims 'Perseverance runs on a giant nuclear battery.' Identify exactly what's technically incorrect about this statement, and explain what would be a more accurate description.",
           "challenge_answer_text": "It's not accurate to call the MMRTG a 'battery' at all - a battery is specifically an electrochemical device generating power through chemical reactions at electrodes, while the MMRTG generates power through a completely different, non-chemical process: the thermoelectric conversion of heat from radioactive decay.",
@@ -83,10 +99,22 @@
               "hint_text": "This is a common misconception worth correcting - it is not a conventional battery.",
               "explanation_text": "Perseverance's primary power source is a Multi-Mission Radioisotope Thermoelectric Generator (MMRTG), a nuclear power source, not an electrochemical battery.",
               "options": [
-                {"text": "A Multi-Mission Radioisotope Thermoelectric Generator (MMRTG)", "is_correct": true},
-                {"text": "Solar panels exclusively, with no other power source", "is_correct": false},
-                {"text": "A single large electrochemical battery, with nothing else", "is_correct": false},
-                {"text": "Wind turbines mounted on the rover chassis", "is_correct": false}
+                {
+                  "text": "A Multi-Mission Radioisotope Thermoelectric Generator (MMRTG)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Solar panels exclusively, with no other power source",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single large electrochemical battery, with nothing else",
+                  "is_correct": false
+                },
+                {
+                  "text": "Wind turbines mounted on the rover chassis",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about the specific physical effect that converts heat directly into a voltage.",
               "explanation_text": "The MMRTG uses the thermoelectric (Seebeck) effect, converting heat released by the natural radioactive decay of plutonium-238 directly into electricity - no chemical reaction is involved.",
               "options": [
-                {"text": "The thermoelectric (Seebeck) effect, from radioactive decay heat", "is_correct": true},
-                {"text": "A chemical reaction between two electrodes", "is_correct": false},
-                {"text": "Solar radiation striking photovoltaic cells", "is_correct": false},
-                {"text": "Mechanical friction from the rover's wheels", "is_correct": false}
+                {
+                  "text": "The thermoelectric (Seebeck) effect, from radioactive decay heat",
+                  "is_correct": true
+                },
+                {
+                  "text": "A chemical reaction between two electrodes",
+                  "is_correct": false
+                },
+                {
+                  "text": "Solar radiation striking photovoltaic cells",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mechanical friction from the rover's wheels",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about the defining feature of a true battery, and whether the MMRTG has that feature.",
               "explanation_text": "A true battery generates power through chemical (redox) reactions at its electrodes - the MMRTG involves no chemical reaction at all, generating power instead through a purely physical, thermoelectric process.",
               "options": [
-                {"text": "It involves no chemical reaction at all, unlike a true battery", "is_correct": true},
-                {"text": "It is actually smaller than any conventional battery", "is_correct": false},
-                {"text": "It produces far too little power to be called a battery", "is_correct": false},
-                {"text": "There is actually no meaningful technical distinction at all", "is_correct": false}
+                {
+                  "text": "It involves no chemical reaction at all, unlike a true battery",
+                  "is_correct": true
+                },
+                {
+                  "text": "It is actually smaller than any conventional battery",
+                  "is_correct": false
+                },
+                {
+                  "text": "It produces far too little power to be called a battery",
+                  "is_correct": false
+                },
+                {
+                  "text": "There is actually no meaningful technical distinction at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about which power source on the rover actually involves genuine electrochemistry.",
               "explanation_text": "Perseverance's lithium-ion batteries are genuine electrochemical cells (galvanic cells), storing and releasing energy through reversible chemical reactions at their electrodes - exactly the principles covered in the Electrochemistry chapter.",
               "options": [
-                {"text": "Genuine electrochemical (galvanic) cells", "is_correct": true},
-                {"text": "A second, separate nuclear power source", "is_correct": false},
-                {"text": "Purely mechanical energy storage devices with no chemistry involved", "is_correct": false},
-                {"text": "Solar-powered devices with no stored charge", "is_correct": false}
+                {
+                  "text": "Genuine electrochemical (galvanic) cells",
+                  "is_correct": true
+                },
+                {
+                  "text": "A second, separate nuclear power source",
+                  "is_correct": false
+                },
+                {
+                  "text": "Purely mechanical energy storage devices with no chemistry involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "Solar-powered devices with no stored charge",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about the difference between steady, continuous power needs and short bursts of high demand.",
               "explanation_text": "The MMRTG provides steady, continuous but relatively modest power - not enough alone for short bursts of high demand like driving or drilling - so the batteries handle those peak-demand activities by rapidly discharging stored energy.",
               "options": [
-                {"text": "The MMRTG alone cannot supply the short bursts of high power needed for peak activities", "is_correct": true},
-                {"text": "The batteries are actually completely unnecessary and unused", "is_correct": false},
-                {"text": "The MMRTG cannot function at all without the batteries running simultaneously", "is_correct": false},
-                {"text": "Both sources are fully redundant, providing exactly the same function", "is_correct": false}
+                {
+                  "text": "The MMRTG alone cannot supply the short bursts of high power needed for peak activities",
+                  "is_correct": true
+                },
+                {
+                  "text": "The batteries are actually completely unnecessary and unused",
+                  "is_correct": false
+                },
+                {
+                  "text": "The MMRTG cannot function at all without the batteries running simultaneously",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both sources are fully redundant, providing exactly the same function",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what happens to any excess power the MMRTG produces beyond immediate needs.",
               "explanation_text": "During low-demand periods, the MMRTG's continuous output trickle-charges the batteries, storing excess energy that can later be rapidly discharged during high-demand activities.",
               "options": [
-                {"text": "The MMRTG trickle-charges the batteries with excess power", "is_correct": true},
-                {"text": "The batteries continuously recharge the MMRTG itself", "is_correct": false},
-                {"text": "The two systems operate completely independently, with no interaction", "is_correct": false},
-                {"text": "The MMRTG shuts off entirely whenever the batteries are charging", "is_correct": false}
+                {
+                  "text": "The MMRTG trickle-charges the batteries with excess power",
+                  "is_correct": true
+                },
+                {
+                  "text": "The batteries continuously recharge the MMRTG itself",
+                  "is_correct": false
+                },
+                {
+                  "text": "The two systems operate completely independently, with no interaction",
+                  "is_correct": false
+                },
+                {
+                  "text": "The MMRTG shuts off entirely whenever the batteries are charging",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Think about the practical constraints of operating a rechargeable battery for years without any possibility of physical servicing.",
               "explanation_text": "Surviving years of repeated charge-discharge cycles in Mars's extreme cold, dust, and radiation - all without ever being physically serviced or replaced - is a serious electrochemical engineering challenge requiring careful electrode and cell design.",
               "options": [
-                {"text": "Surviving years of charge-discharge cycles in extreme conditions with no servicing", "is_correct": true},
-                {"text": "Preventing the battery from ever discharging even once", "is_correct": false},
-                {"text": "Making the battery as large and heavy as physically possible", "is_correct": false},
-                {"text": "Ensuring the battery never actually stores any electrical charge", "is_correct": false}
+                {
+                  "text": "Surviving years of charge-discharge cycles in extreme conditions with no servicing",
+                  "is_correct": true
+                },
+                {
+                  "text": "Preventing the battery from ever discharging even once",
+                  "is_correct": false
+                },
+                {
+                  "text": "Making the battery as large and heavy as physically possible",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ensuring the battery never actually stores any electrical charge",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about what natural process releases heat from this radioactive material over time.",
               "explanation_text": "Plutonium-238 provides power through the heat released by its natural radioactive decay - this steady heat output is converted into electricity via the MMRTG's thermoelectric elements.",
               "options": [
-                {"text": "Heat released by its natural radioactive decay", "is_correct": true},
-                {"text": "A chemical combustion reaction", "is_correct": false},
-                {"text": "Absorbing sunlight directly", "is_correct": false},
-                {"text": "Mechanical vibration converted into electricity", "is_correct": false}
+                {
+                  "text": "Heat released by its natural radioactive decay",
+                  "is_correct": true
+                },
+                {
+                  "text": "A chemical combustion reaction",
+                  "is_correct": false
+                },
+                {
+                  "text": "Absorbing sunlight directly",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mechanical vibration converted into electricity",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Focus on the fundamental type of physical process each power source relies on.",
               "explanation_text": "The MMRTG relies on a physical, thermoelectric process converting heat directly to electricity with no chemical reaction, while the batteries rely on genuine electrochemical (redox) reactions at their electrodes - this is the fundamental technical distinction between the two.",
               "options": [
-                {"text": "The MMRTG uses a physical thermoelectric process; the batteries use genuine chemical reactions", "is_correct": true},
-                {"text": "Both devices use identical chemical reactions to generate power", "is_correct": false},
-                {"text": "Neither device involves any form of energy conversion at all", "is_correct": false},
-                {"text": "The batteries actually use nuclear decay, just like the MMRTG", "is_correct": false}
+                {
+                  "text": "The MMRTG uses a physical thermoelectric process; the batteries use genuine chemical reactions",
+                  "is_correct": true
+                },
+                {
+                  "text": "Both devices use identical chemical reactions to generate power",
+                  "is_correct": false
+                },
+                {
+                  "text": "Neither device involves any form of energy conversion at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "The batteries actually use nuclear decay, just like the MMRTG",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about whether the rover uses only one, or a combination of, power technologies.",
               "explanation_text": "This is inaccurate - Perseverance uses both a nuclear MMRTG for continuous baseline power AND genuine rechargeable lithium-ion batteries for peak power demands, working together rather than relying on nuclear power alone.",
               "options": [
-                {"text": "Perseverance uses both a nuclear MMRTG and genuine rechargeable batteries together", "is_correct": true},
-                {"text": "The student is completely correct - no batteries are involved at all", "is_correct": false},
-                {"text": "Perseverance actually runs entirely on batteries, with no nuclear source", "is_correct": false},
-                {"text": "Perseverance uses solar power exclusively, with neither nuclear nor batteries", "is_correct": false}
+                {
+                  "text": "Perseverance uses both a nuclear MMRTG and genuine rechargeable batteries together",
+                  "is_correct": true
+                },
+                {
+                  "text": "The student is completely correct - no batteries are involved at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Perseverance actually runs entirely on batteries, with no nuclear source",
+                  "is_correct": false
+                },
+                {
+                  "text": "Perseverance uses solar power exclusively, with neither nuclear nor batteries",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about practical limits related to available radioactive fuel, generator size, and battery capacity.",
               "explanation_text": "Scaling up this approach faces real constraints: plutonium-238 is a limited, carefully controlled resource with significant production challenges, MMRTGs have practical size and mass limits for spacecraft, and larger batteries add mass and complexity - meaning simply building bigger versions of current technology isn't a straightforward or unlimited solution.",
               "options": [
-                {"text": "Plutonium-238 supply, generator size, and battery mass all impose practical limits", "is_correct": true},
-                {"text": "There are no meaningful engineering limits to scaling this technology up", "is_correct": false},
-                {"text": "MMRTGs can be made infinitely large with no practical constraints", "is_correct": false},
-                {"text": "Batteries have no mass or size considerations relevant to spacecraft design", "is_correct": false}
+                {
+                  "text": "Plutonium-238 supply, generator size, and battery mass all impose practical limits",
+                  "is_correct": true
+                },
+                {
+                  "text": "There are no meaningful engineering limits to scaling this technology up",
+                  "is_correct": false
+                },
+                {
+                  "text": "MMRTGs can be made infinitely large with no practical constraints",
+                  "is_correct": false
+                },
+                {
+                  "text": "Batteries have no mass or size considerations relevant to spacecraft design",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about how temperature generally affects the rate of chemical reactions.",
               "explanation_text": "Extreme cold generally slows down the electrochemical reaction rates within a battery, which can reduce its performance and available power output - this is exactly why rover batteries require careful thermal management and design to function reliably in Mars's harsh temperature conditions.",
               "options": [
-                {"text": "Extreme cold slows electrochemical reaction rates, potentially reducing performance", "is_correct": true},
-                {"text": "Temperature has no effect whatsoever on electrochemical reactions", "is_correct": false},
-                {"text": "Extreme cold always increases a battery's power output significantly", "is_correct": false},
-                {"text": "Batteries physically cannot function at all below 0°C, under any circumstances", "is_correct": false}
+                {
+                  "text": "Extreme cold slows electrochemical reaction rates, potentially reducing performance",
+                  "is_correct": true
+                },
+                {
+                  "text": "Temperature has no effect whatsoever on electrochemical reactions",
+                  "is_correct": false
+                },
+                {
+                  "text": "Extreme cold always increases a battery's power output significantly",
+                  "is_correct": false
+                },
+                {
+                  "text": "Batteries physically cannot function at all below 0°C, under any circumstances",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about how the two very different power technologies complement each other.",
               "explanation_text": "Perseverance combines a nuclear MMRTG for steady, continuous baseline power with genuine rechargeable electrochemical batteries for handling short bursts of peak demand - two fundamentally different technologies working together, each covering the other's limitations.",
               "options": [
-                {"text": "A nuclear generator for steady baseline power, combined with batteries for peak demand", "is_correct": true},
-                {"text": "Solar panels alone, with no other power sources involved", "is_correct": false},
-                {"text": "A single technology handling both continuous and peak power needs", "is_correct": false},
-                {"text": "Two identical nuclear generators operating in parallel", "is_correct": false}
+                {
+                  "text": "A nuclear generator for steady baseline power, combined with batteries for peak demand",
+                  "is_correct": true
+                },
+                {
+                  "text": "Solar panels alone, with no other power sources involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single technology handling both continuous and peak power needs",
+                  "is_correct": false
+                },
+                {
+                  "text": "Two identical nuclear generators operating in parallel",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about the general direction of ion flow during discharge in any galvanic cell, from the negative electrode toward the positive one.",
               "explanation_text": "During discharge, lithium ions move from the negative electrode (anode) to the positive electrode (cathode) through the electrolyte, while electrons flow through the external circuit - exactly the electrode-reaction pattern of any galvanic cell covered in the Electrochemistry chapter, just implemented with lithium chemistry specifically.",
               "options": [
-                {"text": "From the negative electrode to the positive electrode, through the electrolyte", "is_correct": true},
-                {"text": "They do not move at all during discharge", "is_correct": false},
-                {"text": "Directly through the external circuit alongside the electrons", "is_correct": false},
-                {"text": "Only in a completely random, undirected pattern", "is_correct": false}
+                {
+                  "text": "From the negative electrode to the positive electrode, through the electrolyte",
+                  "is_correct": true
+                },
+                {
+                  "text": "They do not move at all during discharge",
+                  "is_correct": false
+                },
+                {
+                  "text": "Directly through the external circuit alongside the electrons",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only in a completely random, undirected pattern",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Focus on the precise chemistry definition of 'battery' versus what the MMRTG actually does.",
               "explanation_text": "It's inaccurate to call the MMRTG a 'battery' at all - a battery specifically generates power through chemical (redox) reactions at electrodes, while the MMRTG generates power through an entirely different, non-chemical process: the thermoelectric conversion of heat from radioactive decay. A more accurate description is that Perseverance is powered by a nuclear generator (the MMRTG) providing continuous baseline power, working alongside genuine rechargeable batteries that handle peak demand - two fundamentally different power technologies working together, not one 'nuclear battery' doing everything.",
               "options": [
-                {"text": "The MMRTG isn't a battery at all - it uses a non-chemical thermoelectric process, distinct from the rover's genuine batteries", "is_correct": true},
-                {"text": "The statement is completely accurate exactly as written", "is_correct": false},
-                {"text": "Perseverance actually has no nuclear power source of any kind", "is_correct": false},
-                {"text": "Perseverance has no batteries of any kind, nuclear or otherwise", "is_correct": false}
+                {
+                  "text": "The MMRTG isn't a battery at all - it uses a non-chemical thermoelectric process, distinct from the rover's genuine batteries",
+                  "is_correct": true
+                },
+                {
+                  "text": "The statement is completely accurate exactly as written",
+                  "is_correct": false
+                },
+                {
+                  "text": "Perseverance actually has no nuclear power source of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "Perseverance has no batteries of any kind, nuclear or otherwise",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

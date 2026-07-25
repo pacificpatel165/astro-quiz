@@ -2,7 +2,9 @@
 One-time script to create the first admin account.
 Run with:  python create_admin.py
 """
+
 from getpass import getpass
+
 from app import create_app, db
 from app.models import User
 

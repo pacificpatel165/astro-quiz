@@ -46,10 +46,26 @@
           "space_mission_url": "https://www.nasa.gov/mission/artemis-ii/",
           "mission_fun_fact": "Artemis II broke NASA's own agency streaming record, with millions of people worldwide watching the launch and mission coverage live.",
           "references": [
-            {"title": "NASA - Artemis II Mission", "url": "https://www.nasa.gov/mission/artemis-ii/", "category": "External"},
-            {"title": "NASA - Total Solar Eclipse on August 12, 2026", "url": "https://science.nasa.gov/eclipses/future-eclipses/total-solar-eclipse-on-august-12-2026/", "category": "External"},
-            {"title": "NASA - What's Up: Skywatching Tips", "url": "https://science.nasa.gov/skywatching/", "category": "External"},
-            {"title": "NASA - Latest Science News", "url": "https://science.nasa.gov/news/", "category": "External"}
+            {
+              "title": "NASA - Artemis II Mission",
+              "url": "https://www.nasa.gov/mission/artemis-ii/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Total Solar Eclipse on August 12, 2026",
+              "url": "https://science.nasa.gov/eclipses/future-eclipses/total-solar-eclipse-on-august-12-2026/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - What's Up: Skywatching Tips",
+              "url": "https://science.nasa.gov/skywatching/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Latest Science News",
+              "url": "https://science.nasa.gov/news/",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Unlike every other topic on this platform, this one will eventually become outdated. Before relying on anything in this topic for something important, what should you actually check first?",
           "challenge_answer_text": "Check the 'Last updated' date at the top of this topic, and if it's more than a few months old, verify the specific fact directly on NASA's current news pages before trusting it.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about how long it had been since humans last traveled this far from Earth.",
               "explanation_text": "Artemis II was the first crewed mission beyond low Earth orbit in over 50 years, sending four astronauts around the Moon and back aboard the Orion spacecraft.",
               "options": [
-                {"text": "The first crewed mission beyond low Earth orbit in over 50 years", "is_correct": true},
-                {"text": "The first robotic mission ever sent to the Moon", "is_correct": false},
-                {"text": "The first mission to land humans on Mars", "is_correct": false},
-                {"text": "NASA's very first crewed spaceflight in its history", "is_correct": false}
+                {
+                  "text": "The first crewed mission beyond low Earth orbit in over 50 years",
+                  "is_correct": true
+                },
+                {
+                  "text": "The first robotic mission ever sent to the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "The first mission to land humans on Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "NASA's very first crewed spaceflight in its history",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Recall the crew included commander, pilot, and two mission specialists, one from Canada.",
               "explanation_text": "Four astronauts flew on Artemis II: Reid Wiseman, Victor Glover, and Christina Koch from NASA, along with Jeremy Hansen from the Canadian Space Agency.",
               "options": [
-                {"text": "Four", "is_correct": true},
-                {"text": "One", "is_correct": false},
-                {"text": "Twelve", "is_correct": false},
-                {"text": "Two", "is_correct": false}
+                {
+                  "text": "Four",
+                  "is_correct": true
+                },
+                {
+                  "text": "One",
+                  "is_correct": false
+                },
+                {
+                  "text": "Twelve",
+                  "is_correct": false
+                },
+                {
+                  "text": "Two",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "This is a very large-scale, long-duration observing project, not a single quick observation.",
               "explanation_text": "The Rubin Observatory began its 10-year Legacy Survey of Space and Time (LSST), repeatedly imaging the entire southern sky to track billions of galaxies and millions of solar system objects.",
               "options": [
-                {"text": "Its 10-year Legacy Survey of Space and Time (LSST)", "is_correct": true},
-                {"text": "A single one-time photograph of the Moon", "is_correct": false},
-                {"text": "A crewed mission to Mars", "is_correct": false},
-                {"text": "The retirement of the Hubble Space Telescope", "is_correct": false}
+                {
+                  "text": "Its 10-year Legacy Survey of Space and Time (LSST)",
+                  "is_correct": true
+                },
+                {
+                  "text": "A single one-time photograph of the Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "A crewed mission to Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "The retirement of the Hubble Space Telescope",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "This relates to the mysterious force thought to be accelerating the universe's expansion.",
               "explanation_text": "A primary goal of the Rubin Observatory's survey is studying dark energy - the mysterious force behind the accelerating expansion of the universe - by tracking the redshifts of billions of galaxies.",
               "options": [
-                {"text": "Dark energy and the accelerating expansion of the universe", "is_correct": true},
-                {"text": "The internal composition of Earth's core", "is_correct": false},
-                {"text": "Weather patterns on Venus specifically", "is_correct": false},
-                {"text": "Ocean currents on Earth", "is_correct": false}
+                {
+                  "text": "Dark energy and the accelerating expansion of the universe",
+                  "is_correct": true
+                },
+                {
+                  "text": "The internal composition of Earth's core",
+                  "is_correct": false
+                },
+                {
+                  "text": "Weather patterns on Venus specifically",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ocean currents on Earth",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about whether Saturn is physically gaining new moons, or something else is happening.",
               "explanation_text": "Saturn hasn't actually gained new moons - improved telescope techniques have simply confirmed dozens of tiny, previously undetected moons that were already orbiting Saturn but too small and faint to spot before.",
               "options": [
-                {"text": "Improved telescope techniques are confirming tiny moons that were already there", "is_correct": true},
-                {"text": "Saturn is physically capturing new moons from nearby space in real time", "is_correct": false},
-                {"text": "Jupiter has been losing moons at the same rate Saturn gains them", "is_correct": false},
-                {"text": "This figure is simply a measurement error with no real basis", "is_correct": false}
+                {
+                  "text": "Improved telescope techniques are confirming tiny moons that were already there",
+                  "is_correct": true
+                },
+                {
+                  "text": "Saturn is physically capturing new moons from nearby space in real time",
+                  "is_correct": false
+                },
+                {
+                  "text": "Jupiter has been losing moons at the same rate Saturn gains them",
+                  "is_correct": false
+                },
+                {
+                  "text": "This figure is simply a measurement error with no real basis",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about the rough ratio, not an exact number - since this figure is still actively changing.",
               "explanation_text": "Saturn's moon count (285+) is roughly three times Jupiter's (around 100) - though both numbers are still actively climbing as observation techniques continue to improve, so exact figures should always be checked against a current source.",
               "options": [
-                {"text": "Saturn has roughly three times as many confirmed moons as Jupiter", "is_correct": true},
-                {"text": "Jupiter has far more confirmed moons than Saturn", "is_correct": false},
-                {"text": "They have exactly the same number of confirmed moons", "is_correct": false},
-                {"text": "Neither planet has any confirmed moons at all", "is_correct": false}
+                {
+                  "text": "Saturn has roughly three times as many confirmed moons as Jupiter",
+                  "is_correct": true
+                },
+                {
+                  "text": "Jupiter has far more confirmed moons than Saturn",
+                  "is_correct": false
+                },
+                {
+                  "text": "They have exactly the same number of confirmed moons",
+                  "is_correct": false
+                },
+                {
+                  "text": "Neither planet has any confirmed moons at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Recall the specific narrow path described for this event.",
               "explanation_text": "The path of totality crosses Greenland, Iceland, and northern Spain (plus a small part of Portugal and northern Russia) - it will not be total anywhere in North America or India.",
               "options": [
-                {"text": "Greenland, Iceland, and northern Spain", "is_correct": true},
-                {"text": "The entire continental United States", "is_correct": false},
-                {"text": "India and South Asia", "is_correct": false},
-                {"text": "Australia", "is_correct": false}
+                {
+                  "text": "Greenland, Iceland, and northern Spain",
+                  "is_correct": true
+                },
+                {
+                  "text": "The entire continental United States",
+                  "is_correct": false
+                },
+                {
+                  "text": "India and South Asia",
+                  "is_correct": false
+                },
+                {
+                  "text": "Australia",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about the geometry of the Moon's shadow falling on a curved, spinning Earth.",
               "explanation_text": "The Moon's shadow that produces totality (the umbra) is a very narrow cone that only intersects a thin strip of Earth's curved surface at any given moment - everywhere outside that narrow path sees only a partial eclipse or none at all.",
               "options": [
-                {"text": "The Moon's shadow (umbra) is a narrow cone that only touches a thin strip of Earth's surface", "is_correct": true},
-                {"text": "Total eclipses are actually visible from the entire planet simultaneously", "is_correct": false},
-                {"text": "This is a deliberate restriction imposed by international astronomical agreement", "is_correct": false},
-                {"text": "The Sun physically changes shape depending on which country is observing it", "is_correct": false}
+                {
+                  "text": "The Moon's shadow (umbra) is a narrow cone that only touches a thin strip of Earth's surface",
+                  "is_correct": true
+                },
+                {
+                  "text": "Total eclipses are actually visible from the entire planet simultaneously",
+                  "is_correct": false
+                },
+                {
+                  "text": "This is a deliberate restriction imposed by international astronomical agreement",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Sun physically changes shape depending on which country is observing it",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about how recently mainland Europe has experienced a similar event.",
               "explanation_text": "It will be Europe's first mainland total solar eclipse since 1999 - making it a rare, significant event for European skywatchers specifically.",
               "options": [
-                {"text": "Europe's first mainland total solar eclipse since 1999", "is_correct": true},
-                {"text": "The very first total solar eclipse ever recorded in Europe", "is_correct": false},
-                {"text": "A completely routine, unremarkable annual event", "is_correct": false},
-                {"text": "Only visible from underwater locations in Europe", "is_correct": false}
+                {
+                  "text": "Europe's first mainland total solar eclipse since 1999",
+                  "is_correct": true
+                },
+                {
+                  "text": "The very first total solar eclipse ever recorded in Europe",
+                  "is_correct": false
+                },
+                {
+                  "text": "A completely routine, unremarkable annual event",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only visible from underwater locations in Europe",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about what kind of process each event actually depends on.",
               "explanation_text": "Eclipses follow precise, deterministic orbital mechanics - the positions of the Sun, Moon, and Earth can be calculated far into the future with extreme accuracy. Moon discoveries, by contrast, depend on when telescope technology and observing campaigns happen to become capable of detecting an object that was already there - a matter of technological and observational timing, not predictable physics.",
               "options": [
-                {"text": "Eclipses follow predictable orbital mechanics; moon discoveries depend on unpredictable technological timing", "is_correct": true},
-                {"text": "Eclipse timing is actually just as unpredictable as new moon discoveries", "is_correct": false},
-                {"text": "Saturn's moons move according to no known physical laws at all", "is_correct": false},
-                {"text": "Both events are equally impossible to predict in advance", "is_correct": false}
+                {
+                  "text": "Eclipses follow predictable orbital mechanics; moon discoveries depend on unpredictable technological timing",
+                  "is_correct": true
+                },
+                {
+                  "text": "Eclipse timing is actually just as unpredictable as new moon discoveries",
+                  "is_correct": false
+                },
+                {
+                  "text": "Saturn's moons move according to no known physical laws at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both events are equally impossible to predict in advance",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about the difference between permanent scientific knowledge and live, ongoing events.",
               "explanation_text": "Unlike topics covering permanent, settled knowledge (like trigonometry or Newton's Laws), this topic covers live, ongoing events that keep changing - so it's refreshed periodically rather than staying fixed, and it explicitly states when it was last updated.",
               "options": [
-                {"text": "It covers live, changing events rather than permanent, settled knowledge", "is_correct": true},
-                {"text": "It is actually identical in design to every other topic, with no real difference", "is_correct": false},
-                {"text": "It only contains questions with no correct answer", "is_correct": false},
-                {"text": "It is not really about astronomy at all", "is_correct": false}
+                {
+                  "text": "It covers live, changing events rather than permanent, settled knowledge",
+                  "is_correct": true
+                },
+                {
+                  "text": "It is actually identical in design to every other topic, with no real difference",
+                  "is_correct": false
+                },
+                {
+                  "text": "It only contains questions with no correct answer",
+                  "is_correct": false
+                },
+                {
+                  "text": "It is not really about astronomy at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what piece of information on this topic tells you how trustworthy it currently is.",
               "explanation_text": "Check this topic's stated 'last updated' date, and if it's been a while, verify the specific fact against a current, authoritative source like NASA's own news pages - exactly the same due diligence you'd apply to any other time-sensitive information.",
               "options": [
-                {"text": "Check the 'last updated' date and verify against a current source if it's old", "is_correct": true},
-                {"text": "Assume it is permanently accurate, exactly like the other topics on this platform", "is_correct": false},
-                {"text": "Ignore the content entirely, since current affairs can never be trusted at all", "is_correct": false},
-                {"text": "Only trust it if it matches something you already believed beforehand", "is_correct": false}
+                {
+                  "text": "Check the 'last updated' date and verify against a current source if it's old",
+                  "is_correct": true
+                },
+                {
+                  "text": "Assume it is permanently accurate, exactly like the other topics on this platform",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ignore the content entirely, since current affairs can never be trusted at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only trust it if it matches something you already believed beforehand",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about what Artemis II tested, and what the next logical step in that campaign would be.",
               "explanation_text": "Artemis III is planned to land astronauts on the lunar surface - Artemis II was a crewed flyby test of the same systems (SLS rocket, Orion spacecraft) needed to safely carry out that landing.",
               "options": [
-                {"text": "Landing astronauts on the lunar surface", "is_correct": true},
-                {"text": "Sending the first robotic probe to Mars", "is_correct": false},
-                {"text": "Building a permanent space station orbiting Venus", "is_correct": false},
-                {"text": "Retiring the International Space Station", "is_correct": false}
+                {
+                  "text": "Landing astronauts on the lunar surface",
+                  "is_correct": true
+                },
+                {
+                  "text": "Sending the first robotic probe to Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "Building a permanent space station orbiting Venus",
+                  "is_correct": false
+                },
+                {
+                  "text": "Retiring the International Space Station",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Think about the realistic likelihood that fast-moving figures, like Saturn's exact moon count, have changed in that time.",
               "explanation_text": "The most reasonable assumption is that some specific, fast-moving figures (like Saturn's exact moon count, or which missions are currently active) have likely changed, even if the broader story context remains a useful historical record - which is exactly why checking a current source before relying on specific numbers is the responsible approach.",
               "options": [
-                {"text": "Some specific figures have likely changed and should be verified against a current source", "is_correct": true},
-                {"text": "Every fact is still guaranteed to be exactly accurate, with no need for double-checking", "is_correct": false},
-                {"text": "The entire topic would be automatically deleted after exactly one year", "is_correct": false},
-                {"text": "Nothing in astronomy ever changes, so no verification would ever be necessary", "is_correct": false}
+                {
+                  "text": "Some specific figures have likely changed and should be verified against a current source",
+                  "is_correct": true
+                },
+                {
+                  "text": "Every fact is still guaranteed to be exactly accurate, with no need for double-checking",
+                  "is_correct": false
+                },
+                {
+                  "text": "The entire topic would be automatically deleted after exactly one year",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nothing in astronomy ever changes, so no verification would ever be necessary",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about the specific piece of information built into this topic's own description, designed for exactly this purpose.",
               "explanation_text": "Check the 'Last updated' date stated at the top of this topic first. If it's been more than a few months, verify the specific fact you need directly against a current, authoritative source like NASA's own news pages, rather than assuming this topic is automatically as current as the platform's permanent, evergreen content.",
               "options": [
-                {"text": "The topic's stated 'last updated' date, then verify against a current source if it's old", "is_correct": true},
-                {"text": "Nothing - this topic is exactly as permanently reliable as every other topic here", "is_correct": false},
-                {"text": "Only the total number of questions in the topic", "is_correct": false},
-                {"text": "Whether the topic's diagram uses your favorite color", "is_correct": false}
+                {
+                  "text": "The topic's stated 'last updated' date, then verify against a current source if it's old",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nothing - this topic is exactly as permanently reliable as every other topic here",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the total number of questions in the topic",
+                  "is_correct": false
+                },
+                {
+                  "text": "Whether the topic's diagram uses your favorite color",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "current"
         }
       ]
     }

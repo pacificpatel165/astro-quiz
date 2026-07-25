@@ -46,10 +46,26 @@
           "space_mission_url": "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
           "mission_fun_fact": "The 'Sapphire Canyon' sample from Cheyava Falls is one of more than two dozen rock and regolith samples Perseverance has collected and cached on Mars's surface, awaiting a future Mars Sample Return mission that could bring them to Earth for far more detailed laboratory analysis.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Chemistry - Biomolecules)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Mars 2020: Perseverance Rover", "url": "https://science.nasa.gov/mission/mars-2020-perseverance/", "category": "External"},
-            {"title": "Murchison Meteorite - Wikipedia", "url": "https://en.wikipedia.org/wiki/Murchison_meteorite", "category": "External"},
-            {"title": "Biosignature - Wikipedia", "url": "https://en.wikipedia.org/wiki/Biosignature", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Biomolecules)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Mars 2020: Perseverance Rover",
+              "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+              "category": "External"
+            },
+            {
+              "title": "Murchison Meteorite - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Murchison_meteorite",
+              "category": "External"
+            },
+            {
+              "title": "Biosignature - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Biosignature",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "NASA described the Cheyava Falls sample as containing a 'potential biosignature' rather than confirmed evidence of past life, even after rigorous peer review and publication in Nature. Why would scientists choose this cautious, qualified language instead of a more definitive claim?",
           "challenge_answer_text": "Because the chemical patterns observed could conceivably also be produced by non-biological (abiotic) processes, and ruling out every plausible non-biological explanation with complete confidence would require far more detailed analysis than a rover on Mars can currently perform.",
@@ -83,10 +99,22 @@
               "hint_text": "Think about the two specific functional groups that define this class of molecule.",
               "explanation_text": "An amino acid contains both an amino group and a carboxyl group - this specific combination of functional groups is what defines the class and allows amino acids to link together, forming proteins.",
               "options": [
-                {"text": "Both an amino group and a carboxyl group", "is_correct": true},
-                {"text": "Only a carboxyl group, with no amino group", "is_correct": false},
-                {"text": "Only metal ions, with no organic functional groups", "is_correct": false},
-                {"text": "No functional groups of any kind", "is_correct": false}
+                {
+                  "text": "Both an amino group and a carboxyl group",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only a carboxyl group, with no amino group",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only metal ions, with no organic functional groups",
+                  "is_correct": false
+                },
+                {
+                  "text": "No functional groups of any kind",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about the specific class of biologically relevant molecule this meteorite is famous for containing.",
               "explanation_text": "The Murchison meteorite was found to contain more than 70 different amino acids - a landmark discovery showing these molecules can form through non-biological processes in space.",
               "options": [
-                {"text": "More than 70 different amino acids", "is_correct": true},
-                {"text": "Fully formed, living microbial cells", "is_correct": false},
-                {"text": "No organic molecules of any kind", "is_correct": false},
-                {"text": "Only pure metallic elements, with no organic content", "is_correct": false}
+                {
+                  "text": "More than 70 different amino acids",
+                  "is_correct": true
+                },
+                {
+                  "text": "Fully formed, living microbial cells",
+                  "is_correct": false
+                },
+                {
+                  "text": "No organic molecules of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only pure metallic elements, with no organic content",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about what this discovery implies about how amino acids can form, without any living organism involved.",
               "explanation_text": "This discovery showed that amino acids can form through ordinary, non-biological chemistry occurring in space, without requiring a living organism - a key piece of evidence for astrochemistry and the study of life's chemical origins.",
               "options": [
-                {"text": "Amino acids can form through non-biological chemistry in space", "is_correct": true},
-                {"text": "The meteorite itself was a living organism", "is_correct": false},
-                {"text": "Amino acids can only ever form on Earth's surface", "is_correct": false},
-                {"text": "This discovery had no scientific significance at all", "is_correct": false}
+                {
+                  "text": "Amino acids can form through non-biological chemistry in space",
+                  "is_correct": true
+                },
+                {
+                  "text": "The meteorite itself was a living organism",
+                  "is_correct": false
+                },
+                {
+                  "text": "Amino acids can only ever form on Earth's surface",
+                  "is_correct": false
+                },
+                {
+                  "text": "This discovery had no scientific significance at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Recall the specific, carefully-chosen term NASA used to describe this finding.",
               "explanation_text": "The 'Sapphire Canyon' sample from Cheyava Falls was found to contain a potential biosignature - clues suggestive of possible past microbial life, though requiring further study before any firm conclusion.",
               "options": [
-                {"text": "A potential biosignature", "is_correct": true},
-                {"text": "Confirmed, definitively proven fossilized life", "is_correct": false},
-                {"text": "No organic material of any kind", "is_correct": false},
-                {"text": "Pure water ice with nothing else present", "is_correct": false}
+                {
+                  "text": "A potential biosignature",
+                  "is_correct": true
+                },
+                {
+                  "text": "Confirmed, definitively proven fossilized life",
+                  "is_correct": false
+                },
+                {
+                  "text": "No organic material of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "Pure water ice with nothing else present",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think about the difference between a pattern consistent with life and definitive proof of it.",
               "explanation_text": "A biosignature is a detectable chemical or physical pattern consistent with biological activity - it is not automatic proof of life, since certain non-biological processes can sometimes produce similar patterns.",
               "options": [
-                {"text": "A detectable pattern consistent with biological activity, not automatic proof", "is_correct": true},
-                {"text": "Definitive, unquestionable proof that life exists", "is_correct": false},
-                {"text": "A physical fossil of an organism", "is_correct": false},
-                {"text": "A term with no defined scientific meaning", "is_correct": false}
+                {
+                  "text": "A detectable pattern consistent with biological activity, not automatic proof",
+                  "is_correct": true
+                },
+                {
+                  "text": "Definitive, unquestionable proof that life exists",
+                  "is_correct": false
+                },
+                {
+                  "text": "A physical fossil of an organism",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined scientific meaning",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what alternative, non-biological explanation might also account for the same chemical pattern.",
               "explanation_text": "The observed chemical patterns could conceivably also be produced by non-biological (abiotic) processes, and definitively ruling out every plausible non-biological explanation requires more detailed analysis than currently possible with a rover's onboard instruments alone.",
               "options": [
-                {"text": "The pattern could conceivably also be explained by non-biological processes", "is_correct": true},
-                {"text": "NASA does not believe the finding has any scientific value", "is_correct": false},
-                {"text": "The sample was later found to contain no organic material at all", "is_correct": false},
-                {"text": "This language has no particular scientific meaning or purpose", "is_correct": false}
+                {
+                  "text": "The pattern could conceivably also be explained by non-biological processes",
+                  "is_correct": true
+                },
+                {
+                  "text": "NASA does not believe the finding has any scientific value",
+                  "is_correct": false
+                },
+                {
+                  "text": "The sample was later found to contain no organic material at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This language has no particular scientific meaning or purpose",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "Recall the crater NASA selected as Perseverance's landing site.",
               "explanation_text": "The sample was found in Jezero Crater, the site chosen for Perseverance's landing due to evidence of an ancient river delta and lake environment - considered a strong candidate for having once been habitable.",
               "options": [
-                {"text": "Jezero Crater", "is_correct": true},
-                {"text": "The lunar surface, not Mars at all", "is_correct": false},
-                {"text": "The rings of Saturn", "is_correct": false},
-                {"text": "Deep inside Jupiter's atmosphere", "is_correct": false}
+                {
+                  "text": "Jezero Crater",
+                  "is_correct": true
+                },
+                {
+                  "text": "The lunar surface, not Mars at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "The rings of Saturn",
+                  "is_correct": false
+                },
+                {
+                  "text": "Deep inside Jupiter's atmosphere",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about the scientific process that validates a significant claim before it becomes public in a major journal.",
               "explanation_text": "The findings were published only after a rigorous, yearlong peer-review process, in which other scientists carefully scrutinized the Mars 2020 team's methods and conclusions before the results were considered ready for publication.",
               "options": [
-                {"text": "A rigorous, yearlong peer-review process", "is_correct": true},
-                {"text": "No review process of any kind was conducted", "is_correct": false},
-                {"text": "A single scientist's personal approval, with no further review", "is_correct": false},
-                {"text": "A public vote conducted by the general population", "is_correct": false}
+                {
+                  "text": "A rigorous, yearlong peer-review process",
+                  "is_correct": true
+                },
+                {
+                  "text": "No review process of any kind was conducted",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single scientist's personal approval, with no further review",
+                  "is_correct": false
+                },
+                {
+                  "text": "A public vote conducted by the general population",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about what kind of detailed analysis is possible in a laboratory but not with a rover alone.",
               "explanation_text": "A future Mars Sample Return mission could bring the Cheyava Falls sample (and other collected samples) to Earth, where far more thorough, detailed laboratory analysis than any rover instrument can perform might help settle the question with much greater confidence.",
               "options": [
-                {"text": "A future Mars Sample Return mission bringing the sample to Earth for detailed analysis", "is_correct": true},
-                {"text": "Nothing further can ever be done to investigate this sample", "is_correct": false},
-                {"text": "Simply waiting a longer period of time, with no further investigation", "is_correct": false},
-                {"text": "Sending a different rover to a completely unrelated location", "is_correct": false}
+                {
+                  "text": "A future Mars Sample Return mission bringing the sample to Earth for detailed analysis",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nothing further can ever be done to investigate this sample",
+                  "is_correct": false
+                },
+                {
+                  "text": "Simply waiting a longer period of time, with no further investigation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Sending a different rover to a completely unrelated location",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about the scale of the claim's significance, and the scientific principle connecting significance to required evidence.",
               "explanation_text": "Confirming past life on another planet would be one of the most significant scientific discoveries in human history - and extraordinary claims of this magnitude generally require correspondingly extraordinary, rigorous evidence, ruling out all plausible alternative explanations before being widely accepted.",
               "options": [
-                {"text": "Extraordinary claims of this magnitude require correspondingly rigorous, extraordinary evidence", "is_correct": true},
-                {"text": "This particular claim actually requires no special standard of evidence at all", "is_correct": false},
-                {"text": "Scientists are simply being unnecessarily overcautious for no real reason", "is_correct": false},
-                {"text": "All scientific claims, regardless of significance, require exactly the same evidence standard", "is_correct": false}
+                {
+                  "text": "Extraordinary claims of this magnitude require correspondingly rigorous, extraordinary evidence",
+                  "is_correct": true
+                },
+                {
+                  "text": "This particular claim actually requires no special standard of evidence at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Scientists are simply being unnecessarily overcautious for no real reason",
+                  "is_correct": false
+                },
+                {
+                  "text": "All scientific claims, regardless of significance, require exactly the same evidence standard",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about the difference between finding life's basic chemical ingredients and finding life itself.",
               "explanation_text": "No - finding amino acids (life's basic chemical building blocks) shows only that these ingredients can form naturally and are likely common; it says nothing directly about whether those ingredients ever actually assembled into living organisms, which is a separate and much more complex question.",
               "options": [
-                {"text": "No - finding life's basic ingredients does not confirm that life itself has actually formed", "is_correct": true},
-                {"text": "Yes - this discovery proves complex life is common throughout the universe", "is_correct": false},
-                {"text": "Yes, but only for planets identical to Earth", "is_correct": false},
-                {"text": "This discovery has no bearing on questions about life's distribution at all", "is_correct": false}
+                {
+                  "text": "No - finding life's basic ingredients does not confirm that life itself has actually formed",
+                  "is_correct": true
+                },
+                {
+                  "text": "Yes - this discovery proves complex life is common throughout the universe",
+                  "is_correct": false
+                },
+                {
+                  "text": "Yes, but only for planets identical to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "This discovery has no bearing on questions about life's distribution at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what each discovery actually demonstrated - a chemical building block, versus a possible sign of biological activity itself.",
               "explanation_text": "The Murchison meteorite demonstrated that amino acids (life's chemical building blocks) can form naturally without biology being involved, while Cheyava Falls provided a potential biosignature - chemical patterns that might specifically suggest past biological activity itself, a more direct (though still unconfirmed) connection to life.",
               "options": [
-                {"text": "Murchison showed life's building blocks can form abiotically; Cheyava Falls hints at possible biological activity itself", "is_correct": true},
-                {"text": "Both discoveries are functionally identical, with no meaningful difference", "is_correct": false},
-                {"text": "Murchison confirmed life on Mars; Cheyava Falls found only simple amino acids", "is_correct": false},
-                {"text": "Neither discovery has any connection to questions about life's origins", "is_correct": false}
+                {
+                  "text": "Murchison showed life's building blocks can form abiotically; Cheyava Falls hints at possible biological activity itself",
+                  "is_correct": true
+                },
+                {
+                  "text": "Both discoveries are functionally identical, with no meaningful difference",
+                  "is_correct": false
+                },
+                {
+                  "text": "Murchison confirmed life on Mars; Cheyava Falls found only simple amino acids",
+                  "is_correct": false
+                },
+                {
+                  "text": "Neither discovery has any connection to questions about life's origins",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about how new evidence should update an existing tentative, cautious conclusion.",
               "explanation_text": "If a fully sufficient non-biological explanation is identified, the scientifically appropriate response is to update the earlier 'potential biosignature' conclusion accordingly - this is exactly why the cautious, provisional language was used in the first place, allowing conclusions to be revised as new evidence becomes available.",
               "options": [
-                {"text": "The earlier 'potential biosignature' conclusion should be updated to reflect the new evidence", "is_correct": true},
-                {"text": "The original finding should be considered permanently, unconditionally true regardless of new evidence", "is_correct": false},
-                {"text": "This new evidence should simply be ignored entirely", "is_correct": false},
-                {"text": "The rover itself would need to be considered unreliable from that point onward", "is_correct": false}
+                {
+                  "text": "The earlier 'potential biosignature' conclusion should be updated to reflect the new evidence",
+                  "is_correct": true
+                },
+                {
+                  "text": "The original finding should be considered permanently, unconditionally true regardless of new evidence",
+                  "is_correct": false
+                },
+                {
+                  "text": "This new evidence should simply be ignored entirely",
+                  "is_correct": false
+                },
+                {
+                  "text": "The rover itself would need to be considered unreliable from that point onward",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Recall the term for chains of amino acids, central to your Biomolecules chapter.",
               "explanation_text": "Chains of amino acids linked by peptide bonds form proteins - the molecular machinery responsible for most of a cell's structure and function, making amino acids their essential building blocks.",
               "options": [
-                {"text": "Proteins", "is_correct": true},
-                {"text": "Carbohydrates", "is_correct": false},
-                {"text": "Nucleic acids", "is_correct": false},
-                {"text": "Lipids", "is_correct": false}
+                {
+                  "text": "Proteins",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carbohydrates",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nucleic acids",
+                  "is_correct": false
+                },
+                {
+                  "text": "Lipids",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about what alternative explanation still needs to be ruled out, and what level of evidence such a significant claim demands.",
               "explanation_text": "The observed chemical patterns could conceivably also be produced by non-biological (abiotic) processes, and confirming actual past life is an extraordinary claim requiring correspondingly rigorous evidence - so scientists use cautious, precise language until every plausible non-biological explanation has been carefully ruled out, likely requiring detailed laboratory analysis beyond what a Mars rover alone can currently provide.",
               "options": [
-                {"text": "Non-biological explanations haven't been fully ruled out, and this claim demands extraordinary evidence", "is_correct": true},
-                {"text": "The scientists involved were not confident in their own data collection methods", "is_correct": false},
-                {"text": "NASA policy requires vague language for all discoveries, regardless of confidence", "is_correct": false},
-                {"text": "This finding was actually considered scientifically unimportant", "is_correct": false}
+                {
+                  "text": "Non-biological explanations haven't been fully ruled out, and this claim demands extraordinary evidence",
+                  "is_correct": true
+                },
+                {
+                  "text": "The scientists involved were not confident in their own data collection methods",
+                  "is_correct": false
+                },
+                {
+                  "text": "NASA policy requires vague language for all discoveries, regardless of confidence",
+                  "is_correct": false
+                },
+                {
+                  "text": "This finding was actually considered scientifically unimportant",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "medium"
         }
       ]
     }

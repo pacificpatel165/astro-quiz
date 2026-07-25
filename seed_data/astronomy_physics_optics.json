@@ -46,10 +46,26 @@
           "space_mission_url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
           "mission_fun_fact": "Each of Webb's mirror segments is roughly the size of a coffee table, made of lightweight beryllium, and coated with a layer of gold so thin that all 18 segments together use only about the amount of gold found in a golf-ball-sized sphere.",
           "references": [
-            {"title": "NCERT Official Textbook Portal (Physics - Ray Optics and Optical Instruments)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
-            {"title": "NASA - Webb's Mirrors", "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/", "category": "External"},
-            {"title": "NASA - Honeycomb Mirrors Make Webb the Most Powerful Space Telescope", "url": "https://www.nasa.gov/image-article/honeycomb-mirrors-make-nasas-webb-most-powerful-space-telescope/", "category": "External"},
-            {"title": "Reflecting Telescope - Wikipedia", "url": "https://en.wikipedia.org/wiki/Reflecting_telescope", "category": "External"}
+            {
+              "title": "NCERT Official Textbook Portal (Physics - Ray Optics and Optical Instruments)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "NASA - Webb's Mirrors",
+              "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Honeycomb Mirrors Make Webb the Most Powerful Space Telescope",
+              "url": "https://www.nasa.gov/image-article/honeycomb-mirrors-make-nasas-webb-most-powerful-space-telescope/",
+              "category": "External"
+            },
+            {
+              "title": "Reflecting Telescope - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Reflecting_telescope",
+              "category": "External"
+            }
           ],
           "challenge_question_text": "Two telescopes have the exact same magnification setting, but Telescope A has a much larger mirror than Telescope B. Without any other information, which telescope will reveal fainter, more distant objects - and why doesn't magnification alone answer this?",
           "challenge_answer_text": "Telescope A, the one with the larger mirror, will reveal fainter objects - magnification alone doesn't determine this because it only controls image size, not how much light was collected to form that image in the first place.",
@@ -83,10 +99,22 @@
               "hint_text": "This is a common misconception worth correcting directly.",
               "explanation_text": "A telescope's primary job is gathering light - a larger aperture collects more photons from faint, distant objects, revealing details that simple magnification cannot provide on its own.",
               "options": [
-                {"text": "Gathering light from faint, distant objects", "is_correct": true},
-                {"text": "Making objects appear larger, above all else", "is_correct": false},
-                {"text": "Changing the color of observed objects", "is_correct": false},
-                {"text": "Increasing the speed of incoming light", "is_correct": false}
+                {
+                  "text": "Gathering light from faint, distant objects",
+                  "is_correct": true
+                },
+                {
+                  "text": "Making objects appear larger, above all else",
+                  "is_correct": false
+                },
+                {
+                  "text": "Changing the color of observed objects",
+                  "is_correct": false
+                },
+                {
+                  "text": "Increasing the speed of incoming light",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -95,10 +123,22 @@
               "hint_text": "Think about what a bigger aperture actually adds, beyond image size.",
               "explanation_text": "A larger mirror collects more light, allowing it to detect fainter and more distant objects that a smaller mirror simply cannot gather enough light from to see at all, regardless of magnification.",
               "options": [
-                {"text": "Detect fainter, more distant objects", "is_correct": true},
-                {"text": "See exactly the same objects, no differently", "is_correct": false},
-                {"text": "Only see objects that are closer, not farther", "is_correct": false},
-                {"text": "See in a completely different part of the electromagnetic spectrum, always", "is_correct": false}
+                {
+                  "text": "Detect fainter, more distant objects",
+                  "is_correct": true
+                },
+                {
+                  "text": "See exactly the same objects, no differently",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only see objects that are closer, not farther",
+                  "is_correct": false
+                },
+                {
+                  "text": "See in a completely different part of the electromagnetic spectrum, always",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -107,10 +147,22 @@
               "hint_text": "Think about the structural limitation that large lenses face.",
               "explanation_text": "Large lenses sag under their own weight, since they can only be physically supported at their edges. Mirrors, by contrast, can be supported across their entire back surface, making them practical to build much larger.",
               "options": [
-                {"text": "Mirrors can be supported across their entire back surface; lenses cannot", "is_correct": true},
-                {"text": "Lenses are more expensive to manufacture than mirrors", "is_correct": false},
-                {"text": "Mirrors can magnify images more than lenses can", "is_correct": false},
-                {"text": "Lenses cannot focus light of any kind", "is_correct": false}
+                {
+                  "text": "Mirrors can be supported across their entire back surface; lenses cannot",
+                  "is_correct": true
+                },
+                {
+                  "text": "Lenses are more expensive to manufacture than mirrors",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mirrors can magnify images more than lenses can",
+                  "is_correct": false
+                },
+                {
+                  "text": "Lenses cannot focus light of any kind",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -119,10 +171,22 @@
               "hint_text": "Think about a very practical, physical constraint related to getting the mirror into space.",
               "explanation_text": "A single 6.5-meter mirror would not fit inside any available rocket fairing. The segmented design allows the mirror to fold up for launch, then unfold and align precisely once in space.",
               "options": [
-                {"text": "A single mirror that large would not fit inside any rocket", "is_correct": true},
-                {"text": "Segmented mirrors are simply cheaper to manufacture, with no other reason", "is_correct": false},
-                {"text": "Hexagonal segments reflect more light than any other shape, regardless of size", "is_correct": false},
-                {"text": "This design has no functional purpose beyond appearance", "is_correct": false}
+                {
+                  "text": "A single mirror that large would not fit inside any rocket",
+                  "is_correct": true
+                },
+                {
+                  "text": "Segmented mirrors are simply cheaper to manufacture, with no other reason",
+                  "is_correct": false
+                },
+                {
+                  "text": "Hexagonal segments reflect more light than any other shape, regardless of size",
+                  "is_correct": false
+                },
+                {
+                  "text": "This design has no functional purpose beyond appearance",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -131,10 +195,22 @@
               "hint_text": "Think specifically about the wavelength range Webb is designed to observe.",
               "explanation_text": "Gold reflects infrared light - Webb's primary observing wavelength range - more efficiently than nearly any other material, making it the ideal coating for Webb's specific scientific mission.",
               "options": [
-                {"text": "Reflects infrared light especially efficiently", "is_correct": true},
-                {"text": "Is the lightest possible metal available", "is_correct": false},
-                {"text": "Is simply the least expensive coating option", "is_correct": false},
-                {"text": "Prevents the mirror from ever needing cleaning", "is_correct": false}
+                {
+                  "text": "Reflects infrared light especially efficiently",
+                  "is_correct": true
+                },
+                {
+                  "text": "Is the lightest possible metal available",
+                  "is_correct": false
+                },
+                {
+                  "text": "Is simply the least expensive coating option",
+                  "is_correct": false
+                },
+                {
+                  "text": "Prevents the mirror from ever needing cleaning",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -143,10 +219,22 @@
               "hint_text": "Think about what kind of obstacles infrared's longer wavelength lets it get around.",
               "explanation_text": "Infrared light's longer wavelength lets it pass around small dust particles rather than being scattered or absorbed by them, allowing it to penetrate dust clouds that completely block visible light.",
               "options": [
-                {"text": "Penetrate dust clouds that block visible light", "is_correct": true},
-                {"text": "Travel faster than visible light", "is_correct": false},
-                {"text": "Only be detected by the human eye", "is_correct": false},
-                {"text": "Reflect off of pure vacuum with no material present", "is_correct": false}
+                {
+                  "text": "Penetrate dust clouds that block visible light",
+                  "is_correct": true
+                },
+                {
+                  "text": "Travel faster than visible light",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only be detected by the human eye",
+                  "is_correct": false
+                },
+                {
+                  "text": "Reflect off of pure vacuum with no material present",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -155,10 +243,22 @@
               "hint_text": "This is a distinct telescope property from light-gathering power, though it's also improved by a larger aperture.",
               "explanation_text": "This property is called resolving power (or resolution) - the ability to distinguish fine detail and closely-spaced objects. Like light-gathering power, resolving power also improves with larger aperture, but it's a conceptually distinct capability from simply collecting more light.",
               "options": [
-                {"text": "Resolving power", "is_correct": true},
-                {"text": "Magnification", "is_correct": false},
-                {"text": "Focal length", "is_correct": false},
-                {"text": "Exposure time", "is_correct": false}
+                {
+                  "text": "Resolving power",
+                  "is_correct": true
+                },
+                {
+                  "text": "Magnification",
+                  "is_correct": false
+                },
+                {
+                  "text": "Focal length",
+                  "is_correct": false
+                },
+                {
+                  "text": "Exposure time",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -167,10 +267,22 @@
               "hint_text": "Think about the relationship between a larger mirror and its light-gathering ability.",
               "explanation_text": "With a significantly larger mirror, Webb gathers substantially more light than Hubble, giving it the ability to detect fainter and more distant objects - a direct consequence of aperture, independent of any other design differences.",
               "options": [
-                {"text": "Gather substantially more light than Hubble", "is_correct": true},
-                {"text": "Gather exactly the same amount of light as Hubble", "is_correct": false},
-                {"text": "Gather less light than Hubble", "is_correct": false},
-                {"text": "Mirror size has no effect on light-gathering ability at all", "is_correct": false}
+                {
+                  "text": "Gather substantially more light than Hubble",
+                  "is_correct": true
+                },
+                {
+                  "text": "Gather exactly the same amount of light as Hubble",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gather less light than Hubble",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mirror size has no effect on light-gathering ability at all",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -179,10 +291,22 @@
               "hint_text": "Think about how incoming parallel light rays are redirected toward a single point.",
               "explanation_text": "A concave mirror reflects incoming light rays so that they converge toward a single focal point, where the image is formed - this focusing action is the basis of every reflecting telescope.",
               "options": [
-                {"text": "Focusing incoming light rays to a single focal point", "is_correct": true},
-                {"text": "Scattering incoming light randomly in all directions", "is_correct": false},
-                {"text": "Absorbing all incoming light completely", "is_correct": false},
-                {"text": "Converting light into a completely different type of wave", "is_correct": false}
+                {
+                  "text": "Focusing incoming light rays to a single focal point",
+                  "is_correct": true
+                },
+                {
+                  "text": "Scattering incoming light randomly in all directions",
+                  "is_correct": false
+                },
+                {
+                  "text": "Absorbing all incoming light completely",
+                  "is_correct": false
+                },
+                {
+                  "text": "Converting light into a completely different type of wave",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -191,10 +315,22 @@
               "hint_text": "Think about what happens if you try to magnify an image built from too little collected light.",
               "explanation_text": "Magnifying an image built from too little collected light simply produces a larger, blurrier, fainter image - it cannot add detail or reveal objects that weren't bright enough to be captured in the first place. Aperture, not magnification, fundamentally limits what a telescope can actually detect.",
               "options": [
-                {"text": "Magnification cannot reveal detail that wasn't captured due to insufficient light-gathering", "is_correct": true},
-                {"text": "Magnification and aperture are always exactly proportional to each other", "is_correct": false},
-                {"text": "Aperture size has no real effect on telescope performance", "is_correct": false},
-                {"text": "Higher magnification always automatically means a larger aperture", "is_correct": false}
+                {
+                  "text": "Magnification cannot reveal detail that wasn't captured due to insufficient light-gathering",
+                  "is_correct": true
+                },
+                {
+                  "text": "Magnification and aperture are always exactly proportional to each other",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aperture size has no real effect on telescope performance",
+                  "is_correct": false
+                },
+                {
+                  "text": "Higher magnification always automatically means a larger aperture",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -203,10 +339,22 @@
               "hint_text": "Think about what needs to happen after the segments unfold in space, for them to work as a single mirror.",
               "explanation_text": "The actuators allow extremely precise, fine-tuned adjustment of each segment's position, angle, and curvature - essential for aligning all 18 segments so they act together as one seamless, correctly focused mirror.",
               "options": [
-                {"text": "Precisely align each segment's position, angle, and curvature", "is_correct": true},
-                {"text": "Change the color of each individual segment", "is_correct": false},
-                {"text": "Physically launch the segments away from the telescope", "is_correct": false},
-                {"text": "Cool the segments down to absolute zero", "is_correct": false}
+                {
+                  "text": "Precisely align each segment's position, angle, and curvature",
+                  "is_correct": true
+                },
+                {
+                  "text": "Change the color of each individual segment",
+                  "is_correct": false
+                },
+                {
+                  "text": "Physically launch the segments away from the telescope",
+                  "is_correct": false
+                },
+                {
+                  "text": "Cool the segments down to absolute zero",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -215,10 +363,22 @@
               "hint_text": "Think about what wavelength range each telescope specializes in, and why that matters for different science goals.",
               "explanation_text": "Hubble specializes in visible and ultraviolet light, complementing Webb's infrared focus - different wavelength ranges reveal different phenomena, so the two telescopes provide scientifically complementary, not redundant, views of the universe.",
               "options": [
-                {"text": "It specializes in visible/ultraviolet light, complementing Webb's infrared focus", "is_correct": true},
-                {"text": "Hubble's mirror is actually larger than Webb's in practice", "is_correct": false},
-                {"text": "Hubble has become entirely obsolete and provides no further value", "is_correct": false},
-                {"text": "Aperture size has no bearing on a telescope's scientific usefulness", "is_correct": false}
+                {
+                  "text": "It specializes in visible/ultraviolet light, complementing Webb's infrared focus",
+                  "is_correct": true
+                },
+                {
+                  "text": "Hubble's mirror is actually larger than Webb's in practice",
+                  "is_correct": false
+                },
+                {
+                  "text": "Hubble has become entirely obsolete and provides no further value",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aperture size has no bearing on a telescope's scientific usefulness",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -227,10 +387,22 @@
               "hint_text": "Think about which property actually determines whether faint, distant objects can be detected at all.",
               "explanation_text": "This is incorrect - light-gathering power (aperture), not magnification, determines whether a faint object can be detected at all. A telescope with a larger mirror but modest magnification can reveal objects a smaller, higher-magnification telescope simply cannot see, no matter how much it zooms in on empty darkness.",
               "options": [
-                {"text": "Incorrect - aperture (light-gathering power), not magnification, determines what can be detected", "is_correct": true},
-                {"text": "Correct - magnification alone always determines a telescope's overall quality", "is_correct": false},
-                {"text": "Correct, but only for telescopes observing in visible light", "is_correct": false},
-                {"text": "Neither magnification nor aperture matters for telescope performance", "is_correct": false}
+                {
+                  "text": "Incorrect - aperture (light-gathering power), not magnification, determines what can be detected",
+                  "is_correct": true
+                },
+                {
+                  "text": "Correct - magnification alone always determines a telescope's overall quality",
+                  "is_correct": false
+                },
+                {
+                  "text": "Correct, but only for telescopes observing in visible light",
+                  "is_correct": false
+                },
+                {
+                  "text": "Neither magnification nor aperture matters for telescope performance",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -239,10 +411,22 @@
               "hint_text": "Apply the core light-gathering-power principle directly to this comparison.",
               "explanation_text": "Telescope A, with the larger mirror, will reveal fainter objects - its greater light-gathering power lets it detect objects too dim for Telescope B to capture at all, regardless of their identical magnification settings.",
               "options": [
-                {"text": "Telescope A (larger mirror)", "is_correct": true},
-                {"text": "Telescope B (smaller mirror)", "is_correct": false},
-                {"text": "Both will reveal exactly the same objects", "is_correct": false},
-                {"text": "Magnification alone determines this, not mirror size", "is_correct": false}
+                {
+                  "text": "Telescope A (larger mirror)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Telescope B (smaller mirror)",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both will reveal exactly the same objects",
+                  "is_correct": false
+                },
+                {
+                  "text": "Magnification alone determines this, not mirror size",
+                  "is_correct": false
+                }
               ]
             },
             {
@@ -251,14 +435,27 @@
               "hint_text": "Think about what magnification actually controls, versus what determines whether faint light was captured in the first place.",
               "explanation_text": "Magnification only controls how large the already-captured image appears - it cannot add detail or reveal objects that were never bright enough to be detected in the first place. Aperture (mirror size) determines how much light is gathered, which is what ultimately limits what a telescope can detect, independent of magnification.",
               "options": [
-                {"text": "Magnification only enlarges an already-captured image; it cannot reveal objects too faint to be detected in the first place", "is_correct": true},
-                {"text": "Magnification and light-gathering power are actually the exact same physical property", "is_correct": false},
-                {"text": "Larger mirrors always reduce a telescope's magnification capability", "is_correct": false},
-                {"text": "Magnification has no real function in any telescope design", "is_correct": false}
+                {
+                  "text": "Magnification only enlarges an already-captured image; it cannot reveal objects too faint to be detected in the first place",
+                  "is_correct": true
+                },
+                {
+                  "text": "Magnification and light-gathering power are actually the exact same physical property",
+                  "is_correct": false
+                },
+                {
+                  "text": "Larger mirrors always reduce a telescope's magnification capability",
+                  "is_correct": false
+                },
+                {
+                  "text": "Magnification has no real function in any telescope design",
+                  "is_correct": false
+                }
               ],
               "is_challenge": true
             }
-          ]
+          ],
+          "content_tier": "strong"
         }
       ]
     }

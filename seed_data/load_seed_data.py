@@ -9,14 +9,15 @@ Run with:  uv run python seed_data/load_seed_data.py
 (In production, seeding instead happens automatically and only once,
 via AUTO_SEED=true - see app/bootstrap.py and DEPLOYMENT.md.)
 """
+
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from app import create_app
-from app.models import Subject, Question
-from app.bootstrap import load_seed_file, SEED_DIR, SEED_FILES
+from app.bootstrap import SEED_DIR, SEED_FILES, load_seed_file
+from app.models import Question, Subject
 
 
 def main():
@@ -35,7 +36,9 @@ def main():
             print(f"Subject: {subject.name}")
             for topic in subject.topics:
                 q_count = Question.query.filter_by(topic_id=topic.id).count()
-                print(f"  - {topic.name} (Class {topic.class_level}): {q_count} questions")
+                print(
+                    f"  - {topic.name} (Class {topic.class_level}): {q_count} questions"
+                )
 
 
 if __name__ == "__main__":
