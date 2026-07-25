@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "Black Holes & Exotic Objects",
+          "class_level": "12",
+          "description": "What a black hole actually is, how scientists photographed the unphotographable in 2019, and why every large galaxy - including our own - has one of these monsters at its center.",
+          "motivation_text": "In 2019, humanity did something that had been called physically impossible for decades: took a picture of a black hole. This topic connects directly back to escape velocity from Gravitation and stellar collapse from Life Cycle of Stars - a black hole isn't some separate exotic idea, it's simply what happens when both of those concepts get pushed to their absolute extreme.",
+          "curiosity_questions": [
+            "If light can't escape a black hole, how did scientists manage to take an actual picture of one in 2019?",
+            "Could you survive falling into a black hole, even for a few seconds?",
+            "Nearly every large galaxy, including our own Milky Way, seems to have a supermassive black hole at its center. Is that really a coincidence?",
+            "If black holes are completely invisible by definition, how did scientists know they existed at all before 2019?",
+            "Could our Sun ever become a black hole?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Escape velocity, taken to the extreme",
+              "text": "Every massive object has an escape velocity - the minimum speed needed to break completely free of its gravity. A black hole forms when so much mass gets crushed into so small a volume that its escape velocity exceeds the speed of light itself. Since nothing can travel faster than light, literally nothing - not even light - can ever escape."
+            },
+            {
+              "title": "Step 2 - The event horizon is the point of no return",
+              "text": "The event horizon isn't a physical surface you could touch - it's simply the boundary marking where escape velocity exactly equals the speed of light. Cross it, in any direction, at any speed, and there is no possible trajectory that gets you back out."
+            },
+            {
+              "title": "Step 3 - Black holes come in very different sizes",
+              "text": "Stellar-mass black holes form when a sufficiently massive star's core collapses at the end of its life, exactly as covered in the Life Cycle of Stars topic. Supermassive black holes - millions to billions of times the Sun's mass - sit at the centers of nearly every large galaxy, including our own Milky Way's Sagittarius A*, though exactly how they grew so enormous remains an active area of research."
+            },
+            {
+              "title": "Step 4 - Seeing the unseeable",
+              "text": "You can never photograph a black hole directly - by definition, it's black. What the Event Horizon Telescope actually captured in 2019 was the glowing ring of superheated gas swirling just outside the black hole, silhouetting its dark shadow against that light. It was the first direct visual proof that black holes really do look the way Einstein's equations, written over a century earlier, predicted."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 220\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"220\" fill=\"#0b1020\"/><circle cx=\"240\" cy=\"110\" r=\"90\" fill=\"none\" stroke=\"#f5c542\" stroke-width=\"3\" opacity=\"0.7\"/><text x=\"180\" y=\"30\" font-size=\"11\" fill=\"#f5c542\">Glowing accretion disk (hot gas)</text><circle cx=\"240\" cy=\"110\" r=\"38\" fill=\"#000\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"195\" y=\"115\" font-size=\"10\" fill=\"#7dd3fc\">Event horizon</text><text x=\"210\" y=\"180\" font-size=\"10\" fill=\"#9aa0a6\">Nothing that crosses this boundary can ever leave</text><text x=\"10\" y=\"210\" font-size=\"10\" fill=\"#9aa0a6\">What EHT actually photographed: the glowing ring, not the black hole itself</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/eht_blackhole.jpg",
+              "caption": "The historic first-ever direct image of a black hole - the supermassive black hole M87*, 6.5 billion times the Sun's mass, captured by the Event Horizon Telescope in 2019. The dark center is the black hole's shadow; the glowing ring is superheated gas at the event horizon.",
+              "credit": "Credit: Event Horizon Telescope Collaboration"
+            }
+          ],
+          "space_mission_title": "The Event Horizon Telescope (EHT)",
+          "space_mission_text": "The EHT isn't a single telescope - it's a network of radio telescopes spread across the entire planet, from the South Pole to Spain, synchronized with atomic clocks to work together as one virtual telescope roughly the size of Earth itself. In April 2017, this planet-scale instrument gathered the data that, after two years of processing, produced the historic first image of M87* in 2019 - followed by an image of our own galaxy's Sagittarius A* in 2022.",
+          "space_mission_url": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/how-scientists-captured-the-first-image-of-a-black-hole/",
+          "mission_fun_fact": "Capturing the black hole image required so much data - about 5 petabytes - that it couldn't be sent over the internet. It had to be physically flown around the world on hard drives.",
+          "references": [
+            {"title": "NASA - Black Holes", "url": "https://science.nasa.gov/universe/black-holes/", "category": "External"},
+            {"title": "NASA JPL - How Scientists Captured the First Image of a Black Hole", "url": "https://www.jpl.nasa.gov/edu/resources/teachable-moment/how-scientists-captured-the-first-image-of-a-black-hole/", "category": "External"},
+            {"title": "Event Horizon Telescope - Wikipedia", "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope", "category": "External"},
+            {"title": "Sagittarius A* - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sagittarius_A*", "category": "External"}
+          ],
+          "challenge_question_text": "Astronomers were confident Sagittarius A* was a supermassive black hole for decades before the 2022 image was ever taken. Since a black hole is invisible by definition, how could they possibly know it was there and measure its mass?",
+          "challenge_answer_text": "By tracking the orbits of stars visibly moving around it at extremely high speeds.",
+          "challenge_reasoning_text": "Astronomers spent years directly observing individual stars near the galactic center whipping around an apparently empty point in space at incredible speeds. Using the same orbital mechanics as in the Gravitation topic, those orbital speeds and distances let scientists calculate exactly how much mass the invisible object at the center must have - and the answer, millions of solar masses packed into a volume smaller than our solar system, was only possible for a black hole. This work, led by Andrea Ghez and Reinhard Genzel, won the 2020 Nobel Prize in Physics, years before the EHT ever produced a direct image.",
+          "flashcards": [
+            {
+              "front": "What is a black hole, in the simplest terms?",
+              "back": "A region of space where gravity is so strong that not even light can escape."
+            },
+            {
+              "front": "What is the event horizon?",
+              "back": "The boundary around a black hole where escape velocity exactly equals the speed of light - cross it, and there's no trajectory back out."
+            },
+            {
+              "front": "What are the two main size categories of black holes?",
+              "back": "Stellar-mass black holes (formed from a collapsed massive star's core) and supermassive black holes (millions to billions of solar masses, found at galaxy centers)."
+            },
+            {
+              "front": "What historic first happened in 2019?",
+              "back": "The Event Horizon Telescope released the first-ever direct image of a black hole: M87*, in the galaxy Messier 87."
+            },
+            {
+              "front": "What is Sagittarius A*?",
+              "back": "The supermassive black hole at the center of our own Milky Way galaxy, imaged directly by the EHT in 2022."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "A black hole is best described as:",
+              "difficulty": "easy",
+              "hint_text": "Think about what makes it fundamentally different from an ordinary, very dense star.",
+              "explanation_text": "A black hole is a region of space where gravity is so strong that not even light - the fastest thing in the universe - can escape from within a certain boundary.",
+              "options": [
+                {"text": "A region of space where gravity is so strong not even light can escape", "is_correct": true},
+                {"text": "A region of completely empty space with no gravity at all", "is_correct": false},
+                {"text": "A star that has stopped shining but still looks the same", "is_correct": false},
+                {"text": "A large cloud of dark, cold gas", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The event horizon of a black hole is:",
+              "difficulty": "easy",
+              "hint_text": "This isn't a physical surface - it's a boundary defined by a specific condition.",
+              "explanation_text": "The event horizon is the boundary around a black hole beyond which nothing - not even light - can escape, because escape velocity there equals the speed of light.",
+              "options": [
+                {"text": "The boundary beyond which nothing can escape", "is_correct": true},
+                {"text": "A solid physical surface you could stand on", "is_correct": false},
+                {"text": "The exact center point of the black hole", "is_correct": false},
+                {"text": "The outer edge of an entire galaxy", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "At the event horizon, an object's escape velocity is:",
+              "difficulty": "medium",
+              "hint_text": "Recall that this boundary is defined by comparing escape velocity to one particular universal speed.",
+              "explanation_text": "The event horizon is precisely defined as the point where escape velocity equals the speed of light - the fastest possible speed in the universe, making escape from within it impossible.",
+              "options": [
+                {"text": "Equal to the speed of light", "is_correct": true},
+                {"text": "Equal to zero", "is_correct": false},
+                {"text": "Equal to the speed of sound", "is_correct": false},
+                {"text": "Impossible to define at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Stellar-mass black holes are formed by:",
+              "difficulty": "medium",
+              "hint_text": "This connects directly to the death of a specific category of star.",
+              "explanation_text": "Stellar-mass black holes form when the core of a sufficiently massive star collapses at the end of its life, following a supernova explosion - as covered in the Life Cycle of Stars topic.",
+              "options": [
+                {"text": "The collapse of a massive star's core after a supernova", "is_correct": true},
+                {"text": "Two planets colliding with each other", "is_correct": false},
+                {"text": "A star simply running out of fuel and going dark, with no collapse", "is_correct": false},
+                {"text": "The Big Bang directly, with no stellar involvement", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Supermassive black holes are typically found:",
+              "difficulty": "easy",
+              "hint_text": "Think about where they sit relative to their host galaxy.",
+              "explanation_text": "Supermassive black holes, with masses of millions to billions of Suns, are found at the centers of nearly every large galaxy, including our own Milky Way.",
+              "options": [
+                {"text": "At the centers of large galaxies", "is_correct": true},
+                {"text": "Scattered randomly throughout interstellar space", "is_correct": false},
+                {"text": "Only inside our own solar system", "is_correct": false},
+                {"text": "Only at the exact edges of galaxies", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The supermassive black hole at the center of our own Milky Way galaxy is called:",
+              "difficulty": "easy",
+              "hint_text": "Its name comes from the constellation it appears in, viewed from Earth.",
+              "explanation_text": "Our galaxy's central supermassive black hole is named Sagittarius A* (pronounced 'Sagittarius A-star'), located in the direction of the constellation Sagittarius.",
+              "options": [
+                {"text": "Sagittarius A*", "is_correct": true},
+                {"text": "M87*", "is_correct": false},
+                {"text": "Cygnus X-1", "is_correct": false},
+                {"text": "The Crab Pulsar", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The first-ever direct image of a black hole, released in 2019, was of:",
+              "difficulty": "medium",
+              "hint_text": "This black hole is located in a different galaxy entirely, not our own.",
+              "explanation_text": "The historic first image, released in April 2019, was of M87* - the supermassive black hole at the center of the galaxy Messier 87, about 53 million light-years away.",
+              "options": [
+                {"text": "M87*, in the galaxy Messier 87", "is_correct": true},
+                {"text": "Sagittarius A*, in our own galaxy", "is_correct": false},
+                {"text": "A random, unnamed stellar-mass black hole", "is_correct": false},
+                {"text": "The Sun", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Since a black hole itself is completely invisible, what did the Event Horizon Telescope actually capture an image of?",
+              "difficulty": "medium",
+              "hint_text": "Think about what surrounds a black hole that could actually emit light.",
+              "explanation_text": "The EHT imaged the glowing ring of superheated gas swirling just outside the event horizon, which silhouettes the black hole's dark shadow - this is what created the now-famous ring-shaped image, not the black hole itself.",
+              "options": [
+                {"text": "The glowing ring of hot gas surrounding the black hole's shadow", "is_correct": true},
+                {"text": "The black hole's solid physical surface", "is_correct": false},
+                {"text": "Light escaping directly from inside the event horizon", "is_correct": false},
+                {"text": "A nearby, unrelated star", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Event Horizon Telescope achieves its extremely high resolution by:",
+              "difficulty": "medium",
+              "hint_text": "No single telescope on Earth is large enough on its own to achieve this - so how did they do it?",
+              "explanation_text": "The EHT combines multiple radio telescopes spread across the globe, synchronized with atomic clocks, to act together as one giant virtual telescope roughly the size of Earth itself - a technique called Very Long Baseline Interferometry (VLBI).",
+              "options": [
+                {"text": "Combining multiple telescopes worldwide into one Earth-sized virtual telescope", "is_correct": true},
+                {"text": "Using a single, extremely large telescope built in one location", "is_correct": false},
+                {"text": "Sending a physical probe directly into the black hole", "is_correct": false},
+                {"text": "Using ordinary binoculars from multiple countries", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Could the Sun ever become a black hole?",
+              "difficulty": "medium",
+              "hint_text": "Recall what mass range is actually required for a collapsing core to become a black hole.",
+              "explanation_text": "No - the Sun's mass is far below the threshold required to form a black hole. As covered in Life Cycle of Stars, the Sun will end its life gently, as a white dwarf, not through the kind of catastrophic collapse that produces a black hole.",
+              "options": [
+                {"text": "No - the Sun doesn't have nearly enough mass", "is_correct": true},
+                {"text": "Yes - every star eventually becomes a black hole", "is_correct": false},
+                {"text": "Yes, but only after colliding with another star", "is_correct": false},
+                {"text": "The Sun is already a black hole", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Compared to a typical stellar-mass black hole, Sagittarius A* is:",
+              "difficulty": "medium",
+              "hint_text": "Recall the vast size difference between the two categories of black holes.",
+              "explanation_text": "Sagittarius A* is a supermassive black hole, roughly 4 million times the Sun's mass - vastly more massive than a typical stellar-mass black hole, which is usually only a few to a few tens of solar masses.",
+              "options": [
+                {"text": "Vastly more massive", "is_correct": true},
+                {"text": "Roughly the same mass", "is_correct": false},
+                {"text": "Significantly less massive", "is_correct": false},
+                {"text": "Mass cannot be compared between the two categories", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Since nothing can escape a black hole to directly reveal its mass, how do astronomers typically measure it?",
+              "difficulty": "hard",
+              "hint_text": "Think about what visible objects a black hole's gravity would still influence nearby.",
+              "explanation_text": "Astronomers measure a black hole's gravitational influence on nearby visible objects - such as the orbital speeds of stars or the motion of gas around it - and use standard orbital mechanics to calculate the mass required to produce those observed motions.",
+              "options": [
+                {"text": "By observing the orbits or motion of nearby visible stars and gas", "is_correct": true},
+                {"text": "By sending a probe directly inside the event horizon and radioing back data", "is_correct": false},
+                {"text": "By directly weighing the black hole with specialized instruments", "is_correct": false},
+                {"text": "Black hole mass cannot be measured under any circumstances", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Before the 2022 direct image of Sagittarius A*, astronomers were already highly confident it was a supermassive black hole. Their confidence was based primarily on:",
+              "difficulty": "hard",
+              "hint_text": "This work, based on tracking individual stars, later won a Nobel Prize.",
+              "explanation_text": "For years, astronomers tracked individual stars orbiting an apparently empty point at the galactic center at extremely high speeds. Applying orbital mechanics to those observed orbits revealed that an enormous, invisible mass had to be concentrated there - work that won the 2020 Nobel Prize in Physics, well before any direct image existed.",
+              "options": [
+                {"text": "Observing stars orbiting an invisible point at extremely high speeds", "is_correct": true},
+                {"text": "A blurry photograph taken decades earlier", "is_correct": false},
+                {"text": "Pure theoretical speculation, with no supporting observations at all", "is_correct": false},
+                {"text": "Direct radio contact with the black hole itself", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A star's core collapses after a supernova, ending up more massive than the neutron star limit (~3 solar masses). Based on what you've learned in Life Cycle of Stars, what must this core become?",
+              "difficulty": "medium",
+              "hint_text": "Recall the three possible stellar remnants, and which one applies beyond this specific mass limit.",
+              "explanation_text": "Beyond roughly 3 solar masses, not even neutron degeneracy pressure can resist further gravitational collapse - the core must collapse into a black hole, connecting directly back to the stellar death pathways covered earlier.",
+              "options": [
+                {"text": "A black hole", "is_correct": true},
+                {"text": "A white dwarf", "is_correct": false},
+                {"text": "A new, ordinary main-sequence star", "is_correct": false},
+                {"text": "It simply stops collapsing and remains stable indefinitely", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Astronomers were confident Sagittarius A* was a supermassive black hole for years before the 2022 image existed. Given that a black hole is invisible, what is the most scientifically accurate explanation for how they knew?",
+              "difficulty": "hard",
+              "hint_text": "Think about what could be directly observed and measured, even without seeing the black hole itself.",
+              "explanation_text": "Astronomers tracked the orbits of visible stars moving at extremely high speed around an apparently empty point in space. Using orbital mechanics, the required mass to produce those exact orbital speeds and distances could only be explained by an object as massive and compact as a supermassive black hole - a conclusion reached entirely without ever directly seeing the black hole itself.",
+              "options": [
+                {"text": "By tracking the orbits of nearby stars and calculating the mass required to explain their motion", "is_correct": true},
+                {"text": "By directly photographing the black hole decades before 2022", "is_correct": false},
+                {"text": "By assuming every galaxy must have one, without any supporting evidence", "is_correct": false},
+                {"text": "By detecting radio signals broadcast from inside the black hole", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

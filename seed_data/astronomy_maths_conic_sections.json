@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        {
+          "name": "Conic Sections & Planetary Orbits",
+          "class_level": "11",
+          "description": "How the circle, ellipse, parabola, and hyperbola from your Conic Sections chapter are literally the only shapes any orbit in the universe can ever take.",
+          "motivation_text": "You've learned to derive the equations of circles, ellipses, parabolas, and hyperbolas in Class 11 Math - shapes the ancient Greeks studied as pure geometric curiosities, centuries before anyone connected them to the real universe. Here's the payoff: every single orbit that has ever existed - every planet, comet, asteroid, and spacecraft trajectory - is mathematically forced to be one of these exact four shapes. Nothing else is physically possible.",
+          "curiosity_questions": [
+            "If all bound orbits are ellipses, why do planets in diagrams often look like they travel in near-perfect circles?",
+            "'Oumuamua, a visitor from another star system, passed through our solar system in 2017 on a path that will never repeat. What shape must that path be?",
+            "Comet orbital periods range from a few years to thousands of years. What does this tell you about how varied ellipse shapes can be?",
+            "Could a spacecraft deliberately be launched on a hyperbolic path, on purpose, to leave the solar system forever?",
+            "Why does a satellite launched too slowly fall back to Earth, one launched fast enough stays in orbit, and one launched even faster escapes completely?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - One family, four shapes",
+              "text": "Slice a cone at different angles and you get a circle, an ellipse, a parabola, or a hyperbola. Ancient Greek mathematicians studied these 'conic sections' as pure geometry, with no idea they'd one day describe the paths of planets and spacecraft."
+            },
+            {
+              "title": "Step 2 - Kepler's discovery: planets trace ellipses, not circles",
+              "text": "For centuries, astronomers assumed planetary orbits were perfect circles. Kepler's breakthrough was realizing Mars's orbit fit an ellipse far better than any circle - with the Sun sitting not at the center, but at one of the ellipse's two focus points."
+            },
+            {
+              "title": "Step 3 - Eccentricity: one number describes the whole shape",
+              "text": "A conic section's eccentricity (e) precisely describes how 'stretched' it is: e=0 is a perfect circle, 0<e<1 is an ellipse, e=1 is exactly a parabola, and e>1 is a hyperbola. Earth's orbit is nearly circular (e ≈ 0.017); Halley's Comet is a long, stretched ellipse (e ≈ 0.967)."
+            },
+            {
+              "title": "Step 4 - The same math predicts escape",
+              "text": "Whether an orbit closes into an ellipse or opens into a hyperbola depends entirely on the object's total energy relative to what it's orbiting - negative total energy means a bound, closed ellipse; positive total energy means an unbound, open hyperbola. This is exactly why 'Oumuamua, arriving from interstellar space with too much energy to ever be captured, swept through our solar system on a hyperbolic path and is now gone forever."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 500 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"500\" height=\"180\" fill=\"#0b1020\"/><circle cx=\"65\" cy=\"90\" r=\"35\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><text x=\"35\" y=\"145\" font-size=\"11\" fill=\"#7dd3fc\">Circle (e=0)</text><ellipse cx=\"185\" cy=\"90\" rx=\"45\" ry=\"28\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"2\"/><text x=\"150\" y=\"145\" font-size=\"11\" fill=\"#4ade80\">Ellipse (0&lt;e&lt;1)</text><path d=\"M 260 130 Q 310 30 360 130\" fill=\"none\" stroke=\"#f5c542\" stroke-width=\"2\"/><text x=\"280\" y=\"155\" font-size=\"11\" fill=\"#f5c542\">Parabola (e=1)</text><path d=\"M 400 130 Q 430 90 400 50\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/><path d=\"M 470 130 Q 440 90 470 50\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/><text x=\"400\" y=\"155\" font-size=\"11\" fill=\"#f87171\">Hyperbola (e&gt;1)</text><text x=\"10\" y=\"15\" font-size=\"10\" fill=\"#9aa0a6\">Every possible orbit is one of these four shapes - nothing else is possible</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/eso1737b.jpg",
+              "caption": "The interstellar object 'Oumuamua (circled in blue), captured by ground-based telescopes in 2017 - the first confirmed object ever observed on a hyperbolic, unbound trajectory through our solar system.",
+              "credit": "Credit: ESO/K. Meech et al."
+            }
+          ],
+          "space_mission_title": "'Oumuamua - The First Confirmed Interstellar Visitor",
+          "space_mission_text": "Discovered in October 2017, 'Oumuamua's measured trajectory had an eccentricity of about 1.2 - definitively greater than 1, confirming it was moving on a hyperbolic path, not bound to the Sun at all. It had arrived from interstellar space, swung around the Sun once, and is now permanently leaving our solar system, never to return - a real object obeying the exact same conic-section math from this topic.",
+          "space_mission_url": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+          "mission_fun_fact": "Astronomers estimate an object like 'Oumuamua passes through the inner solar system roughly once a year - we've simply only recently gained telescopes powerful enough to actually spot them.",
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Mathematics - Conic Sections)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "NASA - 'Oumuamua", "url": "https://science.nasa.gov/solar-system/comets/oumuamua/", "category": "External"},
+            {"title": "Conic Section - Wikipedia", "url": "https://en.wikipedia.org/wiki/Conic_section", "category": "External"},
+            {"title": "Kepler's Laws of Planetary Motion - Wikipedia", "url": "https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion", "category": "External"}
+          ],
+          "challenge_question_text": "Two objects are the same distance from the Sun right now. Object A is on an elliptical orbit with eccentricity 0.9. Object B is on a hyperbolic trajectory with eccentricity 1.5. Which one will ever come back, and which one is gone forever?",
+          "challenge_answer_text": "Object A (elliptical, e=0.9) will return. Object B (hyperbolic, e=1.5) is gone forever.",
+          "challenge_reasoning_text": "Any eccentricity between 0 and 1 describes a closed, bound ellipse - no matter how stretched (e=0.9 is a very elongated ellipse, but still closed), the object must eventually swing back. Any eccentricity greater than 1 describes an open hyperbola - the object has more than enough energy to escape the Sun's gravity permanently and will never retrace its path. The single number e alone - not the distance at any one moment - tells you the object's ultimate fate.",
+          "flashcards": [
+            {
+              "front": "What are the four types of conic sections?",
+              "back": "Circle, ellipse, parabola, and hyperbola - each formed by slicing a cone at a different angle."
+            },
+            {
+              "front": "What does a conic section's eccentricity (e) measure?",
+              "back": "How 'stretched' it is: e=0 is a circle, 0<e<1 is an ellipse, e=1 is a parabola, e>1 is a hyperbola."
+            },
+            {
+              "front": "What shape do all bound planetary orbits take, according to Kepler's First Law?",
+              "back": "Ellipses, with the Sun located at one of the two focus points - not at the center."
+            },
+            {
+              "front": "What kind of orbit does an object on a hyperbolic trajectory have?",
+              "back": "An open, unbound path - the object passes by once and never returns."
+            },
+            {
+              "front": "What determines whether an orbit is a closed ellipse or an open hyperbola?",
+              "back": "The object's total energy relative to what it's orbiting: negative total energy means a bound ellipse; positive total energy means an unbound hyperbola."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Conic sections (circle, ellipse, parabola, hyperbola) are all formed by:",
+              "difficulty": "easy",
+              "hint_text": "Think about the geometric origin of the name 'conic'.",
+              "explanation_text": "All four conic sections are formed by slicing a cone at different angles - a flat cut gives a circle, a tilted cut gives an ellipse, a cut parallel to the cone's side gives a parabola, and a steep cut gives a hyperbola.",
+              "options": [
+                {"text": "Slicing a cone at different angles", "is_correct": true},
+                {"text": "Rotating a square around its center", "is_correct": false},
+                {"text": "Intersecting two straight lines", "is_correct": false},
+                {"text": "Folding a flat sheet of paper", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The eccentricity of a perfect circle is:",
+              "difficulty": "easy",
+              "hint_text": "A circle is the least 'stretched' conic section possible.",
+              "explanation_text": "A perfect circle has an eccentricity of exactly 0 - it represents the special case of an ellipse with no elongation at all.",
+              "options": [
+                {"text": "0", "is_correct": true},
+                {"text": "1", "is_correct": false},
+                {"text": "Greater than 1", "is_correct": false},
+                {"text": "Undefined", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "An ellipse always has an eccentricity that falls in the range:",
+              "difficulty": "medium",
+              "hint_text": "Think about where an ellipse sits between a circle and a parabola.",
+              "explanation_text": "An ellipse has eccentricity strictly between 0 and 1 (0 < e < 1). At e=0 it becomes a circle, and at e=1 it transitions into a parabola.",
+              "options": [
+                {"text": "Between 0 and 1", "is_correct": true},
+                {"text": "Exactly 1", "is_correct": false},
+                {"text": "Greater than 1", "is_correct": false},
+                {"text": "Between -1 and 0", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A hyperbola always has an eccentricity that is:",
+              "difficulty": "easy",
+              "hint_text": "This is the most 'open' and extreme of the four conic shapes.",
+              "explanation_text": "A hyperbola always has eccentricity greater than 1. This is the mathematical signature of an unbound, open trajectory.",
+              "options": [
+                {"text": "Greater than 1", "is_correct": true},
+                {"text": "Exactly 0", "is_correct": false},
+                {"text": "Between 0 and 1", "is_correct": false},
+                {"text": "Exactly 1", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "According to Kepler's First Law, planetary orbits are:",
+              "difficulty": "easy",
+              "hint_text": "This overturned centuries of assuming orbits were perfect circles.",
+              "explanation_text": "Kepler's First Law states that planets move in elliptical orbits, with the Sun located at one of the two foci of the ellipse - not at its center.",
+              "options": [
+                {"text": "Ellipses, with the Sun at one focus", "is_correct": true},
+                {"text": "Perfect circles, with the Sun at the center", "is_correct": false},
+                {"text": "Parabolas, with the Sun at the vertex", "is_correct": false},
+                {"text": "Random, unpredictable shapes", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Earth's orbital eccentricity is about 0.017. This means Earth's orbit is:",
+              "difficulty": "medium",
+              "hint_text": "Compare this value to the eccentricity of a perfect circle.",
+              "explanation_text": "An eccentricity of 0.017 is very close to 0, meaning Earth's orbit is nearly circular - only very slightly elongated into an ellipse.",
+              "options": [
+                {"text": "Nearly circular", "is_correct": true},
+                {"text": "Extremely elongated", "is_correct": false},
+                {"text": "A hyperbola", "is_correct": false},
+                {"text": "A perfect parabola", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Halley's Comet has an eccentricity of about 0.967. This means its orbit is:",
+              "difficulty": "medium",
+              "hint_text": "This value is very close to the boundary with a parabola.",
+              "explanation_text": "An eccentricity of 0.967 is very close to 1, meaning Halley's Comet has a highly elongated, stretched-out elliptical orbit - though still technically bound and closed, since e is still less than 1.",
+              "options": [
+                {"text": "A highly elongated ellipse", "is_correct": true},
+                {"text": "Nearly a perfect circle", "is_correct": false},
+                {"text": "An open, unbound hyperbola", "is_correct": false},
+                {"text": "Not a valid orbit at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "An object traveling on a trajectory with eccentricity exactly equal to 1 is on a:",
+              "difficulty": "medium",
+              "hint_text": "This is the exact boundary case between bound and unbound orbits.",
+              "explanation_text": "An eccentricity of exactly 1 describes a parabolic trajectory - the precise borderline case where an object has exactly enough energy to escape, with zero energy left over.",
+              "options": [
+                {"text": "Parabolic trajectory", "is_correct": true},
+                {"text": "Circular orbit", "is_correct": false},
+                {"text": "Highly elliptical but still bound orbit", "is_correct": false},
+                {"text": "Stationary position", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "An object on a hyperbolic trajectory relative to the Sun will:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether this path ever closes back on itself.",
+              "explanation_text": "An object on a hyperbolic trajectory has more than enough energy to escape the Sun's gravity - it will pass by once and permanently leave, never returning.",
+              "options": [
+                {"text": "Escape the solar system and never return", "is_correct": true},
+                {"text": "Orbit the Sun forever in a repeating loop", "is_correct": false},
+                {"text": "Crash directly into the Sun", "is_correct": false},
+                {"text": "Remain stationary relative to the Sun", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "'Oumuamua's measured orbital eccentricity was about 1.2. This confirms that it:",
+              "difficulty": "medium",
+              "hint_text": "Recall what an eccentricity above 1 means for an object's origin and fate.",
+              "explanation_text": "An eccentricity of 1.2, being greater than 1, confirms 'Oumuamua was on a hyperbolic trajectory - meaning it was never bound to the Sun and arrived from, and is now returning to, interstellar space.",
+              "options": [
+                {"text": "Is not bound to the Sun and came from another star system", "is_correct": true},
+                {"text": "Is a permanent member of our solar system", "is_correct": false},
+                {"text": "Will return to the inner solar system every few years", "is_correct": false},
+                {"text": "Has a perfectly circular orbit", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "In an elliptical planetary orbit, the Sun is located:",
+              "difficulty": "medium",
+              "hint_text": "An ellipse has two special points, and only one of them holds the Sun.",
+              "explanation_text": "The Sun sits at one of the ellipse's two focus points, not at the geometric center. This is a key distinction from a circle, where the center and focus would be the same point.",
+              "options": [
+                {"text": "At one of the two foci", "is_correct": true},
+                {"text": "At the exact geometric center", "is_correct": false},
+                {"text": "At the far end of the major axis", "is_correct": false},
+                {"text": "Nowhere on the ellipse at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a spacecraft's speed at a given distance from a planet exceeds that planet's escape velocity, its trajectory becomes:",
+              "difficulty": "hard",
+              "hint_text": "Think about which conic section corresponds to having more than the minimum energy needed to escape.",
+              "explanation_text": "Exceeding escape velocity means the spacecraft has more energy than the parabolic (exactly-escaping) case, pushing its total energy positive - which corresponds to a hyperbolic trajectory, not an elliptical one.",
+              "options": [
+                {"text": "Hyperbolic", "is_correct": true},
+                {"text": "Elliptical", "is_correct": false},
+                {"text": "Perfectly circular", "is_correct": false},
+                {"text": "It stops moving entirely", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Which of these is NOT a possible shape for a real orbit around the Sun?",
+              "difficulty": "medium",
+              "hint_text": "Only four shapes are mathematically possible for any orbit - everything else is excluded.",
+              "explanation_text": "A square is not a conic section and cannot describe any real orbit. Only circles, ellipses, parabolas, and hyperbolas are mathematically valid orbital shapes under gravity.",
+              "options": [
+                {"text": "A square", "is_correct": true},
+                {"text": "A highly elongated ellipse", "is_correct": false},
+                {"text": "A hyperbola", "is_correct": false},
+                {"text": "A near-perfect circle", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A comet's orbital period can range from a few years to many thousands of years, all while remaining a bound, elliptical orbit. This range is possible because:",
+              "difficulty": "hard",
+              "hint_text": "Think about how much variety exists within the single category of 'ellipse'.",
+              "explanation_text": "Ellipses can range from nearly circular (e close to 0) to extremely elongated (e close to 1) while still being closed, bound orbits. This huge range within a single conic-section category explains why comet orbital periods vary so dramatically while all remaining true ellipses.",
+              "options": [
+                {"text": "Ellipses can range from nearly circular to extremely elongated, all while remaining bound", "is_correct": true},
+                {"text": "Comets don't actually follow conic sections at all", "is_correct": false},
+                {"text": "Longer-period comets are secretly on hyperbolic paths", "is_correct": false},
+                {"text": "Eccentricity has no effect on orbital period", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two objects are the same distance from the Sun right now. Object A has orbital eccentricity 0.9; Object B has eccentricity 1.5. Which one will eventually return?",
+              "difficulty": "hard",
+              "hint_text": "The single number that matters is whether e is above or below 1 - not how large the distance is right now.",
+              "explanation_text": "Object A (e=0.9) is on a closed ellipse, however elongated, and must eventually swing back. Object B (e=1.5) is on an open hyperbola and has more than enough energy to escape permanently - it will never return, regardless of how close it currently is.",
+              "options": [
+                {"text": "Only Object A (e=0.9) will return", "is_correct": true},
+                {"text": "Only Object B (e=1.5) will return", "is_correct": false},
+                {"text": "Both will return eventually", "is_correct": false},
+                {"text": "Neither will ever return", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

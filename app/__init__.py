@@ -40,6 +40,7 @@ def create_app(config_class=Config):
             create_admin_if_configured,
             seed_questions_if_empty,
             ensure_base_subjects,
+            seed_new_topics_from_env,
         )
 
         # Only runs if ADMIN_NAME/ADMIN_EMAIL/ADMIN_PASSWORD env vars are set,
@@ -50,6 +51,12 @@ def create_app(config_class=Config):
         # subjects (so it never overwrites real data on a later restart).
         if os.environ.get("AUTO_SEED", "false").lower() == "true":
             seed_questions_if_empty()
+
+        # Only runs if SEED_NEW_FILES is set - lets us load new (or reload
+        # existing) topics into an already-populated production DB without
+        # shell access. Set to "all" to reload every file in SEED_FILES, or
+        # a comma-separated list of specific filenames. Never touches users.
+        seed_new_topics_from_env()
 
         # Always safe to run - only adds missing Subject rows (Mathematics,
         # Physics, Chemistry, Astronomy), never touches existing data. This

@@ -1,0 +1,266 @@
+{
+  "subjects": [
+    {
+      "name": "Physics",
+      "topics": [
+        {
+          "name": "Rotational Motion & Angular Momentum in Space",
+          "class_level": "11",
+          "description": "How conservation of angular momentum - the same physics behind a spinning ice skater - explains why planets orbit in a flat disk and why dying stars can spin hundreds of times per second.",
+          "motivation_text": "You've studied angular momentum (L = Iω) and its conservation as a formula to apply in numerical problems. This single conservation law is also the reason our entire solar system is roughly flat instead of a random 3D cloud, and the reason a collapsing star's core can end up spinning faster than a kitchen blender. Same equation, same physics - just applied on a slightly larger scale.",
+          "curiosity_questions": [
+            "Ice skaters pull their arms in to spin faster - what does that trick have to do with how planets formed?",
+            "If a giant cloud of gas were a perfect, non-rotating sphere, would it ever flatten into a disk at all?",
+            "Why do essentially all planets in the solar system orbit the Sun in almost exactly the same flat plane?",
+            "A pulsar can spin over 700 times per second. What had to happen to a star for it to end up spinning that fast?",
+            "Could Earth's rotation have started completely from nothing, or must it always have inherited spin from somewhere else?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - What angular momentum actually measures",
+              "text": "Just as ordinary momentum (mass x velocity) describes how hard it is to stop something moving in a straight line, angular momentum (L = Iω) describes how hard it is to stop something rotating - combining how the mass is distributed around the rotation axis (moment of inertia, I) with how fast it's spinning (angular velocity, ω)."
+            },
+            {
+              "title": "Step 2 - It doesn't just disappear",
+              "text": "Conservation of angular momentum means that without an external twisting force (torque), a system's total angular momentum stays exactly constant - even as the system's shape changes dramatically."
+            },
+            {
+              "title": "Step 3 - Shrinking forces faster spinning",
+              "text": "If a rotating system shrinks so that its moment of inertia (I) decreases, its angular velocity (ω) must increase to keep L = Iω unchanged. A skater pulling their arms in to spin faster is the classic demonstration of exactly this rule - and a collapsing cloud of gas in space follows the identical principle."
+            },
+            {
+              "title": "Step 4 - From nebula, to disk, to pulsar",
+              "text": "A collapsing cloud of gas, even with only a tiny initial rotation, gets forced to spin faster and faster as gravity shrinks it - flattening into the spinning protoplanetary disk that planets eventually form from, all orbiting in roughly the same plane. Taken to the extreme, a dying massive star's core collapsing down into a neutron star just a few kilometers wide can end up spinning hundreds of times every second."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 500 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"500\" height=\"200\" fill=\"#0b1020\"/><circle cx=\"90\" cy=\"100\" r=\"55\" fill=\"#4a90d9\" opacity=\"0.25\"/><text x=\"45\" y=\"170\" font-size=\"10\" fill=\"#e8e8e8\">Slowly rotating cloud</text><path d=\"M 150 100 L 200 100\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><ellipse cx=\"280\" cy=\"100\" rx=\"70\" ry=\"18\" fill=\"#f5c542\" opacity=\"0.35\"/><circle cx=\"280\" cy=\"100\" r=\"10\" fill=\"#ffb703\"/><text x=\"225\" y=\"170\" font-size=\"10\" fill=\"#e8e8e8\">Flattened, fast-spinning disk</text><path d=\"M 360 100 L 400 100\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><circle cx=\"450\" cy=\"100\" r=\"8\" fill=\"#7dd3fc\"/><text x=\"415\" y=\"170\" font-size=\"10\" fill=\"#7dd3fc\">Neutron star - spins ~100s of times/sec</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">As radius shrinks, conservation of L forces rotation to speed up</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://apod.nasa.gov/apod/image/1411/HLtauri_alma_1800.jpg",
+              "caption": "ALMA's image of the protoplanetary disk around the young star HL Tauri - a real, still-forming planetary system, flattened into a disk by exactly the conservation of angular momentum described in this topic. The dark gaps mark where planets are likely forming.",
+              "credit": "Credit: ALMA (ESO/NAOJ/NRAO), NSF"
+            }
+          ],
+          "space_mission_title": "ALMA - The Atacama Large Millimeter Array",
+          "space_mission_text": "In 2014, the ALMA observatory in Chile captured the sharpest image ever taken of a forming planetary system: the disk around HL Tauri, a star only about a million years old. The concentric rings and gaps visible in the disk are thought to mark the orbits of planets actively forming - a direct, real-time snapshot of the same disk-flattening process, driven by conservation of angular momentum, that built our own solar system 4.6 billion years ago.",
+          "space_mission_url": "https://apod.nasa.gov/apod/ap141110.html",
+          "mission_fun_fact": "The HL Tauri system is only about 1 million years old - a newborn on cosmic timescales - yet ALMA could already see rings that suggest planets are forming there right now, giving astronomers a live look at a process our own solar system finished 4.6 billion years ago.",
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Physics - System of Particles and Rotational Motion)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "NASA/APOD - The Protoplanetary Disk of HL Tauri from ALMA", "url": "https://apod.nasa.gov/apod/ap141110.html", "category": "External"},
+            {"title": "Angular Momentum - Wikipedia", "url": "https://en.wikipedia.org/wiki/Angular_momentum", "category": "External"},
+            {"title": "Protoplanetary Disk - Wikipedia", "url": "https://en.wikipedia.org/wiki/Protoplanetary_disk", "category": "External"}
+          ],
+          "challenge_question_text": "Why do essentially all planets in our solar system orbit the Sun in almost exactly the same direction and in nearly the same flat plane, instead of at random angles in every direction?",
+          "challenge_answer_text": "Because they all inherited their orbital motion from the same flattened, spinning protoplanetary disk their parent gas cloud collapsed into.",
+          "challenge_reasoning_text": "The solar system formed from a single collapsing cloud of gas that had some small initial net rotation. Conservation of angular momentum forced that cloud to spin faster and flatten into a disk as it shrank - exactly like a skater's arms pulling in. Every planet then formed from material within that same flat, co-rotating disk, which is why they all ended up orbiting in nearly the same plane and direction - a direct fingerprint of the single spinning cloud they all came from.",
+          "flashcards": [
+            {
+              "front": "What is the formula for angular momentum, and what does each part represent?",
+              "back": "L = Iω, where I is the moment of inertia (how mass is distributed around the rotation axis) and ω is the angular velocity (rotation speed)."
+            },
+            {
+              "front": "What does conservation of angular momentum state?",
+              "back": "In the absence of external torque, a system's total angular momentum stays exactly constant, even if its shape changes."
+            },
+            {
+              "front": "Why does a spinning skater speed up when pulling their arms in?",
+              "back": "Pulling arms in reduces moment of inertia (I); since L=Iω must stay constant, angular velocity (ω) increases - the skater spins faster."
+            },
+            {
+              "front": "Why does a collapsing gas cloud flatten into a disk rather than staying a sphere?",
+              "back": "Conservation of angular momentum forces the cloud to spin faster as it shrinks, and this increasing spin flattens it into a disk - the same physics as pizza dough spinning flat."
+            },
+            {
+              "front": "Why do neutron stars spin extremely fast?",
+              "back": "When a star's core collapses into a much smaller neutron star, its moment of inertia drops dramatically, forcing its rotation rate to increase enormously to conserve angular momentum."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "The formula for angular momentum is:",
+              "difficulty": "easy",
+              "hint_text": "It combines how mass is distributed with how fast something is spinning.",
+              "explanation_text": "Angular momentum is L = Iω, where I is the moment of inertia (mass distribution relative to the rotation axis) and ω is the angular velocity.",
+              "options": [
+                {"text": "L = Iω", "is_correct": true},
+                {"text": "L = mv", "is_correct": false},
+                {"text": "L = F/m", "is_correct": false},
+                {"text": "L = ma", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Moment of inertia (I) primarily depends on:",
+              "difficulty": "easy",
+              "hint_text": "Think about where mass is located relative to the axis something spins around.",
+              "explanation_text": "Moment of inertia depends on how an object's mass is distributed relative to its rotation axis - mass farther from the axis contributes more to a larger moment of inertia.",
+              "options": [
+                {"text": "How the object's mass is distributed relative to the rotation axis", "is_correct": true},
+                {"text": "The object's temperature", "is_correct": false},
+                {"text": "The object's electric charge", "is_correct": false},
+                {"text": "The color of the object", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Conservation of angular momentum applies whenever:", 
+              "difficulty": "medium",
+              "hint_text": "Think about what force could change a system's rotational state.",
+              "explanation_text": "Angular momentum is conserved specifically when no external torque acts on a system - just as linear momentum is conserved when no external force acts.",
+              "options": [
+                {"text": "No external torque acts on the system", "is_correct": true},
+                {"text": "The system is moving at constant linear speed", "is_correct": false},
+                {"text": "The system's temperature stays constant", "is_correct": false},
+                {"text": "The system is at rest", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A spinning ice skater pulls their arms inward. What happens to their spin rate?",
+              "difficulty": "easy",
+              "hint_text": "Think about how reducing I affects ω, if L must stay the same.",
+              "explanation_text": "Pulling the arms in reduces the skater's moment of inertia. Since L=Iω must remain constant (no external torque), angular velocity ω must increase - the skater spins faster.",
+              "options": [
+                {"text": "They spin faster", "is_correct": true},
+                {"text": "They spin slower", "is_correct": false},
+                {"text": "Their spin rate is unaffected", "is_correct": false},
+                {"text": "They stop spinning entirely", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If the same skater extends their arms outward instead, their spin rate:",
+              "difficulty": "easy",
+              "hint_text": "This is the exact reverse of pulling the arms in.",
+              "explanation_text": "Extending the arms increases the moment of inertia (I), so to keep L=Iω constant, the angular velocity (ω) must decrease - the skater spins slower.",
+              "options": [
+                {"text": "Decreases", "is_correct": true},
+                {"text": "Increases", "is_correct": false},
+                {"text": "Stays exactly the same", "is_correct": false},
+                {"text": "Becomes undefined", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A collapsing cloud of gas in space tends to flatten into a disk shape primarily because of:",
+              "difficulty": "medium",
+              "hint_text": "This is the same physics as the ice skater, applied to a huge cloud of gas.",
+              "explanation_text": "As the cloud collapses and its size shrinks, conservation of angular momentum forces it to spin faster and faster - and this increasing rotation flattens the cloud into a disk, exactly as spinning pizza dough flattens out.",
+              "options": [
+                {"text": "Conservation of angular momentum forcing faster rotation as it shrinks", "is_correct": true},
+                {"text": "Magnetic repulsion between gas particles", "is_correct": false},
+                {"text": "The cloud cooling down uniformly", "is_correct": false},
+                {"text": "Random chance, with no underlying physical cause", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why do nearly all planets in the solar system orbit the Sun in roughly the same flat plane?",
+              "difficulty": "medium",
+              "hint_text": "Think about what shape the material they formed from was already in.",
+              "explanation_text": "All planets formed from material within the same flattened, spinning protoplanetary disk - which itself flattened due to conservation of angular momentum as the original gas cloud collapsed. This shared origin explains the shared orbital plane.",
+              "options": [
+                {"text": "They formed from the same flattened protoplanetary disk", "is_correct": true},
+                {"text": "The Sun's gravity only exists in one plane", "is_correct": false},
+                {"text": "It is a complete coincidence", "is_correct": false},
+                {"text": "Planets always naturally align regardless of formation history", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "When a massive star's core collapses into a neutron star, its rotation rate:",
+              "difficulty": "medium",
+              "hint_text": "Think about what happens to the moment of inertia when the radius shrinks drastically.",
+              "explanation_text": "The collapse dramatically shrinks the core's radius, sharply reducing its moment of inertia. To conserve angular momentum, its rotation rate increases enormously - which is why neutron stars and pulsars can spin hundreds of times per second.",
+              "options": [
+                {"text": "Increases dramatically", "is_correct": true},
+                {"text": "Decreases dramatically", "is_correct": false},
+                {"text": "Stays exactly the same", "is_correct": false},
+                {"text": "Becomes zero - the star stops rotating", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Torque is best described as:",
+              "difficulty": "easy",
+              "hint_text": "Think of the rotational equivalent of an ordinary push or pull force.",
+              "explanation_text": "Torque is a twisting or turning force - the rotational equivalent of an ordinary force, capable of changing a system's angular momentum.",
+              "options": [
+                {"text": "A twisting force that can change angular momentum", "is_correct": true},
+                {"text": "A measure of an object's temperature", "is_correct": false},
+                {"text": "The speed of an object moving in a straight line", "is_correct": false},
+                {"text": "A type of electric charge", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two skaters have exactly the same angular momentum. Skater A has arms fully extended; Skater B has arms pulled in tight. Which skater has the larger moment of inertia?",
+              "difficulty": "medium",
+              "hint_text": "Recall how arm position changes how mass is distributed relative to the spin axis.",
+              "explanation_text": "Skater A, with arms extended, has mass distributed farther from the rotation axis, giving a larger moment of inertia. Since L=Iω is the same for both, Skater A must be spinning slower than Skater B.",
+              "options": [
+                {"text": "Skater A (arms extended)", "is_correct": true},
+                {"text": "Skater B (arms pulled in)", "is_correct": false},
+                {"text": "They must have identical moments of inertia", "is_correct": false},
+                {"text": "It cannot be determined from this information", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The ALMA telescope's image of the HL Tauri protoplanetary disk shows concentric rings and gaps. These are most likely evidence of:",
+              "difficulty": "medium",
+              "hint_text": "Think about what could carve clean gaps into an otherwise smooth disk of material.",
+              "explanation_text": "The gaps are widely interpreted as being carved out by planets actively forming within the disk, whose gravity has cleared material from their orbital paths - a real, observed snapshot of planet formation in progress.",
+              "options": [
+                {"text": "Planets forming and clearing gaps along their orbits", "is_correct": true},
+                {"text": "The star's light physically pushing the disk apart evenly", "is_correct": false},
+                {"text": "A measurement error in the telescope", "is_correct": false},
+                {"text": "The complete absence of any angular momentum in the disk", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A pulsar is observed spinning several hundred times per second. Based on conservation of angular momentum, what does this most strongly suggest about its formation?",
+              "difficulty": "hard",
+              "hint_text": "Think about the relationship between a dramatic decrease in size and a dramatic increase in spin rate.",
+              "explanation_text": "Such an extreme spin rate is a direct signature of a dramatic collapse - the star's core shrank enormously (from a size larger than Earth down to just a few kilometers), and conservation of angular momentum forced its rotation rate to increase correspondingly enormously.",
+              "options": [
+                {"text": "Its core collapsed from a much larger size down to just a few kilometers across", "is_correct": true},
+                {"text": "It was always spinning that fast, even before any collapse", "is_correct": false},
+                {"text": "An external torque was continuously applied to speed it up", "is_correct": false},
+                {"text": "Angular momentum was not actually conserved in this case", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If a rotating cloud of gas had exactly zero initial rotation before collapsing, what would conservation of angular momentum predict?",
+              "difficulty": "hard",
+              "hint_text": "Think about what conservation actually guarantees - constancy, not creation of new angular momentum.",
+              "explanation_text": "If the initial angular momentum is exactly zero, conservation guarantees it stays exactly zero throughout the collapse - the cloud would simply collapse straight inward with no rotation and no disk formation, unlike real clouds which always have at least some small initial spin.",
+              "options": [
+                {"text": "It would collapse straight inward with no rotation and no disk forming", "is_correct": true},
+                {"text": "It would spontaneously begin rotating rapidly regardless", "is_correct": false},
+                {"text": "It would form an even faster-spinning disk than usual", "is_correct": false},
+                {"text": "Conservation of angular momentum would not apply in this case", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A star's core collapses so that its radius shrinks to one-tenth (1/10) its original size, with no mass lost. Treating it as a uniform sphere (I ∝ MR²), by roughly what factor does its rotation rate increase?",
+              "difficulty": "hard",
+              "hint_text": "Since I depends on R², think about what happens to I when R shrinks by a factor of 10 - then use L=Iω being constant to find the change in ω.",
+              "explanation_text": "Since moment of inertia I ∝ MR² for a uniform sphere, shrinking the radius by a factor of 10 shrinks I by a factor of 10² = 100 (mass unchanged). Because angular momentum L = Iω must stay constant, ω must increase by the same factor that I decreased by - so the rotation rate increases by roughly 100 times.",
+              "options": [
+                {"text": "About 100 times faster", "is_correct": true},
+                {"text": "About 10 times faster", "is_correct": false},
+                {"text": "About 1,000 times faster", "is_correct": false},
+                {"text": "It would not change at all", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why do essentially all planets in our solar system orbit the Sun in nearly the same direction and in nearly the same flat plane, rather than at random angles?",
+              "difficulty": "hard",
+              "hint_text": "Trace the shared history all the way back to a single collapsing cloud of gas.",
+              "explanation_text": "All planets inherited their orbital motion from the same flattened, spinning protoplanetary disk that their parent gas cloud collapsed into. Conservation of angular momentum forced that single cloud to flatten as it shrank, and every planet then formed from material within that one shared, co-rotating disk - directly explaining the shared plane and direction.",
+              "options": [
+                {"text": "They all formed from the same flattened, spinning protoplanetary disk", "is_correct": true},
+                {"text": "The Sun's gravity is naturally restricted to a single flat plane", "is_correct": false},
+                {"text": "It is purely coincidental with no underlying physical cause", "is_correct": false},
+                {"text": "Collisions between planets forced them into alignment afterward", "is_correct": false}
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

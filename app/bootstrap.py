@@ -36,6 +36,9 @@ SEED_FILES = [
     "astronomy_solar_system.json",
     "astronomy_life_cycle_of_stars.json",
     "astronomy_chemistry_periodic_table.json",
+    "astronomy_maths_conic_sections.json",
+    "astronomy_physics_rotational_motion.json",
+    "astronomy_black_holes.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even
@@ -177,6 +180,39 @@ def load_seed_file(filepath):
                     ))
 
     db.session.commit()
+
+
+def seed_new_topics_from_env():
+    """Loads seed files into the DB even on a non-empty database - this is
+    how new topics get added to production without shell access. Set the
+    SEED_NEW_FILES env var to either:
+      - a comma-separated list of specific filenames, or
+      - the special value "all" to reload every file in SEED_FILES
+    ...then redeploy once, then remove the env var again. Safe to re-run on
+    ANY file, new or already-loaded: load_seed_file() matches by name and
+    replaces that topic's questions/flashcards, it never creates duplicates
+    and it NEVER touches the users table - admin and student accounts are
+    always completely unaffected by this."""
+    raw = os.environ.get("SEED_NEW_FILES", "").strip()
+    if not raw:
+        return  # not configured - the normal case on almost every restart
+
+    if raw.lower() == "all":
+        filenames = SEED_FILES
+    else:
+        filenames = [f.strip() for f in raw.split(",") if f.strip()]
+
+    for filename in filenames:
+        filepath = os.path.join(SEED_DIR, filename)
+        if not os.path.exists(filepath):
+            print(f"[bootstrap] SEED_NEW_FILES referenced '{filename}' but it doesn't exist - skipped.")
+            continue
+        try:
+            load_seed_file(filepath)
+            print(f"[bootstrap] SEED_NEW_FILES loaded {filename}")
+        except IntegrityError:
+            db.session.rollback()
+            print(f"[bootstrap] Skipped {filename} - already loaded by another worker.")
 
 
 def seed_questions_if_empty():
