@@ -76,6 +76,7 @@ Render's **free tier does not include Shell/terminal access** — that's a paid 
    | `ADMIN_EMAIL` | Your admin email, e.g. `admin@astroquiz.com` |
    | `ADMIN_PASSWORD` | A strong password you'll use to log in |
    | `AUTO_SEED` | `true` |
+   | `SEED_NEW_FILES` | `all` |
 
 2. Save changes — Render will automatically redeploy with these new variables.
 3. Watch the **Logs** tab. On this first startup you should see:

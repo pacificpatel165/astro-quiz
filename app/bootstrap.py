@@ -39,17 +39,20 @@ SEED_FILES = [
     "astronomy_exoplanets.json",
     "astronomy_big_bang.json",
     "astronomy_space_history.json",
+    "astronomy_meteors_planetary_defense.json",
     "astronomy_chemistry_atomic_structure.json",
     "astronomy_chemistry_periodic_table.json",
     "astronomy_chemistry_bonding.json",
     "astronomy_chemistry_solutions.json",
     "astronomy_chemistry_electrochemistry.json",
     "astronomy_chemistry_biomolecules.json",
+    "astronomy_chemistry_hydrocarbons.json",
     "astronomy_maths_trigonometry.json",
     "astronomy_maths_conic_sections.json",
     "astronomy_maths_vectors.json",
     "astronomy_maths_calculus.json",
     "astronomy_maths_differential_equations.json",
+    "astronomy_maths_probability.json",
     "astronomy_physics_gravitational.json",
     "astronomy_physics_thermal_radiation.json",
     "astronomy_physics_rotational_motion.json",
@@ -60,6 +63,7 @@ SEED_FILES = [
     "astronomy_physics_nuclear.json",
     "astronomy_physics_variable_stars.json",
     "astronomy_physics_earth_magnetic_field.json",
+    "astronomy_physics_semiconductors.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even

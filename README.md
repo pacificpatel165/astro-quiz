@@ -66,7 +66,7 @@ A free-hosted learning platform for CBSE Class 11 & 12 students, teaching Astron
                                  📚 References (NCERT + external)
                                  🎯 Challenge question (reasoning, "think first, then reveal")
         │
-        ├──► /quiz/revise/<topic_id>        📚 Optional flashcard deck (colorful flip cards, ungraded)
+        ├──► /quiz/revise/<topic_id>          📚 Optional flashcard deck (colorful flip cards, ungraded)
         │
         ├──► /quiz/topic/<topic_id>/feedback  💬 General feedback about this topic (dedicated page)
         │
@@ -75,7 +75,7 @@ A free-hosted learning platform for CBSE Class 11 & 12 students, teaching Astron
         │
         ▼
 /quiz/attempt/<id>/question/<n> 📝 One MCQ at a time - shuffled options, optional hint,
-                                 💬 "Ask a Question" about this specific question (inline)
+                                💬 "Ask a Question" about this specific question (inline)
                                  then correct/incorrect + explanation + diagram/image if present
         │
         ▼
@@ -211,12 +211,12 @@ astro-quiz/
 │   │       └── results.html
 │   └── static/                    (empty - Bootstrap loaded via CDN)
 ├── seed_data/
-│   ├── astronomy_<subject>_<topic>.json    One file per school-subject-connected topic
-│   ├── astronomy_<theme>.json              One file per general-astronomy topic
-│   └── load_seed_data.py                   LOCAL DEV ONLY - force-reloads all seed JSON
+│   ├── astronomy_<subject>_<topic>.json   One file per school-subject-connected topic
+│   ├── astronomy_<theme>.json             One file per general-astronomy topic
+│   └── load_seed_data.py                  LOCAL DEV ONLY - force-reloads all seed JSON
 ├── config.py, run.py, create_admin.py, create_admin_from_env.py
 ├── Dockerfile, .dockerignore, render.yaml, DEPLOYMENT.md
-└── pyproject.toml / uv.lock                Dependencies, managed by uv
+└── pyproject.toml / uv.lock               Dependencies, managed by uv
 ```
 
 **Seed file naming convention:** `astronomy_<subject>_<topic>.json` for topics tied to a specific school subject/chapter (e.g. `astronomy_physics_optics.json`), or `astronomy_<theme>.json` for general astronomy knowledge (e.g. `astronomy_black_holes.json`).

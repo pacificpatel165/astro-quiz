@@ -1,0 +1,463 @@
+{
+  "subjects": [
+    {
+      "name": "Astronomy",
+      "topics": [
+        {
+          "name": "Meteors, Impacts & Planetary Defense",
+          "class_level": "11",
+          "content_tier": "medium",
+          "description": "From annual meteor showers to NASA's real 2022 asteroid deflection test - how scientists study the small objects that occasionally hit planets, and what's actually being done about the ones that might hit Earth.",
+          "motivation_text": "Every year, without fail, you can watch meteor showers streak across the night sky - the same predictable event happening over and over. But not every impact is small and harmless: in 2022, NASA deliberately crashed a spacecraft into an asteroid on purpose, the first real test of humanity's ability to defend the planet from a dangerous impact. This topic covers both ends of that spectrum - the routine and the genuinely consequential.",
+          "curiosity_questions": [
+            "What's the actual difference between a meteoroid, a meteor, and a meteorite - and why does astronomy bother distinguishing between them at all?",
+            "Meteor showers happen on the same dates every single year. What does that predictability tell you about their cause?",
+            "In 2013, a meteor exploded over Chelyabinsk, Russia, injuring over 1,000 people from broken glass alone, without ever actually reaching the ground. How can an object cause that much damage without hitting anything?",
+            "NASA's DART mission deliberately crashed a spacecraft into an asteroid in 2022. If Dimorphos wasn't actually a threat to Earth, why did NASA choose to hit it?",
+            "If a dangerous asteroid were discovered heading toward Earth, would blowing it up with an explosion actually be a good solution?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Three words, three different objects",
+              "text": "A meteoroid is a small rocky or metallic object traveling through space. A meteor is the flash of light produced when a meteoroid burns up entering a planet's atmosphere (informally, a 'shooting star'). A meteorite is what's left if any material survives that fiery entry and actually reaches the ground - the same object, described at three different stages of its journey."
+            },
+            {
+              "title": "Step 2 - Meteor showers: Earth passing through debris trails",
+              "text": "Meteor showers occur on predictable annual dates because they aren't random - they happen when Earth's orbit carries it through a trail of dust and debris left behind by a comet's previous passages. Since Earth returns to the same point in its orbit every year, it passes through the same debris trail on roughly the same calendar date, year after year."
+            },
+            {
+              "title": "Step 3 - When impacts become dangerous",
+              "text": "Most meteoroids entering Earth's atmosphere burn up completely and cause no harm. But larger objects can cause real damage - the 2013 Chelyabinsk meteor exploded in the atmosphere with force equivalent to a large nuclear weapon, its shockwave (not any actual impact) shattering windows and injuring over 1,000 people. This demonstrated that even an object that never reaches the ground can still cause significant damage."
+            },
+            {
+              "title": "Step 4 - A real test: can we actually deflect one?",
+              "text": "In September 2022, NASA's DART mission deliberately collided with the asteroid moonlet Dimorphos - not because it threatened Earth, but specifically to test whether a spacecraft impact could measurably change an asteroid's orbit, as a proof-of-concept for real planetary defense. The impact successfully shortened Dimorphos's orbital period by about 33 minutes, confirming for the first time that this kind of deflection technique genuinely works."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><circle cx=\"60\" cy=\"90\" r=\"6\" fill=\"#9aa0a6\"/><text x=\"25\" y=\"115\" font-size=\"9\" fill=\"#e8e8e8\">Meteoroid</text><text x=\"20\" y=\"128\" font-size=\"8\" fill=\"#9aa0a6\">(in space)</text><path d=\"M 80 90 L 180 90\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><path d=\"M 220 70 L 260 110\" stroke=\"#f5c542\" stroke-width=\"3\"/><text x=\"200\" y=\"55\" font-size=\"9\" fill=\"#f5c542\">Meteor</text><text x=\"195\" y=\"140\" font-size=\"8\" fill=\"#9aa0a6\">(flash of light in atmosphere)</text><path d=\"M 300 90 L 380 90\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><path d=\"M 420 100 L 440 70 L 460 100 Z\" fill=\"#8b6f47\"/><text x=\"400\" y=\"120\" font-size=\"9\" fill=\"#e8e8e8\">Meteorite</text><text x=\"390\" y=\"133\" font-size=\"8\" fill=\"#9aa0a6\">(reaches the ground)</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">Same object, three different names at three different stages</text></svg>",
+          "gallery_images": [
+            {
+              "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2023/07/STScI-01H5Q6WNZ8GPX2B6JMHX4G3RMT.tif",
+              "caption": "The last complete image of asteroid moonlet Dimorphos, captured by NASA's DART spacecraft just two seconds before deliberately colliding with it on September 26, 2022 - the first real test of asteroid deflection technology.",
+              "credit": "Credit: NASA, APL"
+            }
+          ],
+          "space_mission_title": "NASA's DART - The First Planetary Defense Test",
+          "space_mission_text": "DART (Double Asteroid Redirection Test) launched in November 2021 and deliberately collided with Dimorphos, a 160-meter asteroid moonlet, at about 22,530 km/h on September 26, 2022. This was humanity's first full-scale demonstration of asteroid deflection technology - confirming that a relatively small, lightweight spacecraft can measurably alter the path of an asteroid through kinetic impact alone.",
+          "space_mission_url": "https://science.nasa.gov/planetary-defense-dart/",
+          "mission_fun_fact": "DART's impact ejected an estimated 16 million kilograms of dust and rock from Dimorphos - and that flying debris actually gave the asteroid a bigger push than the spacecraft's direct impact alone, several times stronger than the collision itself.",
+          "references": [
+            {
+              "title": "NASA - Planetary Defense: DART",
+              "url": "https://science.nasa.gov/planetary-defense-dart/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Close-Up Views of NASA's DART Impact to Inform Planetary Defense",
+              "url": "https://science.nasa.gov/missions/close-up-views-of-nasas-dart-impact-to-inform-planetary-defense/",
+              "category": "External"
+            },
+            {
+              "title": "NASA - Asteroids, Comets & Meteors",
+              "url": "https://science.nasa.gov/asteroids-comets-meteors/",
+              "category": "External"
+            },
+            {
+              "title": "Chelyabinsk Meteor - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Chelyabinsk_meteor",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "The 2013 Chelyabinsk meteor never actually reached the ground - it exploded in the atmosphere - yet it still injured over 1,000 people. How is this possible if no fragment of the object ever hit anyone directly?",
+          "challenge_answer_text": "The meteor's explosion in the atmosphere released a powerful shockwave, and it was this shockwave - not any direct impact from the object itself - that shattered windows and caused most of the injuries, primarily from flying glass.",
+          "challenge_reasoning_text": "When a sufficiently large object enters the atmosphere at extreme speed, the immense pressure and heat can cause it to explode well above the ground - releasing an enormous amount of energy almost instantaneously, similar in effect to an explosion. This creates a powerful shockwave that travels outward and downward, capable of shattering windows and causing structural damage across a wide area, even though the object itself never reached the surface. The Chelyabinsk event is a clear, well-documented real-world example of exactly this mechanism - most of the roughly 1,500 people injured were hurt by flying glass and debris caused by the shockwave, not by any direct fragment of the meteor itself.",
+          "flashcards": [
+            {
+              "front": "What is the difference between a meteoroid, a meteor, and a meteorite?",
+              "back": "A meteoroid is the object in space; a meteor is the flash of light as it burns up in the atmosphere; a meteorite is what's left if any material survives to reach the ground."
+            },
+            {
+              "front": "Why do meteor showers happen on predictable annual dates?",
+              "back": "Earth's orbit carries it through the same trail of comet debris at the same point in its orbit each year, producing the shower on roughly the same calendar date annually."
+            },
+            {
+              "front": "What happened during the 2013 Chelyabinsk event?",
+              "back": "A meteor exploded in the atmosphere over Russia, and the resulting shockwave (not a direct impact) shattered windows and injured over 1,000 people, without any large fragment ever reaching the ground."
+            },
+            {
+              "front": "What was NASA's DART mission, and what did it accomplish?",
+              "back": "A spacecraft deliberately crashed into asteroid moonlet Dimorphos in September 2022, successfully changing its orbital period by about 33 minutes - the first real proof that asteroid deflection technology works."
+            },
+            {
+              "front": "Why did NASA target Dimorphos with DART, even though it posed no actual threat to Earth?",
+              "back": "To test and prove the kinetic impact deflection technique under real conditions, as a proof-of-concept for genuine future planetary defense against an actually hazardous asteroid."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "A meteoroid is best defined as:",
+              "difficulty": "easy",
+              "hint_text": "Think about the object's location and stage, before it enters any atmosphere.",
+              "explanation_text": "A meteoroid is a small rocky or metallic object traveling through space, before it enters a planet's atmosphere.",
+              "options": [
+                {
+                  "text": "A small rocky or metallic object traveling through space",
+                  "is_correct": true
+                },
+                {
+                  "text": "The flash of light seen as an object burns up in the atmosphere",
+                  "is_correct": false
+                },
+                {
+                  "text": "An object that has already reached the ground",
+                  "is_correct": false
+                },
+                {
+                  "text": "A fully formed planet",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A meteor refers specifically to:",
+              "difficulty": "easy",
+              "hint_text": "Think about what's actually visible from the ground during a 'shooting star' event.",
+              "explanation_text": "A meteor is the flash of light produced when a meteoroid burns up while entering a planet's atmosphere - commonly called a 'shooting star.'",
+              "options": [
+                {
+                  "text": "The flash of light produced as a meteoroid burns up in the atmosphere",
+                  "is_correct": true
+                },
+                {
+                  "text": "An object that has already landed on the ground",
+                  "is_correct": false
+                },
+                {
+                  "text": "A large asteroid still in deep space",
+                  "is_correct": false
+                },
+                {
+                  "text": "A type of comet",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A meteorite is defined as:",
+              "difficulty": "easy",
+              "hint_text": "Think about the final stage of the object's journey, if any material survives.",
+              "explanation_text": "A meteorite is any material from a meteoroid that survives its fiery passage through the atmosphere and actually reaches the ground.",
+              "options": [
+                {
+                  "text": "Material that survives atmospheric entry and reaches the ground",
+                  "is_correct": true
+                },
+                {
+                  "text": "An object still traveling through deep space",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the visible flash of light in the sky",
+                  "is_correct": false
+                },
+                {
+                  "text": "A type of artificial satellite",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Meteor showers occur on predictable, roughly annual dates because:",
+              "difficulty": "medium",
+              "hint_text": "Think about what Earth's orbit repeatedly passes through at the same point each year.",
+              "explanation_text": "Earth's orbit carries it through the same trail of dust and debris left behind by a comet's previous passages, at roughly the same point in its orbit each year - producing the shower on a predictable calendar date annually.",
+              "options": [
+                {
+                  "text": "Earth's orbit repeatedly passes through the same comet debris trail each year",
+                  "is_correct": true
+                },
+                {
+                  "text": "Meteor showers actually occur at completely random, unpredictable times",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Sun deliberately releases debris on a fixed annual schedule",
+                  "is_correct": false
+                },
+                {
+                  "text": "Meteor showers have no connection to Earth's orbital motion at all",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The 2013 Chelyabinsk event caused injuries to over 1,000 people primarily through:",
+              "difficulty": "medium",
+              "hint_text": "Think about the indirect effect of the meteor's atmospheric explosion, rather than a direct impact.",
+              "explanation_text": "The meteor's atmospheric explosion produced a powerful shockwave that shattered windows, and it was this flying glass and debris - not any direct impact from the object itself - that caused most of the injuries.",
+              "options": [
+                {
+                  "text": "A shockwave that shattered windows, causing injuries from flying glass",
+                  "is_correct": true
+                },
+                {
+                  "text": "The meteor directly striking each individual person",
+                  "is_correct": false
+                },
+                {
+                  "text": "A large crater forming directly beneath a populated city",
+                  "is_correct": false
+                },
+                {
+                  "text": "No injuries actually occurred during this event",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The Chelyabinsk meteor demonstrated that:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether an object needs to physically reach the ground to still cause real damage.",
+              "explanation_text": "The event demonstrated that an object doesn't need to physically reach the ground to cause significant, real-world damage - an atmospheric explosion and its resulting shockwave alone can cause substantial harm.",
+              "options": [
+                {
+                  "text": "An object can cause significant damage even without directly reaching the ground",
+                  "is_correct": true
+                },
+                {
+                  "text": "Meteors are never capable of causing any real damage to people",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only meteorites that reach the ground can ever cause injuries",
+                  "is_correct": false
+                },
+                {
+                  "text": "Atmospheric explosions from meteors are physically impossible",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "NASA's DART mission, launched in 2021, deliberately targeted which object?",
+              "difficulty": "easy",
+              "hint_text": "Recall the specific asteroid moonlet DART was designed to collide with.",
+              "explanation_text": "DART deliberately targeted Dimorphos, a 160-meter asteroid moonlet orbiting the larger asteroid Didymos.",
+              "options": [
+                {
+                  "text": "The asteroid moonlet Dimorphos",
+                  "is_correct": true
+                },
+                {
+                  "text": "The Moon",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mars",
+                  "is_correct": false
+                },
+                {
+                  "text": "A random comet with no specific designation",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Since Dimorphos posed no actual threat to Earth, why did NASA choose it as DART's target?",
+              "difficulty": "medium",
+              "hint_text": "Think about what kind of demonstration NASA specifically needed to conduct.",
+              "explanation_text": "NASA specifically needed to test and prove asteroid deflection technology under real conditions, as a proof-of-concept - Dimorphos, being harmless but close enough to study in detail, was an ideal safe target for this real-world demonstration.",
+              "options": [
+                {
+                  "text": "To test and prove the deflection technique as a real-world proof-of-concept",
+                  "is_correct": true
+                },
+                {
+                  "text": "Dimorphos was actually the only asteroid NASA could physically reach",
+                  "is_correct": false
+                },
+                {
+                  "text": "NASA mistakenly believed Dimorphos was a genuine threat to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "There was no specific scientific reason for this particular choice",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The measured result of DART's impact on Dimorphos was:",
+              "difficulty": "medium",
+              "hint_text": "Recall the specific measured change to the asteroid's orbital period.",
+              "explanation_text": "DART's impact changed Dimorphos's orbital period around Didymos by about 33 minutes, providing direct, measurable confirmation that kinetic impact deflection genuinely works.",
+              "options": [
+                {
+                  "text": "Its orbital period changed by about 33 minutes",
+                  "is_correct": true
+                },
+                {
+                  "text": "No measurable change occurred at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Dimorphos was completely destroyed",
+                  "is_correct": false
+                },
+                {
+                  "text": "Dimorphos was pushed directly into Didymos",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The debris ejected from Dimorphos by DART's impact had what surprising effect on the asteroid's resulting push?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether the spacecraft's direct impact or the resulting debris cloud had the larger overall effect.",
+              "explanation_text": "The ejected debris actually gave Dimorphos a stronger push than the spacecraft's direct impact alone - several times greater - acting like a brief rocket-engine-style thrust as the material flew outward from the impact site.",
+              "options": [
+                {
+                  "text": "It gave Dimorphos a stronger push than the direct spacecraft impact alone",
+                  "is_correct": true
+                },
+                {
+                  "text": "It had no measurable effect on Dimorphos's motion at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "It completely canceled out the effect of the spacecraft's direct impact",
+                  "is_correct": false
+                },
+                {
+                  "text": "No debris was actually ejected during the impact",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "DART's demonstrated deflection method - a spacecraft physically colliding with an asteroid to alter its path - is known as which planetary defense technique?",
+              "difficulty": "medium",
+              "hint_text": "Think about the term describing deflection achieved through direct physical impact, rather than an explosion.",
+              "explanation_text": "This technique is called kinetic impact - using the physical momentum of a colliding spacecraft to alter an asteroid's velocity and path, rather than using an explosive charge.",
+              "options": [
+                {
+                  "text": "Kinetic impact",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nuclear detonation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Gravitational towing over decades",
+                  "is_correct": false
+                },
+                {
+                  "text": "Laser vaporization",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why would deliberately exploding a hazardous asteroid, rather than gently deflecting it (as DART demonstrated), potentially be a worse planetary defense strategy?",
+              "difficulty": "hard",
+              "hint_text": "Think about what could happen to the resulting fragments after an explosion, compared to a single deflected object.",
+              "explanation_text": "Exploding an asteroid could break it into multiple smaller fragments that might still be on a collision course with Earth, potentially creating a wider-spread, harder-to-track hazard - whereas a gentle deflection, like DART's approach, alters the entire object's path as a single, predictable body.",
+              "options": [
+                {
+                  "text": "It could create multiple fragments that might still threaten Earth, in a harder-to-track spread",
+                  "is_correct": true
+                },
+                {
+                  "text": "Explosions have absolutely no drawbacks compared to gentle deflection",
+                  "is_correct": false
+                },
+                {
+                  "text": "This approach would definitely be safer and more effective than DART's method",
+                  "is_correct": false
+                },
+                {
+                  "text": "Asteroids are physically incapable of being broken apart by any explosion",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The distinction between a meteoroid, meteor, and meteorite illustrates:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether these three terms describe three completely different objects, or one object at different stages.",
+              "explanation_text": "These three terms describe the same physical object at three different stages of its journey - in space, burning up in the atmosphere, and (if it survives) on the ground - rather than three fundamentally different types of objects.",
+              "options": [
+                {
+                  "text": "The same object, described at three different stages of its journey",
+                  "is_correct": true
+                },
+                {
+                  "text": "Three completely unrelated types of astronomical objects",
+                  "is_correct": false
+                },
+                {
+                  "text": "Three different names for the exact same single moment in time",
+                  "is_correct": false
+                },
+                {
+                  "text": "A distinction with no real scientific basis or usefulness",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "DART's success in changing Dimorphos's orbit by a measurable amount is significant for real planetary defense primarily because it:",
+              "difficulty": "hard",
+              "hint_text": "Think about what this proved was actually achievable, beyond just theoretical prediction.",
+              "explanation_text": "It provided the first real, direct, measured confirmation that a kinetic impact deflection technique actually works in practice - moving planetary defense from a purely theoretical concept to a demonstrated, proven capability that could genuinely be used if a real hazardous asteroid were ever discovered.",
+              "options": [
+                {
+                  "text": "Provided the first real, measured proof that kinetic impact deflection actually works",
+                  "is_correct": true
+                },
+                {
+                  "text": "Proved that no asteroid could ever pose a genuine threat to Earth",
+                  "is_correct": false
+                },
+                {
+                  "text": "Had no practical significance for real planetary defense efforts",
+                  "is_correct": false
+                },
+                {
+                  "text": "Demonstrated that deflection technology is currently impossible to achieve",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The 2013 Chelyabinsk meteor never actually reached the ground - it exploded in the atmosphere - yet it still injured over 1,000 people. How is this possible if no fragment of the object ever hit anyone directly?",
+              "difficulty": "hard",
+              "hint_text": "Focus on the indirect physical effect produced by the atmospheric explosion itself.",
+              "explanation_text": "The meteor's explosion in the atmosphere released a powerful shockwave, and it was this shockwave - not any direct impact from the object itself - that shattered windows and caused most of the injuries, primarily from flying glass. This is a clear real-world example of how atmospheric energy release alone, without any object reaching the ground, can still cause substantial, widespread damage.",
+              "options": [
+                {
+                  "text": "The explosion's shockwave shattered windows, causing most injuries from flying glass",
+                  "is_correct": true
+                },
+                {
+                  "text": "This event is inaccurately described, and injuries did not actually occur",
+                  "is_correct": false
+                },
+                {
+                  "text": "The meteor secretly did reach the ground, contrary to official reports",
+                  "is_correct": false
+                },
+                {
+                  "text": "Atmospheric explosions from meteors cannot physically produce any shockwave",
+                  "is_correct": false
+                }
+              ],
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
