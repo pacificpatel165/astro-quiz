@@ -1,0 +1,346 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        {
+          "name": "Permutations & Combinations",
+          "class_level": "11",
+          "content_tier": "strong",
+          "description": "Counting arrangements and selections without listing every possibility - from lottery odds to password strength to seating charts, all built on the same handful of counting principles.",
+          "motivation_text": "Permutations and combinations aren't just exam formulas - they're the mathematics behind some of the most consequential decisions you'll ever make: how strong a password actually is, why lottery odds are so extreme, and how to fairly schedule a tournament. Once you can count possibilities without listing them one by one, an entire category of real-world problems opens up.",
+          "curiosity_questions": [
+            "A 4-digit PIN has 10,000 possible combinations. Why does adding just one more digit make it 10 times harder to guess, not just a little harder?",
+            "In how many different orders could you actually arrange the books on a single shelf, if you had, say, 10 books?",
+            "Why do lottery jackpots grow so enormous compared to the ticket price - what does that tell you about the actual odds involved?",
+            "If a password only uses lowercase letters, is it really weaker than one that also allows uppercase letters and symbols - and by how much?",
+            "A knockout tournament with 16 teams needs how many total matches to produce a single champion?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - The Fundamental Counting Principle",
+              "text": "If one choice can be made in 'm' ways and a second, independent choice can be made in 'n' ways, the two choices together can be made in m × n ways. This single principle is the foundation for every permutation and combination formula that follows - everything else is just this idea applied repeatedly."
+            },
+            {
+              "title": "Step 2 - Permutations: when order matters",
+              "text": "A permutation counts arrangements where the order matters - like who finishes 1st, 2nd, and 3rd in a race. Choosing r items from n distinct items, in a specific order, gives nPr = n! / (n-r)! arrangements. Rearranging the same 3 people into different finishing positions counts as different outcomes."
+            },
+            {
+              "title": "Step 3 - Combinations: when order doesn't matter",
+              "text": "A combination counts selections where order doesn't matter - like choosing which 3 people make a committee, regardless of who was picked first. Choosing r items from n distinct items, with order ignored, gives nCr = n! / (r!(n-r)!) selections - always smaller than or equal to the corresponding permutation count, since it collapses all the different possible orderings of the same group into one."
+            },
+            {
+              "title": "Step 4 - Why this matters far beyond the classroom",
+              "text": "Password strength, lottery odds, genetic combinations, tournament scheduling, and even how many unique shuffles a deck of cards can have (a number so large it likely exceeds the count of atoms on Earth) all come down to permutations and combinations. Understanding which one applies - does order matter here, or not? - is the single most useful skill from this whole topic."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><text x=\"20\" y=\"30\" font-size=\"13\" fill=\"#e8e8e8\">Same 3 people, chosen from a group of 5:</text><rect x=\"30\" y=\"55\" width=\"180\" height=\"60\" fill=\"#4a90d9\" opacity=\"0.3\" rx=\"6\"/><text x=\"40\" y=\"75\" font-size=\"11\" fill=\"#7dd3fc\">Permutation (order matters)</text><text x=\"40\" y=\"95\" font-size=\"10\" fill=\"#e8e8e8\">A-B-C different from C-B-A</text><text x=\"40\" y=\"110\" font-size=\"10\" fill=\"#e8e8e8\">-&gt; 60 possible arrangements</text><rect x=\"260\" y=\"55\" width=\"180\" height=\"60\" fill=\"#f5c542\" opacity=\"0.3\" rx=\"6\"/><text x=\"270\" y=\"75\" font-size=\"11\" fill=\"#f5c542\">Combination (order ignored)</text><text x=\"270\" y=\"95\" font-size=\"10\" fill=\"#e8e8e8\">A-B-C same as C-B-A</text><text x=\"270\" y=\"110\" font-size=\"10\" fill=\"#e8e8e8\">-&gt; 10 possible groups</text><text x=\"10\" y=\"160\" font-size=\"10\" fill=\"#9aa0a6\">Same selection, wildly different count - depending only on whether order matters</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Mathematics - Permutations and Combinations)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "Khan Academy - Permutations and Combinations (Class 11 India, NCERT-aligned)", "url": "https://www.khanacademy.org/math/in-in-grade-11-ncert/x79978c5cf3a8f108:permutations-and-combinations", "category": "External"},
+            {"title": "Vedantu - Permutations and Combinations (JEE Main)", "url": "https://www.vedantu.com/jee-main/maths-permutations-and-combinations", "category": "External"},
+            {"title": "BYJU'S - Permutation and Combination", "url": "https://byjus.com/maths/permutation-and-combination/", "category": "External"},
+            {"title": "Permutation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Permutation", "category": "External"},
+            {"title": "Combination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Combination", "category": "External"}
+          ],
+          "challenge_question_text": "A committee of 3 people is being chosen from a group of 5 candidates. Without calculating anything, explain why the number of possible committees is smaller than the number of possible ways to assign 3 specific roles (President, Secretary, Treasurer) to 3 of those same 5 candidates.",
+          "challenge_answer_text": "Because assigning distinct roles cares about order (who gets which specific role), while choosing a committee does not - so the same group of 3 people corresponds to multiple different role-assignments, but only one committee.",
+          "challenge_reasoning_text": "Choosing 3 people for specific, distinct roles is a permutation problem - swapping which person holds which role produces a genuinely different outcome. Choosing 3 people for an unordered committee is a combination problem - swapping who was 'chosen first' changes nothing about the final committee. Since every unordered group of 3 corresponds to multiple different possible role-orderings (specifically 3! = 6 different orderings per group), the permutation count is always larger than the combination count for the same n and r - exactly by that factor of r!.",
+          "flashcards": [
+            {
+              "front": "What is the Fundamental Counting Principle?",
+              "back": "If one choice can be made in m ways and a second independent choice in n ways, both choices together can be made in m × n ways."
+            },
+            {
+              "front": "What is a permutation, and what is its formula?",
+              "back": "An arrangement where order matters. nPr = n! / (n-r)! ways to arrange r items chosen from n distinct items."
+            },
+            {
+              "front": "What is a combination, and what is its formula?",
+              "back": "A selection where order does not matter. nCr = n! / (r!(n-r)!) ways to choose r items from n distinct items."
+            },
+            {
+              "front": "How are permutations and combinations of the same n and r related?",
+              "back": "nPr = nCr × r! - a permutation count is always the combination count multiplied by the number of ways to order each selected group."
+            },
+            {
+              "front": "What's the single most useful question to ask before solving a counting problem?",
+              "back": "Does the order of selection matter for this specific problem? If yes, use permutations; if no, use combinations."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "The Fundamental Counting Principle states that if one choice can be made in m ways and an independent second choice in n ways, both together can be made in:",
+              "difficulty": "easy",
+              "hint_text": "Think about combining two independent choices - what operation combines their counts?",
+              "explanation_text": "The Fundamental Counting Principle states that independent choices combine by multiplication: m ways for the first choice, times n ways for the second, gives m × n total combined outcomes.",
+              "options": [
+                {"text": "m × n ways", "is_correct": true},
+                {"text": "m + n ways", "is_correct": false},
+                {"text": "m - n ways", "is_correct": false},
+                {"text": "m / n ways", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A permutation is best described as an arrangement where:",
+              "difficulty": "easy",
+              "hint_text": "Think about whether swapping two selected items changes the outcome.",
+              "explanation_text": "A permutation is an arrangement where order matters - swapping two selected items produces a genuinely different outcome.",
+              "options": [
+                {"text": "Order matters", "is_correct": true},
+                {"text": "Order does not matter", "is_correct": false},
+                {"text": "Repetition is required", "is_correct": false},
+                {"text": "Only two items can ever be arranged", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A combination is best described as a selection where:",
+              "difficulty": "easy",
+              "hint_text": "Think about whether the specific order the items were picked in changes the final result.",
+              "explanation_text": "A combination is a selection where order does not matter - the same group of chosen items counts as one single outcome, regardless of the order they were selected in.",
+              "options": [
+                {"text": "Order does not matter", "is_correct": true},
+                {"text": "Order matters", "is_correct": false},
+                {"text": "Every item must be selected", "is_correct": false},
+                {"text": "Only combinations of exactly 2 items are possible", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The formula for permutations, nPr, is given by:",
+              "difficulty": "medium",
+              "hint_text": "Recall the factorial expression involving n and n-r.",
+              "explanation_text": "The number of permutations of r items chosen from n distinct items is nPr = n! / (n-r)!.",
+              "options": [
+                {"text": "n! / (n-r)!", "is_correct": true},
+                {"text": "n! / (r!(n-r)!)", "is_correct": false},
+                {"text": "n! × r!", "is_correct": false},
+                {"text": "n! + r!", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The formula for combinations, nCr, is given by:",
+              "difficulty": "medium",
+              "hint_text": "Recall the factorial expression that also divides out the arrangements within each selected group.",
+              "explanation_text": "The number of combinations of r items chosen from n distinct items is nCr = n! / (r!(n-r)!) - the permutation formula, further divided by r! to remove the effect of internal ordering.",
+              "options": [
+                {"text": "n! / (r!(n-r)!)", "is_correct": true},
+                {"text": "n! / (n-r)!", "is_correct": false},
+                {"text": "n! - r!", "is_correct": false},
+                {"text": "r! / n!", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A 4-digit PIN (using digits 0-9, repetition allowed) has how many possible combinations?",
+              "difficulty": "medium",
+              "hint_text": "Apply the Fundamental Counting Principle across all 4 independent digit positions.",
+              "explanation_text": "Each of the 4 digit positions independently has 10 possible values (0-9), so by the Fundamental Counting Principle, the total is 10 × 10 × 10 × 10 = 10,000 possible PINs.",
+              "options": [
+                {"text": "10,000", "is_correct": true},
+                {"text": "40", "is_correct": false},
+                {"text": "10", "is_correct": false},
+                {"text": "1,000,000", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why does adding one extra digit to a PIN (going from 4 digits to 5) increase the number of possible combinations by a factor of 10, not just a small amount?",
+              "difficulty": "medium",
+              "hint_text": "Think about the Fundamental Counting Principle applied to one additional independent digit position.",
+              "explanation_text": "Each additional digit position independently multiplies the total combinations by 10 (the number of possible values for that position), following directly from the Fundamental Counting Principle - not simply adding 10 more combinations, but multiplying the existing total by 10.",
+              "options": [
+                {"text": "Each new digit position multiplies the total by 10, following the counting principle", "is_correct": true},
+                {"text": "Adding a digit only adds 10 extra combinations total", "is_correct": false},
+                {"text": "Adding a digit has no effect on the total number of combinations", "is_correct": false},
+                {"text": "Adding a digit actually reduces the number of combinations", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "In how many different orders can 10 distinct books be arranged on a single shelf?",
+              "difficulty": "medium",
+              "hint_text": "This is a permutation of all 10 items, using all of them in the arrangement.",
+              "explanation_text": "Arranging all 10 distinct books in a row is a permutation of 10 items taken 10 at a time: 10P10 = 10! = 3,628,800 possible orders.",
+              "options": [
+                {"text": "3,628,800", "is_correct": true},
+                {"text": "100", "is_correct": false},
+                {"text": "10", "is_correct": false},
+                {"text": "45", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A standard deck of 52 playing cards can be shuffled into 52! possible unique orderings. This number is so enormous that it's often compared to:",
+              "difficulty": "hard",
+              "hint_text": "Think about what astronomically large physical quantity this factorial is sometimes compared against.",
+              "explanation_text": "52! is so large (roughly 8 × 10^67) that it's often compared to the estimated number of atoms on Earth - a striking illustration of how quickly factorials grow, well beyond ordinary intuition.",
+              "options": [
+                {"text": "The estimated number of atoms on Earth", "is_correct": true},
+                {"text": "The number of people currently alive", "is_correct": false},
+                {"text": "The number of seconds in a year", "is_correct": false},
+                {"text": "The population of a single large city", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A password uses only lowercase letters (26 options) for each of its 8 characters, with repetition allowed. Roughly how many possible passwords are there?",
+              "difficulty": "medium",
+              "hint_text": "Apply the counting principle across all 8 independent character positions.",
+              "explanation_text": "With 26 choices for each of 8 independent character positions, the total is 26^8, which is approximately 208 billion possible passwords.",
+              "options": [
+                {"text": "About 208 billion", "is_correct": true},
+                {"text": "About 208", "is_correct": false},
+                {"text": "About 26", "is_correct": false},
+                {"text": "About 8", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "If that same 8-character password could also use uppercase letters and 10 digits (62 total options per character, instead of 26), how would the total number of possible passwords change?",
+              "difficulty": "hard",
+              "hint_text": "Think about how increasing the number of options at each independent position affects the total, given the counting principle involves exponents here.",
+              "explanation_text": "Since the total is (options per character)^8, increasing from 26 to 62 options per character results in 62^8 versus 26^8 - a dramatically larger number (roughly 218 trillion vs. 208 billion), showing how much stronger passwords become with a larger character set, not just a modestly larger one.",
+              "options": [
+                {"text": "It would increase dramatically, since options are raised to the 8th power", "is_correct": true},
+                {"text": "It would only increase by a small, roughly proportional amount", "is_correct": false},
+                {"text": "It would stay exactly the same", "is_correct": false},
+                {"text": "It would actually decrease", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "A lottery requires choosing 6 numbers from 1 to 49, with no regard to the order they're drawn in. This is an example of:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether the order the winning numbers are announced in actually matters for winning.",
+              "explanation_text": "Since the order the 6 numbers are drawn or matched in doesn't affect whether you win, this is a combination problem - specifically 49C6, which evaluates to a very large number, explaining why lottery odds are so extreme.",
+              "options": [
+                {"text": "A combination problem", "is_correct": true},
+                {"text": "A permutation problem", "is_correct": false},
+                {"text": "Neither a permutation nor a combination problem", "is_correct": false},
+                {"text": "A problem with no valid mathematical solution", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "A knockout tournament with 16 teams (where losing a single match eliminates a team) requires how many total matches to produce one champion?",
+              "difficulty": "hard",
+              "hint_text": "Think about how many teams need to be eliminated in total, and how many losses each match produces.",
+              "explanation_text": "Since exactly one team is eliminated per match, and 15 of the 16 teams must eventually be eliminated to leave a single champion, exactly 15 matches are required in total - regardless of how the bracket is structured.",
+              "options": [
+                {"text": "15 matches", "is_correct": true},
+                {"text": "16 matches", "is_correct": false},
+                {"text": "8 matches", "is_correct": false},
+                {"text": "256 matches", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "5 people are available, and a committee of 3 must be chosen (order doesn't matter). How many different committees are possible?",
+              "difficulty": "medium",
+              "hint_text": "This is a direct application of the combination formula with n=5 and r=3.",
+              "explanation_text": "Using 5C3 = 5! / (3!(5-3)!) = 120 / (6 × 2) = 10, there are 10 possible committees.",
+              "options": [
+                {"text": "10", "is_correct": true},
+                {"text": "60", "is_correct": false},
+                {"text": "15", "is_correct": false},
+                {"text": "120", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "From the same 5 people, if instead 3 distinct roles (President, Secretary, Treasurer) must be assigned, how many different assignments are possible?",
+              "difficulty": "medium",
+              "hint_text": "This is a permutation problem, since which specific role each person gets now matters.",
+              "explanation_text": "Using 5P3 = 5! / (5-3)! = 120 / 2 = 60, there are 60 possible ways to assign the 3 distinct roles - exactly 6 times (3!) larger than the 10 unordered committees, since each committee corresponds to 6 different possible role-orderings.",
+              "options": [
+                {"text": "60", "is_correct": true},
+                {"text": "10", "is_correct": false},
+                {"text": "120", "is_correct": false},
+                {"text": "20", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A student calculates that choosing 3 books from a shelf of 5 to place in a specific order (1st, 2nd, 3rd position) gives the same answer as choosing 3 books to form an unordered stack. What is wrong with this reasoning?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether these two scenarios actually treat order the same way.",
+              "explanation_text": "This reasoning is incorrect - placing books in specific ordered positions is a permutation problem (5P3 = 60), while forming an unordered stack is a combination problem (5C3 = 10). These give different answers precisely because one scenario cares about order and the other does not.",
+              "options": [
+                {"text": "The two scenarios treat order differently and should use different formulas, giving different answers", "is_correct": true},
+                {"text": "The reasoning is actually completely correct in this case", "is_correct": false},
+                {"text": "Permutations and combinations always give identical answers regardless of context", "is_correct": false},
+                {"text": "Neither scenario can actually be solved using permutations or combinations", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "The relationship between permutations and combinations for the same n and r is given by:",
+              "difficulty": "medium",
+              "hint_text": "Think about what additional factor accounts for the internal ordering within each selected group.",
+              "explanation_text": "The relationship is nPr = nCr × r! - the permutation count equals the combination count multiplied by the number of ways to internally order each selected group of r items.",
+              "options": [
+                {"text": "nPr = nCr × r!", "is_correct": true},
+                {"text": "nPr = nCr + r!", "is_correct": false},
+                {"text": "nPr = nCr / r!", "is_correct": false},
+                {"text": "nPr and nCr are always exactly equal", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If r = 1 (selecting just a single item from n options), what is true about nPr and nCr in this specific case?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether 'order' can even meaningfully apply when only one item is being selected.",
+              "explanation_text": "When r = 1, both nPr and nCr equal n - since there's only one item involved, there's no internal ordering to distinguish permutations from combinations (1! = 1), so the two formulas collapse to the same value.",
+              "options": [
+                {"text": "nPr and nCr are equal, both equal to n", "is_correct": true},
+                {"text": "nPr is always much larger than nCr, even when r=1", "is_correct": false},
+                {"text": "Neither formula can be applied when r=1", "is_correct": false},
+                {"text": "nCr is always larger than nPr in this case", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "How many different 3-digit codes can be formed using digits 1-9 if no digit may repeat, and order matters?",
+              "difficulty": "medium",
+              "hint_text": "This is a permutation problem, since repetition is not allowed and order matters.",
+              "explanation_text": "Using 9P3 = 9! / (9-3)! = 362,880 / 720 = 504, there are 504 possible codes.",
+              "options": [
+                {"text": "504", "is_correct": true},
+                {"text": "729", "is_correct": false},
+                {"text": "84", "is_correct": false},
+                {"text": "27", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Genetic combinations, tournament brackets, and password strength calculations all rely on permutations and combinations primarily because they all involve:",
+              "difficulty": "medium",
+              "hint_text": "Think about the shared underlying mathematical structure connecting these seemingly unrelated real-world situations.",
+              "explanation_text": "All of these situations involve counting possible arrangements or selections from a set of options - exactly the kind of problem permutations and combinations are designed to solve, regardless of how different the surface-level context appears.",
+              "options": [
+                {"text": "Counting possible arrangements or selections from a set of options", "is_correct": true},
+                {"text": "They are entirely unrelated mathematical concepts with no shared structure", "is_correct": false},
+                {"text": "They only involve addition, not multiplication of possibilities", "is_correct": false},
+                {"text": "They can only be solved using calculus, not counting principles", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "A 4-digit PIN using digits 0-9 has 10,000 possible combinations. Why does adding just one more digit position make it 10 times harder to guess, rather than just a little harder?",
+              "difficulty": "hard",
+              "hint_text": "Focus on the multiplicative, not additive, nature of the Fundamental Counting Principle.",
+              "explanation_text": "By the Fundamental Counting Principle, each additional independent digit position multiplies the total number of combinations by 10 (its own number of possible values), rather than simply adding a small, fixed number of new combinations - which is exactly why even one extra digit produces a dramatically larger, not marginally larger, search space for anyone trying to guess it.",
+              "options": [
+                {"text": "Each additional digit multiplies the total combinations by 10, rather than adding a small fixed amount", "is_correct": true},
+                {"text": "Adding a digit only adds 10 more possible combinations in total", "is_correct": false},
+                {"text": "PIN length actually has no effect on the total number of combinations", "is_correct": false},
+                {"text": "This effect only applies to letters, not to numeric digits", "is_correct": false}
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

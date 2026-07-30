@@ -1,0 +1,334 @@
+{
+  "subjects": [
+    {
+      "name": "Physics",
+      "topics": [
+        {
+          "name": "Work, Energy and Power",
+          "class_level": "11",
+          "content_tier": "strong",
+          "description": "How the precise physics definitions of work, energy, and power - stricter than their everyday meanings - explain everything from roller coasters to the human body's own energy budget.",
+          "motivation_text": "In everyday language, 'work' can mean almost any effort at all - studying, thinking hard, holding a heavy bag while standing still. In physics, work has a much stricter, more precise meaning, and that precision is exactly what makes it powerful: it lets you calculate, exactly, how energy moves through roller coasters, car engines, and even your own body.",
+          "curiosity_questions": [
+            "If you hold a heavy suitcase perfectly still for an hour, have you done any physics 'work' on it at all?",
+            "A roller coaster has no engine pushing it around most of the track. Where does all its motion actually come from?",
+            "Two cars accelerate to the same speed, but one takes twice as long. Did they do the same amount of work, or use the same amount of power?",
+            "Why do your leg muscles get tired walking up a steep hill, even though you might be walking quite slowly?",
+            "If energy can't be created or destroyed, where does the kinetic energy of a braking car actually go?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - What 'work' precisely means in physics",
+              "text": "In physics, work is done only when a force causes a displacement in the direction of that force: W = F × d × cos(θ). Crucially, if there's no displacement at all - like holding a heavy suitcase perfectly still - zero physics work is done, no matter how tired your arm gets, since your muscles' effort isn't the same thing as the physics quantity of work."
+            },
+            {
+              "title": "Step 2 - Energy: the capacity to do work",
+              "text": "Energy is the capacity to do work, and it comes in many forms - kinetic energy (motion, KE = ½mv²) and potential energy (position, like gravitational PE = mgh) being two of the most fundamental. The work-energy theorem directly links the two: the net work done on an object equals its change in kinetic energy."
+            },
+            {
+              "title": "Step 3 - Energy conservation: a roller coaster's real engine",
+              "text": "A roller coaster's initial climb converts the motor's work into gravitational potential energy at the top. From there, as the car descends, that potential energy converts back into kinetic energy - speeding the car up - with the total mechanical energy (ignoring friction) staying constant throughout the ride. This is exactly why the first hill of a coaster is almost always its tallest: it has to store enough energy for the whole rest of the ride."
+            },
+            {
+              "title": "Step 4 - Power: how fast work gets done",
+              "text": "Power measures the rate at which work is done, P = W/t - two processes can do the exact same amount of work, but the one that does it faster has greater power. This is exactly why two cars reaching the same speed in different times used the same energy, but very different power outputs - and it's the same reasoning behind comparing your own body's power output during different physical activities."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><path d=\"M 40 150 L 140 40 L 240 150 L 340 90 L 440 150\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"40\" r=\"8\" fill=\"#f5c542\"/><text x=\"100\" y=\"25\" font-size=\"10\" fill=\"#f5c542\">Max PE, zero KE (top)</text><circle cx=\"240\" cy=\"150\" r=\"8\" fill=\"#4ade80\"/><text x=\"190\" y=\"170\" font-size=\"10\" fill=\"#4ade80\">Max KE, min PE (bottom)</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">A roller coaster: potential energy converting to kinetic, and back again</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Physics - Work, Energy and Power)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "Khan Academy - Work, Energy and Power (Class 11 India, NCERT-aligned)", "url": "https://www.khanacademy.org/science/in-in-class11th-physics/in-in-class11th-physics-work-energy-and-power", "category": "External"},
+            {"title": "Vedantu - Work, Energy and Power Revision Notes", "url": "https://www.vedantu.com/revision-notes/cbse-class-11-physics-notes-chapter-5-work-energy-and-power", "category": "External"},
+            {"title": "BYJU'S - Work, Energy and Power Class 11 Notes", "url": "https://byjus.com/cbse-notes/work-energy-power-class-11-notes-pdf/", "category": "External"},
+            {"title": "Work (physics) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Work_(physics)", "category": "External"},
+            {"title": "Conservation of Energy - Wikipedia", "url": "https://en.wikipedia.org/wiki/Conservation_of_energy", "category": "External"}
+          ],
+          "challenge_question_text": "You hold a 10 kg bag perfectly still, at arm's length, for a full hour, and your arm gets extremely tired. According to the physics definition of work, how much work have you done on the bag - and why does this feel so counterintuitive?",
+          "challenge_answer_text": "Zero work has been done on the bag, because the bag has no displacement at all - it feels counterintuitive because your muscles are still expending biological energy (through repeated tiny contractions) even though no physics work is being done on the object itself.",
+          "challenge_reasoning_text": "Physics work strictly requires displacement in the direction of an applied force (W = F × d × cos(θ)); since the bag never moves, d = 0, and therefore W = 0, regardless of how much force your arm applies or how tired you get. The confusion arises because your muscles aren't actually a single, steady force - they're constantly making and releasing thousands of tiny contractions to resist gravity, consuming real biological (metabolic) energy in the process, even though none of that energy translates into physics work on the external object. This is exactly why holding something heavy is exhausting, without contradicting the physics definition of work.",
+          "flashcards": [
+            {
+              "front": "What is the physics definition of work?",
+              "back": "W = F × d × cos(θ) - work is done only when a force causes displacement in the direction of that force."
+            },
+            {
+              "front": "What is the work-energy theorem?",
+              "back": "The net work done on an object equals its change in kinetic energy."
+            },
+            {
+              "front": "What are the two most fundamental forms of mechanical energy?",
+              "back": "Kinetic energy (KE = ½mv², due to motion) and potential energy (like gravitational PE = mgh, due to position)."
+            },
+            {
+              "front": "What does the law of conservation of energy state, in the context of a roller coaster?",
+              "back": "Ignoring friction, total mechanical energy (KE + PE) stays constant - energy just converts between kinetic and potential forms throughout the ride."
+            },
+            {
+              "front": "What is power, and how does it differ from work?",
+              "back": "Power is the rate at which work is done, P = W/t - two processes can do the same total work but have very different power if one takes much longer than the other."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "In physics, work is done on an object only when:",
+              "difficulty": "easy",
+              "hint_text": "Think about what must actually happen to the object, beyond just a force being applied.",
+              "explanation_text": "Physics work requires that a force causes an actual displacement of the object in the direction of that force - force alone, without displacement, does not count as work.",
+              "options": [
+                {"text": "A force causes displacement in the direction of that force", "is_correct": true},
+                {"text": "Any force is applied at all, regardless of displacement", "is_correct": false},
+                {"text": "An object simply exists in a gravitational field", "is_correct": false},
+                {"text": "A person feels physically tired", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The formula for work done by a constant force is:",
+              "difficulty": "easy",
+              "hint_text": "Recall the formula involving force, displacement, and the angle between them.",
+              "explanation_text": "Work done is W = F × d × cos(θ), where F is force, d is displacement, and θ is the angle between the force and displacement directions.",
+              "options": [
+                {"text": "W = F × d × cos(θ)", "is_correct": true},
+                {"text": "W = F + d", "is_correct": false},
+                {"text": "W = F / d", "is_correct": false},
+                {"text": "W = F × d²", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "If you hold a heavy suitcase perfectly still for an hour, the physics work done on the suitcase is:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether the suitcase actually moves at all during this time.",
+              "explanation_text": "Since the suitcase has zero displacement (it never moves), the physics work done on it is exactly zero, regardless of how much force is applied or how tired your arm gets.",
+              "options": [
+                {"text": "Zero", "is_correct": true},
+                {"text": "A large positive amount", "is_correct": false},
+                {"text": "A large negative amount", "is_correct": false},
+                {"text": "It cannot be determined without knowing the suitcase's mass", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Kinetic energy is calculated using the formula:",
+              "difficulty": "easy",
+              "hint_text": "Recall the formula involving mass and velocity.",
+              "explanation_text": "Kinetic energy is KE = ½mv², where m is mass and v is velocity.",
+              "options": [
+                {"text": "KE = ½mv²", "is_correct": true},
+                {"text": "KE = mgh", "is_correct": false},
+                {"text": "KE = F × d", "is_correct": false},
+                {"text": "KE = mv", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Gravitational potential energy is calculated using the formula:",
+              "difficulty": "easy",
+              "hint_text": "Recall the formula involving mass, gravitational acceleration, and height.",
+              "explanation_text": "Gravitational potential energy is PE = mgh, where m is mass, g is gravitational acceleration, and h is height above a reference point.",
+              "options": [
+                {"text": "PE = mgh", "is_correct": true},
+                {"text": "PE = ½mv²", "is_correct": false},
+                {"text": "PE = F × d", "is_correct": false},
+                {"text": "PE = mv²", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The work-energy theorem states that:",
+              "difficulty": "medium",
+              "hint_text": "Think about the direct relationship between net work and a change in a specific type of energy.",
+              "explanation_text": "The work-energy theorem states that the net work done on an object equals its change in kinetic energy - a direct link between the force-and-displacement concept of work and the motion-based concept of kinetic energy.",
+              "options": [
+                {"text": "Net work done equals the change in kinetic energy", "is_correct": true},
+                {"text": "Net work done equals the change in potential energy only", "is_correct": false},
+                {"text": "Work and energy are entirely unrelated quantities", "is_correct": false},
+                {"text": "Net work done is always exactly zero", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "On a roller coaster, ignoring friction, as the car descends from the highest point of the track, its potential energy:",
+              "difficulty": "medium",
+              "hint_text": "Think about what happens to height-based energy as height decreases, and where that energy goes.",
+              "explanation_text": "As the car descends, its potential energy decreases (since height decreases) while its kinetic energy increases by a corresponding amount, keeping the total mechanical energy constant.",
+              "options": [
+                {"text": "Decreases, while kinetic energy increases correspondingly", "is_correct": true},
+                {"text": "Increases, while kinetic energy decreases correspondingly", "is_correct": false},
+                {"text": "Stays exactly constant throughout the descent", "is_correct": false},
+                {"text": "Simply disappears with no corresponding change elsewhere", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Why is the first hill of a roller coaster almost always the tallest point on the entire track?",
+              "difficulty": "hard",
+              "hint_text": "Think about where all of the coaster's mechanical energy for the rest of the ride actually comes from.",
+              "explanation_text": "The first hill's height determines the maximum potential energy stored in the system (via the motor's initial work lifting the car), and since total mechanical energy can only decrease afterward due to friction, no later hill can be taller than the first without external energy input.",
+              "options": [
+                {"text": "It stores the maximum energy needed to power the rest of the ride", "is_correct": true},
+                {"text": "Height has no actual relationship to a roller coaster's stored energy", "is_correct": false},
+                {"text": "This is purely an aesthetic design choice with no physics basis", "is_correct": false},
+                {"text": "Later hills always need to be taller for safety reasons", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Power is defined as:",
+              "difficulty": "easy",
+              "hint_text": "Think about the relationship between work done and the time it takes.",
+              "explanation_text": "Power is the rate at which work is done, P = W/t, where W is work and t is time.",
+              "options": [
+                {"text": "The rate at which work is done, P = W/t", "is_correct": true},
+                {"text": "The total amount of work done, regardless of time", "is_correct": false},
+                {"text": "The force applied to an object", "is_correct": false},
+                {"text": "The mass of an object multiplied by its velocity", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Two cars accelerate to the same final speed from rest, using the same total energy, but Car A takes half the time Car B does. Which car has the greater power output?",
+              "difficulty": "medium",
+              "hint_text": "Apply the power formula directly - same work, different time.",
+              "explanation_text": "Since power is work divided by time, and Car A does the same work in half the time, Car A has twice the power output of Car B, even though both cars did the same total amount of work.",
+              "options": [
+                {"text": "Car A (the faster one)", "is_correct": true},
+                {"text": "Car B (the slower one)", "is_correct": false},
+                {"text": "Both cars have exactly equal power", "is_correct": false},
+                {"text": "Power cannot be compared without knowing each car's mass", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Why do your leg muscles get tired walking up a steep hill, even at a relatively slow, steady walking pace?",
+              "difficulty": "medium",
+              "hint_text": "Think about what kind of energy is being continuously added to your body as you gain height, regardless of your speed.",
+              "explanation_text": "Walking uphill continuously increases your gravitational potential energy (as your height increases), requiring your muscles to continuously do real physics work against gravity - unlike walking on flat ground, where height (and therefore PE) doesn't change.",
+              "options": [
+                {"text": "Your muscles continuously do work against gravity as your height increases", "is_correct": true},
+                {"text": "Walking uphill involves no actual physics work at all", "is_correct": false},
+                {"text": "Muscle fatigue has no connection to energy or work in physics", "is_correct": false},
+                {"text": "This only happens because of walking speed, not height gained", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "When a car brakes and comes to a stop, its kinetic energy is primarily converted into:",
+              "difficulty": "medium",
+              "hint_text": "Think about what physical effect braking has on the brake pads and surrounding air, beyond just stopping the car.",
+              "explanation_text": "The car's kinetic energy is primarily converted into heat energy, due to friction between the brake pads and the wheels (and some air resistance), consistent with the law of conservation of energy - energy isn't destroyed, just transformed into a less useful form.",
+              "options": [
+                {"text": "Heat energy, mainly from friction in the brakes", "is_correct": true},
+                {"text": "The kinetic energy simply disappears entirely", "is_correct": false},
+                {"text": "It converts directly back into potential energy", "is_correct": false},
+                {"text": "It converts into an equivalent amount of additional mass", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "The unit of power in the SI system is the:",
+              "difficulty": "easy",
+              "hint_text": "Recall the standard SI unit named after a well-known scientist associated with energy and power.",
+              "explanation_text": "The SI unit of power is the watt (W), equal to one joule of work done per second.",
+              "options": [
+                {"text": "Watt", "is_correct": true},
+                {"text": "Joule", "is_correct": false},
+                {"text": "Newton", "is_correct": false},
+                {"text": "Pascal", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The unit of work and energy in the SI system is the:",
+              "difficulty": "easy",
+              "hint_text": "Recall the standard SI unit for energy, distinct from the unit of power.",
+              "explanation_text": "The SI unit of work and energy is the joule (J), while power (the rate of doing work) is measured in watts.",
+              "options": [
+                {"text": "Joule", "is_correct": true},
+                {"text": "Watt", "is_correct": false},
+                {"text": "Newton", "is_correct": false},
+                {"text": "Kilogram", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A student says 'the man carrying a heavy bag up a flight of stairs is doing no work, since he moves so slowly.' What's wrong with this statement?",
+              "difficulty": "hard",
+              "hint_text": "Focus on what actually determines whether physics work is done - not the speed of the motion.",
+              "explanation_text": "This statement is incorrect - work depends on force and displacement, not speed. Since the man's height increases (displacement occurs in the direction of the force needed to counteract gravity), real physics work is being done regardless of how slowly he moves; speed only affects the power (rate) of that work, not whether work is done at all.",
+              "options": [
+                {"text": "Work depends on displacement, not speed - work is still being done regardless of pace", "is_correct": true},
+                {"text": "This statement is completely correct as written", "is_correct": false},
+                {"text": "Work can only be done if an object moves at high speed", "is_correct": false},
+                {"text": "Carrying a bag never involves any displacement at all", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A hydroelectric dam converts the potential energy of stored water into electricity. This process most directly illustrates:",
+              "difficulty": "medium",
+              "hint_text": "Think about the general principle connecting the water's height to its usable energy.",
+              "explanation_text": "This illustrates gravitational potential energy conversion - water held at height has stored potential energy (PE = mgh), which converts into kinetic energy as it falls, ultimately driving turbines to generate electricity.",
+              "options": [
+                {"text": "Gravitational potential energy converting into other useful forms of energy", "is_correct": true},
+                {"text": "A violation of the law of conservation of energy", "is_correct": false},
+                {"text": "Kinetic energy being created from nothing", "is_correct": false},
+                {"text": "A process entirely unrelated to work or energy concepts", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "If a force is applied at a 90-degree angle to an object's actual direction of displacement, the work done by that force is:",
+              "difficulty": "hard",
+              "hint_text": "Recall the role of the cosine term in the work formula, specifically at a 90-degree angle.",
+              "explanation_text": "Since cos(90°) = 0, the work formula W = F × d × cos(θ) evaluates to zero in this case - a force perpendicular to the direction of motion does no work at all, regardless of its magnitude.",
+              "options": [
+                {"text": "Zero", "is_correct": true},
+                {"text": "Equal to F × d exactly", "is_correct": false},
+                {"text": "Negative, but not zero", "is_correct": false},
+                {"text": "Impossible to determine without more information", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "The human body's own energy use while exercising can be understood using the same work-energy concepts as machines, because:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether the underlying physical principles differ for biological versus mechanical systems.",
+              "explanation_text": "The fundamental physics of work, energy, and power apply universally to any system doing work against a force - whether that system is a machine or a human body - which is exactly why exercise physiology can meaningfully talk about 'power output' in the same units used for engines.",
+              "options": [
+                {"text": "The same physical principles of work, energy, and power apply universally, regardless of the system", "is_correct": true},
+                {"text": "The human body follows a completely separate, unrelated set of physical laws", "is_correct": false},
+                {"text": "Machines and biological systems cannot be compared in any way", "is_correct": false},
+                {"text": "Work and energy concepts only apply to non-living machines", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "If two identical weightlifters lift the same barbell to the same height, but one does it twice as fast as the other, which of these statements is accurate?",
+              "difficulty": "hard",
+              "hint_text": "Distinguish carefully between what stays the same (work) and what changes (power).",
+              "explanation_text": "Both weightlifters do the exact same amount of work (same force, same displacement), but the faster lifter has twice the power output, since power depends on how quickly that same work is completed.",
+              "options": [
+                {"text": "They do the same work, but the faster lifter has greater power", "is_correct": true},
+                {"text": "The faster lifter does more total work than the slower one", "is_correct": false},
+                {"text": "They have identical power, since the weight and height are the same", "is_correct": false},
+                {"text": "The slower lifter does more total work than the faster one", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "You hold a 10 kg bag perfectly still, at arm's length, for a full hour, and your arm gets extremely tired. According to the physics definition of work, how much work have you done on the bag, and why does this feel counterintuitive?",
+              "difficulty": "hard",
+              "hint_text": "Address both the strict physics answer and the biological reason it still feels tiring.",
+              "explanation_text": "Zero physics work is done on the bag, since it never moves (displacement = 0), regardless of the force applied. This feels counterintuitive because your muscles are not actually a single steady force - they constantly make and release tiny contractions to resist gravity, consuming real metabolic energy even though none of it translates into physics work on the external bag.",
+              "options": [
+                {"text": "Zero work - the bag has no displacement, though your muscles still expend real metabolic energy", "is_correct": true},
+                {"text": "A large amount of work, proportional to how tired your arm feels", "is_correct": false},
+                {"text": "Negative work, since you are resisting gravity", "is_correct": false},
+                {"text": "This scenario is impossible to analyze using physics concepts", "is_correct": false}
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

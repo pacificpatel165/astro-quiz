@@ -173,6 +173,9 @@ class Question(db.Model):
     is_challenge = db.Column(
         db.Boolean, default=False
     )  # 🎯 marks this as a bonus/harder challenge question
+    question_type = db.Column(
+        db.String(20), nullable=True
+    )  # 'fun_fact' / 'application' / 'tricky' / None (standard)
 
     options = db.relationship(
         "Option", backref="question", lazy=True, cascade="all, delete-orphan"

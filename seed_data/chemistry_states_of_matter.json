@@ -1,0 +1,335 @@
+{
+  "subjects": [
+    {
+      "name": "Chemistry",
+      "topics": [
+        {
+          "name": "States of Matter (Gas Laws)",
+          "class_level": "11",
+          "content_tier": "medium",
+          "description": "How Boyle's, Charles's, and the ideal gas laws - simple relationships between pressure, volume, and temperature - explain pressure cookers, scuba diving, weather balloons, and why aerosol cans carry warning labels.",
+          "motivation_text": "Gas laws can feel like pure algebra - rearrange PV=nRT and solve for the missing variable. But these same relationships explain real, sometimes dangerous, everyday phenomena: why a pressure cooker cooks food faster, why scuba divers must ascend slowly, why weather balloons expand as they rise, and why you should never leave an aerosol can in a hot car.",
+          "curiosity_questions": [
+            "A pressure cooker cooks food faster than an open pot at the exact same flame. What's actually different inside it?",
+            "Scuba divers are taught never to hold their breath while ascending, even for a few seconds. What could possibly go wrong?",
+            "Weather balloons are only partially inflated at launch, yet they expand dramatically as they rise into the upper atmosphere. Why?",
+            "Why does an aerosol can carry a warning against being left in a hot car, or thrown into a fire?",
+            "If you compress a gas into a smaller space without changing its temperature, does its pressure change - and if so, why?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Boyle's Law: pressure and volume, inversely linked",
+              "text": "At constant temperature, a gas's pressure and volume are inversely proportional: P1V1 = P2V2. Compress a gas into half its original volume, and its pressure roughly doubles - the same gas particles are now colliding with container walls twice as often in the same space."
+            },
+            {
+              "title": "Step 2 - Charles's Law: volume and temperature, directly linked",
+              "text": "At constant pressure, a gas's volume and absolute temperature are directly proportional: V1/T1 = V2/T2. Heat a gas and, if it's free to expand, its volume increases proportionally - which is exactly why a balloon left in direct sunlight visibly grows larger."
+            },
+            {
+              "title": "Step 3 - The Ideal Gas Law combines everything",
+              "text": "The ideal gas law, PV = nRT, ties pressure, volume, moles of gas, and temperature together into one single equation - Boyle's and Charles's laws are simply special cases of it, holding one variable constant at a time. This single equation is powerful enough to predict how a gas will behave under almost any combination of changing conditions."
+            },
+            {
+              "title": "Step 4 - Why these laws matter outside the lab",
+              "text": "A pressure cooker traps steam, raising internal pressure - which raises water's boiling point above 100°C, cooking food faster. A weather balloon expands as atmospheric pressure drops with altitude (Boyle's Law in reverse). A scuba diver's lungs, if held closed while ascending, would experience rapidly expanding gas as surrounding pressure drops - a serious, potentially fatal injury. Even an aerosol can's warning label is Charles's Law: heating the can raises internal pressure enough to risk rupture."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><rect x=\"40\" y=\"60\" width=\"120\" height=\"90\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"90\" r=\"4\" fill=\"#f5c542\"/><circle cx=\"110\" cy=\"110\" r=\"4\" fill=\"#f5c542\"/><circle cx=\"90\" cy=\"130\" r=\"4\" fill=\"#f5c542\"/><text x=\"45\" y=\"165\" font-size=\"10\" fill=\"#e8e8e8\">Large volume, low pressure</text><path d=\"M 180 105 L 240 105\" stroke=\"#e8e8e8\" stroke-width=\"1.5\"/><rect x=\"260\" y=\"75\" width=\"60\" height=\"60\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"95\" r=\"4\" fill=\"#f5c542\"/><circle cx=\"295\" cy=\"110\" r=\"4\" fill=\"#f5c542\"/><circle cx=\"305\" cy=\"90\" r=\"4\" fill=\"#f5c542\"/><text x=\"250\" y=\"165\" font-size=\"10\" fill=\"#e8e8e8\">Small volume, high pressure</text><text x=\"10\" y=\"20\" font-size=\"11\" fill=\"#9aa0a6\">Boyle's Law: same gas, compressed - pressure rises as volume falls</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {"title": "NCERT Official Textbook Portal (Chemistry - States of Matter)", "url": "https://ncert.nic.in/textbook.php", "category": "NCERT Textbook"},
+            {"title": "Khan Academy - States of Matter (Class 11 India, NCERT-aligned)", "url": "https://www.khanacademy.org/science/class-11-chemistry-india/xfbb6cb8fc2bd00c8:in-in-states-of-matter", "category": "External"},
+            {"title": "Vedantu - States of Matter (JEE Main)", "url": "https://www.vedantu.com/jee-main/chemistry-states-of-matter", "category": "External"},
+            {"title": "Boyle's Law - Wikipedia", "url": "https://en.wikipedia.org/wiki/Boyle%27s_law", "category": "External"},
+            {"title": "Charles's Law - Wikipedia", "url": "https://en.wikipedia.org/wiki/Charles%27s_law", "category": "External"},
+            {"title": "Ideal Gas Law - Wikipedia", "url": "https://en.wikipedia.org/wiki/Ideal_gas_law", "category": "External"}
+          ],
+          "challenge_question_text": "A sealed, half-empty aerosol can is left inside a hot car on a summer day. Using only Charles's Law, explain what happens inside the can, and why manufacturers specifically warn against this.",
+          "challenge_answer_text": "As the temperature inside the car rises, the gas inside the sealed can expands (or, since the can's volume is fixed, its internal pressure rises sharply), potentially exceeding the can's structural limit and causing it to rupture or explode.",
+          "challenge_reasoning_text": "Charles's Law describes volume and temperature as directly proportional at constant pressure - but an aerosol can is a rigid, sealed, fixed-volume container, so instead of expanding, the trapped gas's pressure rises directly with temperature instead (a related consequence of the same underlying gas behavior, sometimes separately named Gay-Lussac's Law for constant volume). A hot car can reach temperatures well above what the can was designed for, and the resulting pressure increase can exceed the can's structural strength, causing it to rupture violently - exactly why aerosol product warning labels specifically call out heat and direct sunlight as hazards, not just fire.",
+          "flashcards": [
+            {
+              "front": "What does Boyle's Law state?",
+              "back": "At constant temperature, a gas's pressure and volume are inversely proportional: P1V1 = P2V2."
+            },
+            {
+              "front": "What does Charles's Law state?",
+              "back": "At constant pressure, a gas's volume and absolute temperature are directly proportional: V1/T1 = V2/T2."
+            },
+            {
+              "front": "What is the Ideal Gas Law, and how does it relate to Boyle's and Charles's Laws?",
+              "back": "PV = nRT - it combines pressure, volume, moles, and temperature into one equation; Boyle's and Charles's laws are special cases where one variable is held constant."
+            },
+            {
+              "front": "Why does a pressure cooker cook food faster than an open pot?",
+              "back": "Trapped steam raises internal pressure, which raises water's boiling point above 100°C - cooking food faster at that higher temperature."
+            },
+            {
+              "front": "Why must scuba divers never hold their breath while ascending?",
+              "back": "As surrounding water pressure decreases during ascent, trapped air in the lungs would expand rapidly (Boyle's Law) if not allowed to escape, risking serious lung injury."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Boyle's Law describes the relationship between a gas's:",
+              "difficulty": "easy",
+              "hint_text": "Think about which two variables are held related, while temperature stays fixed.",
+              "explanation_text": "Boyle's Law describes the inverse relationship between a gas's pressure and volume, at constant temperature: P1V1 = P2V2.",
+              "options": [
+                {"text": "Pressure and volume (at constant temperature)", "is_correct": true},
+                {"text": "Temperature and volume (at constant pressure)", "is_correct": false},
+                {"text": "Temperature and pressure (at constant volume)", "is_correct": false},
+                {"text": "Mass and temperature", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "According to Boyle's Law, if a gas's volume is compressed to half its original size (temperature constant), its pressure will:",
+              "difficulty": "medium",
+              "hint_text": "Recall the inverse proportionality relationship in Boyle's Law.",
+              "explanation_text": "Since pressure and volume are inversely proportional at constant temperature, halving the volume roughly doubles the pressure.",
+              "options": [
+                {"text": "Roughly double", "is_correct": true},
+                {"text": "Roughly halve", "is_correct": false},
+                {"text": "Stay exactly the same", "is_correct": false},
+                {"text": "Drop to zero", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Charles's Law describes the relationship between a gas's:",
+              "difficulty": "easy",
+              "hint_text": "Think about which two variables are directly related, while pressure stays fixed.",
+              "explanation_text": "Charles's Law describes the direct proportionality between a gas's volume and its absolute temperature, at constant pressure: V1/T1 = V2/T2.",
+              "options": [
+                {"text": "Volume and absolute temperature (at constant pressure)", "is_correct": true},
+                {"text": "Pressure and volume (at constant temperature)", "is_correct": false},
+                {"text": "Mass and pressure", "is_correct": false},
+                {"text": "Temperature and mass", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "The Ideal Gas Law is expressed as:",
+              "difficulty": "easy",
+              "hint_text": "Recall the equation combining pressure, volume, moles, and temperature.",
+              "explanation_text": "The Ideal Gas Law is PV = nRT, where P is pressure, V is volume, n is moles of gas, R is the universal gas constant, and T is absolute temperature.",
+              "options": [
+                {"text": "PV = nRT", "is_correct": true},
+                {"text": "P + V = nRT", "is_correct": false},
+                {"text": "PV = n/RT", "is_correct": false},
+                {"text": "P/V = nRT", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Boyle's Law and Charles's Law can both be understood as:",
+              "difficulty": "medium",
+              "hint_text": "Think about how each simpler law relates to the more general Ideal Gas Law.",
+              "explanation_text": "Both Boyle's Law and Charles's Law are special cases of the Ideal Gas Law, each obtained by holding one variable (temperature for Boyle's, pressure for Charles's) constant.",
+              "options": [
+                {"text": "Special cases of the Ideal Gas Law, each holding one variable constant", "is_correct": true},
+                {"text": "Completely unrelated, independent laws with no shared basis", "is_correct": false},
+                {"text": "Laws that apply only to liquids, not gases", "is_correct": false},
+                {"text": "Contradictory laws that cannot both be true simultaneously", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A pressure cooker cooks food faster than an open pot at the same flame primarily because:",
+              "difficulty": "medium",
+              "hint_text": "Think about how trapped steam changes the internal pressure, and what that does to water's boiling point.",
+              "explanation_text": "The pressure cooker traps steam, raising internal pressure, which in turn raises water's boiling point above the normal 100°C - cooking food at a higher temperature and therefore faster.",
+              "options": [
+                {"text": "Trapped steam raises internal pressure, raising water's boiling point above 100°C", "is_correct": true},
+                {"text": "It uses a completely different, hotter flame than an open pot", "is_correct": false},
+                {"text": "Pressure cookers actually cook food more slowly, not faster", "is_correct": false},
+                {"text": "There is no real difference in cooking speed between the two", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Scuba divers are taught to never hold their breath while ascending because:",
+              "difficulty": "hard",
+              "hint_text": "Think about what happens to trapped air in the lungs as surrounding water pressure decreases during ascent.",
+              "explanation_text": "As a diver ascends, surrounding water pressure decreases, and by Boyle's Law, any trapped air in the lungs would expand - if that expanding air cannot escape (because the diver is holding their breath), it can cause serious, potentially fatal lung injury.",
+              "options": [
+                {"text": "Trapped air in the lungs expands as pressure decreases, risking serious lung injury", "is_correct": true},
+                {"text": "Holding one's breath has no physical effect at any depth", "is_correct": false},
+                {"text": "Water pressure actually increases during ascent, not decreases", "is_correct": false},
+                {"text": "This precaution is purely psychological, with no real physical basis", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Weather balloons are only partially inflated at launch, yet expand dramatically as they rise into the upper atmosphere. This is best explained by:",
+              "difficulty": "medium",
+              "hint_text": "Think about how atmospheric pressure changes with altitude, and how that affects an enclosed gas's volume.",
+              "explanation_text": "As the balloon rises, surrounding atmospheric pressure drops significantly - by Boyle's Law, the enclosed gas expands to a much larger volume as external pressure decreases, which is exactly why balloons are only partially filled before launch, leaving room to expand.",
+              "options": [
+                {"text": "Decreasing atmospheric pressure at altitude allows the enclosed gas to expand", "is_correct": true},
+                {"text": "The gas inside the balloon cools down and expands as it rises", "is_correct": false},
+                {"text": "Atmospheric pressure actually increases with altitude", "is_correct": false},
+                {"text": "Weather balloons do not actually change size as they rise", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Aerosol cans carry warning labels against being left in hot cars or thrown into fires because:",
+              "difficulty": "medium",
+              "hint_text": "Think about what happens to a fixed-volume, sealed container's internal pressure as temperature rises.",
+              "explanation_text": "Since the can is a sealed, fixed-volume container, heating it raises the internal gas pressure sharply (a consequence closely related to Charles's Law), potentially exceeding the can's structural strength and causing it to rupture or explode.",
+              "options": [
+                {"text": "Heating a sealed, fixed-volume can raises internal pressure enough to risk rupture", "is_correct": true},
+                {"text": "Aerosol cans are actually unaffected by temperature changes", "is_correct": false},
+                {"text": "The warning exists purely as a legal formality with no physical basis", "is_correct": false},
+                {"text": "Heat causes the gas inside to disappear entirely", "is_correct": false}
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "A fixed volume of gas is heated in a sealed, rigid container (volume constant). What happens to its pressure?",
+              "difficulty": "hard",
+              "hint_text": "Think about which gas law variant applies specifically when volume, rather than pressure or temperature, is held constant.",
+              "explanation_text": "When volume is held constant, pressure and temperature are directly proportional (a relationship sometimes separately named Gay-Lussac's Law) - heating the gas increases its pressure proportionally, exactly the mechanism behind an aerosol can's danger when heated.",
+              "options": [
+                {"text": "Pressure increases proportionally with temperature", "is_correct": true},
+                {"text": "Pressure decreases as temperature increases", "is_correct": false},
+                {"text": "Pressure stays exactly constant regardless of temperature", "is_correct": false},
+                {"text": "This scenario is physically impossible", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "In the Ideal Gas Law (PV = nRT), the letter 'n' represents:",
+              "difficulty": "medium",
+              "hint_text": "Recall the specific quantity this variable measures about the gas sample.",
+              "explanation_text": "In PV = nRT, 'n' represents the number of moles of gas present in the sample.",
+              "options": [
+                {"text": "The number of moles of gas", "is_correct": true},
+                {"text": "The gas's total mass", "is_correct": false},
+                {"text": "The gas's density", "is_correct": false},
+                {"text": "The container's total volume", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "Temperature in gas law equations like PV = nRT must always be measured on which temperature scale?",
+              "difficulty": "hard",
+              "hint_text": "Think about which scale ensures temperature values are never zero or negative for any real gas.",
+              "explanation_text": "Gas law calculations require the Kelvin (absolute) temperature scale, since Celsius or Fahrenheit can produce zero or negative values that would make the proportional relationships in these laws mathematically invalid.",
+              "options": [
+                {"text": "Kelvin (absolute temperature)", "is_correct": true},
+                {"text": "Celsius", "is_correct": false},
+                {"text": "Fahrenheit", "is_correct": false},
+                {"text": "Any temperature scale works equally well", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A syringe filled with air has its plunger pushed in, reducing the enclosed volume, while the syringe's opening remains sealed. According to Boyle's Law, the pressure inside the syringe will:",
+              "difficulty": "medium",
+              "hint_text": "Apply Boyle's Law directly - decreasing volume at constant temperature.",
+              "explanation_text": "As volume decreases (temperature constant), pressure increases proportionally, following Boyle's Law's inverse relationship.",
+              "options": [
+                {"text": "Increase", "is_correct": true},
+                {"text": "Decrease", "is_correct": false},
+                {"text": "Stay exactly the same", "is_correct": false},
+                {"text": "Drop to zero", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A hot air balloon rises because the air inside the balloon is heated. Which gas law relationship most directly explains why heating the air causes the balloon to rise?",
+              "difficulty": "hard",
+              "hint_text": "Think about how heating air (at roughly constant pressure) changes its volume, and therefore its density.",
+              "explanation_text": "Heating the enclosed air, at roughly constant pressure, increases its volume (Charles's Law) - since the same mass of air now occupies more volume, its density decreases, making the heated air (and the balloon) buoyant relative to the cooler surrounding air.",
+              "options": [
+                {"text": "Charles's Law - heated air expands and becomes less dense than the surrounding cooler air", "is_correct": true},
+                {"text": "Boyle's Law - heated air becomes denser and sinks", "is_correct": false},
+                {"text": "Gas laws have no actual relevance to how hot air balloons work", "is_correct": false},
+                {"text": "The balloon rises purely due to its fabric material, unrelated to gas behavior", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "If a gas sample's temperature is doubled (in Kelvin) while its pressure is held constant, its volume will:",
+              "difficulty": "medium",
+              "hint_text": "Apply Charles's Law directly - direct proportionality between volume and temperature.",
+              "explanation_text": "Since volume and absolute temperature are directly proportional at constant pressure (Charles's Law), doubling the temperature roughly doubles the volume.",
+              "options": [
+                {"text": "Roughly double", "is_correct": true},
+                {"text": "Roughly halve", "is_correct": false},
+                {"text": "Stay exactly the same", "is_correct": false},
+                {"text": "Drop to zero", "is_correct": false}
+              ]
+            },
+            {
+              "question_text": "A student argues 'gas laws are just abstract math with no real-world relevance.' Which of these is the strongest counterexample?",
+              "difficulty": "medium",
+              "hint_text": "Think about a real, physically consequential (even potentially dangerous) situation directly explained by a gas law.",
+              "explanation_text": "The scuba diver ascent scenario is a strong, physically consequential counterexample - a real safety practice directly explained and justified by Boyle's Law, with genuine physical risk if ignored, showing these laws have direct real-world stakes, not just abstract mathematical interest.",
+              "options": [
+                {"text": "Scuba divers' ascent safety rules, directly explained by Boyle's Law", "is_correct": true},
+                {"text": "There is actually no valid counterexample to this claim", "is_correct": false},
+                {"text": "Gas laws only apply inside chemistry laboratories, nowhere else", "is_correct": false},
+                {"text": "This claim is entirely correct and cannot be meaningfully countered", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Why can't the Ideal Gas Law equation be used correctly if temperature is measured in Celsius instead of Kelvin?",
+              "difficulty": "hard",
+              "hint_text": "Think about what happens to the proportional relationships in the equation if temperature could be zero or negative.",
+              "explanation_text": "Celsius allows zero and negative values (like -10°C), which would break the direct proportionality assumed in the Ideal Gas Law - Kelvin's absolute scale, starting at true zero energy, ensures temperature values stay positive and the proportional relationships remain mathematically valid.",
+              "options": [
+                {"text": "Celsius allows zero/negative values, which breaks the law's proportional relationships", "is_correct": true},
+                {"text": "Celsius and Kelvin are actually identical scales with no practical difference", "is_correct": false},
+                {"text": "The Ideal Gas Law works equally well with any temperature scale", "is_correct": false},
+                {"text": "This is purely a historical convention with no mathematical justification", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Tire pressure gauges typically show higher readings on hot summer days compared to cold winter mornings, for the exact same amount of air in the tire. This is best explained by:",
+              "difficulty": "medium",
+              "hint_text": "Think about which gas law relationship applies when volume (the tire's size) stays roughly constant.",
+              "explanation_text": "At roughly constant volume (a tire's size doesn't change much), pressure and temperature are directly related (Gay-Lussac's Law) - so the same amount of air produces higher pressure readings on hot days than cold ones.",
+              "options": [
+                {"text": "At roughly constant volume, pressure rises directly with temperature", "is_correct": true},
+                {"text": "Tires actually contain less air in the summer than in winter", "is_correct": false},
+                {"text": "Temperature has no real effect on tire pressure readings", "is_correct": false},
+                {"text": "Pressure gauges are simply less accurate in hot weather", "is_correct": false}
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The Ideal Gas Law assumes gas particles have no volume of their own and no attractive forces between them. Real gases deviate most from this ideal behavior under which conditions?",
+              "difficulty": "hard",
+              "hint_text": "Think about when gas particles are forced close enough together for their size and mutual attraction to actually start mattering.",
+              "explanation_text": "Real gases deviate most from ideal behavior at high pressure and low temperature, since these conditions force gas particles close enough together that their actual volume and intermolecular attractive forces - both ignored by the ideal gas model - become significant.",
+              "options": [
+                {"text": "High pressure and low temperature", "is_correct": true},
+                {"text": "Low pressure and high temperature", "is_correct": false},
+                {"text": "Real gases never deviate from ideal behavior under any conditions", "is_correct": false},
+                {"text": "Only at exactly room temperature and atmospheric pressure", "is_correct": false}
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A sealed, half-empty aerosol can is left inside a hot car on a summer day. Using only Charles's Law (and its constant-volume relative), explain what happens inside the can, and why manufacturers specifically warn against this.",
+              "difficulty": "hard",
+              "hint_text": "Think about what happens to a fixed-volume, sealed container's internal pressure as temperature rises significantly.",
+              "explanation_text": "Since the can is sealed and rigid (fixed volume), rising temperature increases the trapped gas's pressure directly, rather than allowing it to expand - a hot car can reach temperatures that push this pressure beyond the can's structural limit, causing it to rupture or explode, which is exactly why manufacturers warn against heat exposure, not just open flame.",
+              "options": [
+                {"text": "Rising temperature increases internal pressure in the fixed-volume can, risking rupture", "is_correct": true},
+                {"text": "The gas inside simply cools down and contracts safely", "is_correct": false},
+                {"text": "Aerosol cans are entirely unaffected by any external temperature change", "is_correct": false},
+                {"text": "This warning has no actual scientific basis", "is_correct": false}
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

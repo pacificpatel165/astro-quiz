@@ -64,13 +64,24 @@ SEED_FILES = [
     "astronomy_physics_variable_stars.json",
     "astronomy_physics_earth_magnetic_field.json",
     "astronomy_physics_semiconductors.json",
+    "chemistry_states_of_matter.json",
+    "mathematics_permutations_combinations.json",
+    "physics_work_energy_power.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even
 # before any Topic exists under it yet. Keeps the UI honest ("no topics yet
 # for Chemistry") instead of hiding subjects that simply haven't been
 # authored yet.
-BASE_SUBJECTS = ["Astronomy", "Mathematics", "Physics", "Chemistry"]
+BASE_SUBJECTS = [
+    "Astronomy",
+    "Astronomy + Maths",
+    "Astronomy + Physics",
+    "Astronomy + Chemistry",
+    "Mathematics",  # placeholder for future non-astronomy content
+    "Physics",  # placeholder for future non-astronomy content
+    "Chemistry",  # placeholder for future non-astronomy content
+]
 
 
 def ensure_base_subjects():
@@ -204,6 +215,7 @@ def load_seed_file(filepath):
                     image_caption=q_data.get("image_caption"),
                     image_credit=q_data.get("image_credit"),
                     is_challenge=q_data.get("is_challenge", False),
+                    question_type=q_data.get("question_type"),
                 )
                 db.session.add(question)
                 db.session.flush()

@@ -238,6 +238,25 @@ On every single startup, in order:
 
 ---
 
+## 10.1 The Additive-Only Schema Policy - never wipe production again
+
+Every future change to this project must fall into one of these three categories, in strict order of preference:
+
+1. **New data via `SEED_NEW_FILES`** - adding or updating a topic. Zero schema risk, already fully automated (section 10, step 5).
+2. **New Subject/tier entries via `BASE_SUBJECTS`** - adding a new subject grouping (e.g. a future `"Astronomy + Biology"`, or `"Mathematics + Chemistry"`). Zero schema risk, already automated via `ensure_base_subjects()` (section 10, step 4).
+3. **A new COLUMN on an existing table** - the only category that ever needs a manual step: one `ALTER TABLE ... ADD COLUMN IF NOT EXISTS ...` in Neon's SQL Editor, run once, before deploying the code that reads/writes it. Never a `DROP TABLE`, never a full wipe.
+
+**Explicitly banned going forward, no exceptions:**
+- Deleting a table or column that already holds real student data.
+- Renaming or repurposing an existing table/column to mean something different (rename the *data*, i.e. a Subject's `name` value, freely - never the schema itself, without following the pattern above).
+- Any change whose instructions amount to "delete the production database and start over."
+
+**If a genuinely new requirement can't be satisfied by 1-3 above** (an actual structural relationship change, not just an addition) - that is the one legitimate trigger for adopting a real migration tool (Alembic). Even then, real migrations are designed to be additive and reversible, never "wipe and restart."
+
+This policy is exactly why every reorganization so far - the original single-Astronomy-subject split, the Astronomy + Maths/Physics/Chemistry regrouping, the entire feedback system, tier tagging, and per-question type tagging - was possible without ever touching a real student's account, quiz history, or feedback.
+
+---
+
 ## 11. Local development setup
 
 ```bash

@@ -34,6 +34,13 @@
         {% if question.is_challenge %}
         <span class="badge bg-danger mb-2">🎯 Challenge Question</span>
         {% endif %}
+        {% if question.question_type == 'fun_fact' %}
+        <span class="badge bg-success mb-2">🎉 Fun Fact</span>
+        {% elif question.question_type == 'application' %}
+        <span class="badge bg-primary mb-2">🔧 Real-World Application</span>
+        {% elif question.question_type == 'tricky' %}
+        <span class="badge bg-warning text-dark mb-2">🧠 Tricky</span>
+        {% endif %}
         <h5 class="card-title mb-4">{{ question.question_text }}</h5>
 
         {% if not answer %}
