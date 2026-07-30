@@ -67,6 +67,12 @@ SEED_FILES = [
     "chemistry_states_of_matter.json",
     "mathematics_permutations_combinations.json",
     "physics_work_energy_power.json",
+    "mathematics_sets.json",
+    "mathematics_relations_and_functions_11.json",
+    "physics_physical_world.json",
+    "physics_units_measurements_plain.json",
+    "chemistry_basic_concepts.json",
+    "chemistry_structure_of_atom.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even
