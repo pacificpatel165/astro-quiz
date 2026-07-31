@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 21 / 75
+## Progress: 27 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -41,13 +41,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Chemical Thermodynamics 🟢
 - ✅ Chemistry — Equilibrium 🟢
 
-## Day 4 — Class 11
-- [ ] Math — Sequences and Series 🟢
-- [ ] Math — Straight Lines 🟢
-- [ ] Physics — Gravitation 🟡
-- [ ] Physics — Mechanical Properties of Solids 🟡
-- [ ] Chemistry — Organic Chemistry - Basic Principles 🟢
-- [ ] Chemistry — Hydrocarbons 🟡
+## Day 4 — Class 11 ✅ COMPLETE
+- ✅ Math — Sequences and Series 🟢
+- ✅ Math — Straight Lines 🟢
+- ✅ Physics — Gravitation 🟡
+- ✅ Physics — Mechanical Properties of Solids 🟡
+- ✅ Chemistry — Organic Chemistry - Basic Principles 🟢
+- ✅ Chemistry — Hydrocarbons 🟡
 
 ## Day 5 — Class 11
 - [ ] Math — Conic Sections 🟢
