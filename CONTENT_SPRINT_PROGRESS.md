@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 9 / 75
+## Progress: 15 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -25,13 +25,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Some Basic Concepts of Chemistry 🟢
 - ✅ Chemistry — Structure of Atom 🟢
 
-## Day 2 — Class 11
-- [ ] Math — Trigonometric Functions 🟢
-- [ ] Math — Complex Numbers & Quadratic Equations 🟢
-- [ ] Physics — Motion in a Straight Line 🟢
-- [ ] Physics — Motion in a Plane 🟢
-- [ ] Chemistry — Classification of Elements & Periodicity 🟢
-- [ ] Chemistry — Chemical Bonding and Molecular Structure 🟢
+## Day 2 — Class 11 ✅ COMPLETE
+- ✅ Math — Trigonometric Functions 🟢
+- ✅ Math — Complex Numbers & Quadratic Equations 🟢
+- ✅ Physics — Motion in a Straight Line 🟢
+- ✅ Physics — Motion in a Plane 🟢
+- ✅ Chemistry — Classification of Elements & Periodicity 🟢
+- ✅ Chemistry — Chemical Bonding and Molecular Structure 🟢
 
 ## Day 3 — Class 11
 - [ ] Math — Linear Inequalities 🟡
