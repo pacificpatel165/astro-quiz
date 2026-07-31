@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 15 / 75
+## Progress: 21 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -33,13 +33,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Classification of Elements & Periodicity 🟢
 - ✅ Chemistry — Chemical Bonding and Molecular Structure 🟢
 
-## Day 3 — Class 11
-- [ ] Math — Linear Inequalities 🟡
-- [ ] Math — Binomial Theorem 🟢
-- [ ] Physics — Laws of Motion 🟢
-- [ ] Physics — System of Particles & Rotational Motion 🟢
-- [ ] Chemistry — Chemical Thermodynamics 🟢
-- [ ] Chemistry — Equilibrium 🟢
+## Day 3 — Class 11 ✅ COMPLETE
+- ✅ Math — Linear Inequalities 🟡
+- ✅ Math — Binomial Theorem 🟢
+- ✅ Physics — Laws of Motion 🟢
+- ✅ Physics — System of Particles & Rotational Motion 🟢
+- ✅ Chemistry — Chemical Thermodynamics 🟢
+- ✅ Chemistry — Equilibrium 🟢
 
 ## Day 4 — Class 11
 - [ ] Math — Sequences and Series 🟢
