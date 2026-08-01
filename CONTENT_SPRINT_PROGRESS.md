@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 33 / 75
+## Progress: 38 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -57,12 +57,12 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Physics — Thermodynamics 🟢
 - ✅ Physics — Kinetic Theory 🟡
 
-## Day 6 — Class 11 (Class 11 complete after this day)
-- [ ] Math — Limits and Derivatives 🟢
-- [ ] Math — Statistics 🟡
-- [ ] Math — Probability 🟢
-- [ ] Physics — Oscillations 🟢
-- [ ] Physics — Waves 🟢
+## Day 6 — Class 11 ✅ COMPLETE — CLASS 11 FULLY COMPLETE (35/35)
+- ✅ Math — Limits and Derivatives 🟢
+- ✅ Math — Statistics 🟡
+- ✅ Math — Probability 🟢
+- ✅ Physics — Oscillations 🟢
+- ✅ Physics — Waves 🟢
 
 *(5 items — Class 11 has 35 total chapters; 6/day × 6 days = 36 slots, so Day 6 naturally runs one short.)*
 
