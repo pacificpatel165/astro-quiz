@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 27 / 75
+## Progress: 33 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -49,13 +49,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Organic Chemistry - Basic Principles 🟢
 - ✅ Chemistry — Hydrocarbons 🟡
 
-## Day 5 — Class 11
-- [ ] Math — Conic Sections 🟢
-- [ ] Math — Intro to 3D Geometry 🟡
-- [ ] Physics — Mechanical Properties of Fluids 🟡
-- [ ] Physics — Thermal Properties of Matter 🟡
-- [ ] Physics — Thermodynamics 🟢
-- [ ] Physics — Kinetic Theory 🟡
+## Day 5 — Class 11 ✅ COMPLETE
+- ✅ Math — Conic Sections 🟢
+- ✅ Math — Intro to 3D Geometry 🟡
+- ✅ Physics — Mechanical Properties of Fluids 🟡
+- ✅ Physics — Thermal Properties of Matter 🟡
+- ✅ Physics — Thermodynamics 🟢
+- ✅ Physics — Kinetic Theory 🟡
 
 ## Day 6 — Class 11 (Class 11 complete after this day)
 - [ ] Math — Limits and Derivatives 🟢
