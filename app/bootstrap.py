@@ -108,6 +108,12 @@ SEED_FILES = [
     "physics_electrostatic_potential_capacitance.json",
     "chemistry_solutions.json",
     "chemistry_electrochemistry.json",
+    "mathematics_matrices.json",
+    "mathematics_determinants.json",
+    "physics_current_electricity.json",
+    "physics_moving_charges_magnetism.json",
+    "chemistry_chemical_kinetics.json",
+    "chemistry_d_f_block_elements.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even

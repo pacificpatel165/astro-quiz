@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 44 / 75
+## Progress: 52 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -76,13 +76,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Solutions 🟡
 - ✅ Chemistry — Electrochemistry 🟡
 
-## Day 8 — Class 12
-- [ ] Math — Matrices 🟢
-- [ ] Math — Determinants 🟢
-- [ ] Physics — Current Electricity 🟢
-- [ ] Physics — Moving Charges and Magnetism 🟢
-- [ ] Chemistry — Chemical Kinetics 🟡
-- [ ] Chemistry — d and f Block Elements 🟢
+## Day 8 — Class 12 ✅ COMPLETE
+- ✅ Math — Matrices 🟢
+- ✅ Math — Determinants 🟢
+- ✅ Physics — Current Electricity 🟢
+- ✅ Physics — Moving Charges and Magnetism 🟢
+- ✅ Chemistry — Chemical Kinetics 🟡
+- ✅ Chemistry — d and f Block Elements 🟢
 
 ## Day 9 — Class 12
 - [ ] Math — Continuity and Differentiability 🟢
