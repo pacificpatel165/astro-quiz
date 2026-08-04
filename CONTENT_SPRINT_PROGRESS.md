@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 52 / 75
+## Progress: 58 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -84,13 +84,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Chemical Kinetics 🟡
 - ✅ Chemistry — d and f Block Elements 🟢
 
-## Day 9 — Class 12
-- [ ] Math — Continuity and Differentiability 🟢
-- [ ] Math — Application of Derivatives 🟢
-- [ ] Physics — Magnetism and Matter 🟡
-- [ ] Physics — Electromagnetic Induction 🟢
-- [ ] Chemistry — Coordination Compounds 🟢
-- [ ] Chemistry — Haloalkanes and Haloarenes 🟡
+## Day 9 — Class 12 ✅ COMPLETE
+- ✅ Math — Continuity and Differentiability 🟢
+- ✅ Math — Application of Derivatives 🟢
+- ✅ Physics — Magnetism and Matter 🟡
+- ✅ Physics — Electromagnetic Induction 🟢
+- ✅ Chemistry — Coordination Compounds 🟢
+- ✅ Chemistry — Haloalkanes and Haloarenes 🟡
 
 ## Day 10 — Class 12
 - [ ] Math — Integrals 🟢
