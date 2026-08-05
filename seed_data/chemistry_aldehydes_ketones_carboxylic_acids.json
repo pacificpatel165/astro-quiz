@@ -1,0 +1,589 @@
+{
+  "subjects": [
+    {
+      "name": "Chemistry",
+      "topics": [
+        {
+          "name": "Aldehydes, Ketones and Carboxylic Acids",
+          "class_level": "12",
+          "content_tier": "strong",
+          "description": "How carboxylic acids, despite containing the exact same carbonyl (C=O) group that makes aldehydes and ketones so reactive, stubbornly refuse to undergo the very reaction that group normally makes possible - and resonance explains exactly why.",
+          "motivation_text": "Aldehydes and ketones both readily undergo nucleophilic addition at their reactive carbonyl group - a nucleophile attacks the carbon, and a new bond forms. Carboxylic acids contain that exact same carbonyl group, yet they conspicuously refuse to undergo this same reaction. The explanation lies in an adjacent -OH group's resonance donation, which quietly defuses the carbonyl carbon's usual electrophilic reactivity before a nucleophile ever gets the chance to attack.",
+          "curiosity_questions": [
+            "Carboxylic acids contain the same carbonyl (C=O) group found in aldehydes and ketones, yet they don't readily undergo nucleophilic addition the way aldehydes and ketones do. What's different about the carboxylic acid's carbonyl group?",
+            "Aldehydes are consistently more reactive toward nucleophilic addition than ketones. What two separate factors - one electronic, one steric - both contribute to this difference?",
+            "The carbonyl group's oxygen carries a partial negative charge, while its carbon carries a partial positive charge. Why does this specific polarity make the carbon, not the oxygen, the target for an attacking nucleophile?",
+            "Carboxylic acids are noticeably more acidic than alcohols, even though both contain an oxygen-hydrogen bond capable of losing a proton. What structural feature of carboxylic acids specifically explains this greater acidity?",
+            "The Tollens' test and Fehling's test can both distinguish aldehydes from ketones in a laboratory setting. What underlying chemical difference between these two functional groups do these specific tests actually exploit?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - The carbonyl group: a polarized, reactive C=O bond",
+              "text": "Aldehydes, ketones, and carboxylic acids all contain a carbonyl group (C=O). Since oxygen is more electronegative than carbon, this bond is polarized: the oxygen carries a partial negative charge, and the carbon carries a partial positive charge, making the carbon a genuine target for attack by electron-rich nucleophiles."
+            },
+            {
+              "title": "Step 2 - Nucleophilic addition: the defining reaction of aldehydes and ketones",
+              "text": "In aldehydes and ketones, a nucleophile attacks the electrophilic (partially positive) carbonyl carbon, forming a new bond and converting the carbon from sp2 to sp3 hybridization - this nucleophilic addition reaction is the single most characteristic and important reaction these two functional groups undergo."
+            },
+            {
+              "title": "Step 3 - Why carboxylic acids resist this same reaction",
+              "text": "A carboxylic acid's carbonyl carbon is also attached to an -OH group, and this -OH group's oxygen can donate a lone pair of electrons into the carbonyl system through resonance - this electron donation partially neutralizes the carbonyl carbon's usual partial positive charge, making it considerably less electrophilic and therefore much less attractive to an incoming nucleophile, explaining why carboxylic acids strongly resist the nucleophilic addition reaction that aldehydes and ketones readily undergo."
+            },
+            {
+              "title": "Step 4 - Why carboxylic acids are more acidic than alcohols",
+              "text": "When a carboxylic acid loses its -OH proton, the resulting negative charge doesn't stay fixed on just one oxygen - it delocalizes through resonance across BOTH oxygen atoms of the carboxylate group, spreading out and stabilizing the charge far more effectively than an ordinary alcohol's alkoxide ion (which has only one oxygen atom and no comparable delocalization available), directly explaining carboxylic acids' significantly greater acidity."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><text x=\"60\" y=\"40\" font-size=\"11\" fill=\"#7dd3fc\">Aldehyde/Ketone C=O</text><circle cx=\"110\" cy=\"90\" r=\"10\" fill=\"#f5c542\"/><text x=\"70\" y=\"120\" font-size=\"9\" fill=\"#f5c542\">Carbon: exposed, electrophilic</text><path d=\"M 150 90 L 190 90\" stroke=\"#4ade80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><text x=\"140\" y=\"75\" font-size=\"9\" fill=\"#4ade80\">Nu attacks readily</text><text x=\"280\" y=\"40\" font-size=\"11\" fill=\"#f87171\">Carboxylic Acid C=O</text><circle cx=\"340\" cy=\"90\" r=\"10\" fill=\"#7dd3fc\"/><text x=\"290\" y=\"120\" font-size=\"9\" fill=\"#7dd3fc\">Carbon: shielded by -OH resonance</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">Adjacent -OH donates electrons, defusing carbonyl reactivity</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Aldehydes, Ketones and Carboxylic Acids)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Chemistry Steps - Nucleophilic Addition to Carbonyl Groups",
+              "url": "https://www.chemistrysteps.com/nucleophilic-addition-to-carbonyl-groups/",
+              "category": "External"
+            },
+            {
+              "title": "OpenStax Organic Chemistry - Nucleophilic Addition Reactions of Aldehydes and Ketones",
+              "url": "https://openstax.org/books/organic-chemistry/pages/19-4-nucleophilic-addition-reactions-of-aldehydes-and-ketones",
+              "category": "External"
+            },
+            {
+              "title": "Carbonyl Group - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Carbonyl_group",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "Carboxylic acids contain the same carbonyl (C=O) group found in aldehydes and ketones, yet they don't readily undergo nucleophilic addition the way aldehydes and ketones do. Explain, using resonance, why the presence of an adjacent -OH group specifically prevents this reaction.",
+          "challenge_answer_text": "The -OH group's oxygen donates a lone pair of electrons into the carbonyl system through resonance, partially neutralizing the carbonyl carbon's usual partial positive charge - this electron donation makes the carbon considerably less electrophilic, and therefore much less attractive to an incoming nucleophile, than the more exposed, more positively-charged carbonyl carbon found in aldehydes and ketones.",
+          "challenge_reasoning_text": "In an aldehyde or ketone, the carbonyl carbon carries a genuine, substantial partial positive charge, since it's attached only to hydrogen and/or alkyl groups, neither of which can meaningfully offset the electron-withdrawing pull of the adjacent, more electronegative oxygen. This leaves the carbon a clear, attractive target for an incoming nucleophile's electron pair, readily undergoing nucleophilic addition. A carboxylic acid's carbonyl carbon, however, has an additional attached group that changes this picture entirely: the -OH group. The oxygen of this -OH group possesses lone pairs of electrons, and one of these lone pairs can be donated directly into the carbonyl system through resonance - effectively, an alternate resonance structure can be drawn where this oxygen's lone pair forms a new pi bond with the carbonyl carbon, while the original C=O double bond becomes a single bond with a full negative charge shifted onto the carbonyl oxygen. This resonance donation significantly reduces the actual, real partial positive charge that develops on the carbonyl carbon in the true, resonance-averaged structure of the carboxylic acid group - the carbon becomes considerably less electron-poor, and therefore considerably less electrophilic, than the corresponding carbon in an aldehyde or ketone. Since nucleophilic addition specifically depends on a genuinely attractive, positively-charged carbon target, this resonance-based reduction in electrophilicity is precisely what makes carboxylic acids resist the nucleophilic addition reaction that aldehydes and ketones readily undergo - the very same functional group (-OH) that makes carboxylic acids acidic is also directly responsible for suppressing their carbonyl group's usual reactivity.",
+          "flashcards": [
+            {
+              "front": "What defines the carbonyl group, and why is it polarized?",
+              "back": "A C=O bond; oxygen's greater electronegativity gives the oxygen a partial negative charge and the carbon a partial positive charge."
+            },
+            {
+              "front": "What is nucleophilic addition, and which functional groups readily undergo it?",
+              "back": "A nucleophile attacks the electrophilic carbonyl carbon - the defining, characteristic reaction of aldehydes and ketones."
+            },
+            {
+              "front": "Why do carboxylic acids resist nucleophilic addition, unlike aldehydes and ketones?",
+              "back": "Their adjacent -OH group donates electrons into the carbonyl via resonance, reducing the carbon's positive charge and making it less attractive to nucleophiles."
+            },
+            {
+              "front": "Why are aldehydes more reactive toward nucleophilic addition than ketones?",
+              "back": "Electronically, aldehydes have only one alkyl group (less charge-reducing donation); sterically, aldehydes are less hindered, allowing easier nucleophile approach."
+            },
+            {
+              "front": "Why are carboxylic acids more acidic than alcohols?",
+              "back": "Losing a proton delocalizes the resulting negative charge across BOTH oxygens of the carboxylate group via resonance, far more stabilizing than an alcohol's single-oxygen alkoxide."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "The carbonyl group (C=O) is polarized because:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific difference in electronegativity between carbon and oxygen that causes this polarization.",
+              "explanation_text": "Oxygen is more electronegative than carbon, giving the oxygen a partial negative charge and the carbon a partial positive charge.",
+              "options": [
+                {
+                  "text": "Oxygen is more electronegative, giving it a partial negative charge and carbon a partial positive charge",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carbon and oxygen actually have identical electronegativity, so no polarization occurs",
+                  "is_correct": false
+                },
+                {
+                  "text": "This bond has no defined polarity of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "Carbon is actually more electronegative than oxygen in this bond",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might the strong, distinctive smell of many carboxylic acids (like the vinegar smell of acetic acid) be considered a practically useful identifying characteristic?",
+              "difficulty": "medium",
+              "hint_text": "Think about how this sensory property can help quickly identify a compound as belonging to this specific functional group, without needing a full chemical test.",
+              "explanation_text": "Many carboxylic acids have a distinctive, often unpleasant smell, which can serve as a quick, practical (though not definitive) indicator that a compound belongs to this functional group, even before formal chemical testing is performed.",
+              "options": [
+                {
+                  "text": "It can serve as a quick, practical indicator of this functional group, even before formal testing",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carboxylic acids actually never have any distinctive smell at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This sensory property has no genuine practical or identifying use",
+                  "is_correct": false
+                },
+                {
+                  "text": "Smell is actually a fully definitive, conclusive chemical test on its own",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Nucleophilic addition, the characteristic reaction of aldehydes and ketones, involves:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific target (the carbonyl carbon) and process (bond formation) this reaction involves.",
+              "explanation_text": "Nucleophilic addition involves a nucleophile attacking the electrophilic carbonyl carbon, forming a new bond.",
+              "options": [
+                {
+                  "text": "A nucleophile attacking the electrophilic carbonyl carbon",
+                  "is_correct": true
+                },
+                {
+                  "text": "An electrophile attacking the carbonyl oxygen",
+                  "is_correct": false
+                },
+                {
+                  "text": "A reaction with no defined chemical mechanism",
+                  "is_correct": false
+                },
+                {
+                  "text": "The complete removal of the entire carbonyl group",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Aldehydes are consistently more reactive toward nucleophilic addition than ketones. What two separate factors contribute to this difference?",
+              "difficulty": "hard",
+              "hint_text": "Think about one electronic factor (charge reduction from alkyl groups) and one steric factor (bulk hindering approach).",
+              "explanation_text": "Electronically, ketones' two alkyl groups reduce the carbonyl carbon's positive charge more than an aldehyde's single alkyl group; sterically, ketones' two bulky groups hinder nucleophile approach more than an aldehyde's single group.",
+              "options": [
+                {
+                  "text": "Electronic (more alkyl groups reduce positive charge) and steric (more bulk hinders approach)",
+                  "is_correct": true
+                },
+                {
+                  "text": "This reactivity difference has no established chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aldehydes and ketones actually have identical reactivity toward nucleophilic addition",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ketones are actually more reactive than aldehydes, contrary to what's described",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The carbonyl carbon, not the oxygen, is the target for an attacking nucleophile because:",
+              "difficulty": "medium",
+              "hint_text": "Think about which atom carries the partial positive charge that attracts an electron-rich nucleophile.",
+              "explanation_text": "The carbon carries the partial positive charge (due to oxygen's greater electronegativity pulling electron density away), making it the attractive target for an electron-rich nucleophile.",
+              "options": [
+                {
+                  "text": "The carbon carries the partial positive charge, attracting the electron-rich nucleophile",
+                  "is_correct": true
+                },
+                {
+                  "text": "The oxygen actually carries the partial positive charge instead of the carbon",
+                  "is_correct": false
+                },
+                {
+                  "text": "This targeting has no established chemical or electronic explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nucleophiles actually always attack the oxygen atom, not the carbon",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Carboxylic acids are noticeably more acidic than alcohols. What structural feature of carboxylic acids explains this?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the resulting negative charge, after losing a proton, delocalizes across two oxygen atoms rather than just one.",
+              "explanation_text": "Losing a proton from a carboxylic acid delocalizes the resulting negative charge across BOTH oxygen atoms of the carboxylate group via resonance, far more stabilizing than an alcohol's single-oxygen alkoxide ion.",
+              "options": [
+                {
+                  "text": "The resulting negative charge delocalizes across both oxygens of the carboxylate group via resonance",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carboxylic acids and alcohols actually have identical acidity levels",
+                  "is_correct": false
+                },
+                {
+                  "text": "This acidity difference has no established structural or chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Alcohols are actually more acidic than carboxylic acids, contrary to what's described",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "The Tollens' test and Fehling's test can distinguish aldehydes from ketones. What underlying difference do these tests exploit?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether aldehydes, but not ketones, can be readily oxidized by these specific mild oxidizing reagents.",
+              "explanation_text": "These tests exploit the fact that aldehydes, but not ketones, can be readily oxidized by these mild oxidizing reagents - aldehydes give a positive result (silver mirror for Tollens', red precipitate for Fehling's), while ketones generally don't react.",
+              "options": [
+                {
+                  "text": "Aldehydes, but not ketones, can be readily oxidized by these mild oxidizing reagents",
+                  "is_correct": true
+                },
+                {
+                  "text": "These tests actually cannot distinguish between aldehydes and ketones at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This distinction has no established chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Ketones, but not aldehydes, react positively with these specific reagents",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A ketone's carbonyl carbon is attached to:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific number and type of groups attached to this carbon, distinguishing it from an aldehyde.",
+              "explanation_text": "A ketone's carbonyl carbon is attached to two alkyl (or aryl) groups.",
+              "options": [
+                {
+                  "text": "Two alkyl (or aryl) groups",
+                  "is_correct": true
+                },
+                {
+                  "text": "One alkyl group and one hydrogen atom",
+                  "is_correct": false
+                },
+                {
+                  "text": "Two hydrogen atoms only",
+                  "is_correct": false
+                },
+                {
+                  "text": "This carbon has no defined attached groups",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "An aldehyde's carbonyl carbon is attached to:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific number and type of groups attached to this carbon, distinguishing it from a ketone.",
+              "explanation_text": "An aldehyde's carbonyl carbon is attached to one alkyl (or aryl) group and one hydrogen atom.",
+              "options": [
+                {
+                  "text": "One alkyl (or aryl) group and one hydrogen atom",
+                  "is_correct": true
+                },
+                {
+                  "text": "Two alkyl (or aryl) groups",
+                  "is_correct": false
+                },
+                {
+                  "text": "Two hydrogen atoms only",
+                  "is_correct": false
+                },
+                {
+                  "text": "This carbon has no defined attached groups",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does the -OH group of a carboxylic acid, the very group that reduces its carbonyl reactivity, simultaneously make the molecule MORE acidic than a simple alcohol?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the same resonance donation that stabilizes the neutral molecule also provides extra stabilization once that -OH proton is actually removed.",
+              "explanation_text": "The resonance system that reduces carbonyl reactivity in the neutral molecule ALSO provides extra stabilization once the -OH proton is removed - the resulting carboxylate anion delocalizes its negative charge across both oxygens, a stabilization mechanism unavailable to a simple alcohol, directly boosting acidity.",
+              "options": [
+                {
+                  "text": "The same resonance system also stabilizes the deprotonated carboxylate ion by delocalizing charge across two oxygens",
+                  "is_correct": true
+                },
+                {
+                  "text": "These two effects (reduced reactivity, increased acidity) are actually completely unrelated to each other",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no established chemical or structural explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "The -OH group actually has no genuine connection to a carboxylic acid's acidity",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why is formaldehyde (the simplest aldehyde, with just one hydrogen and no alkyl groups on its carbonyl carbon) even more reactive toward nucleophilic addition than typical aldehydes?",
+              "difficulty": "hard",
+              "hint_text": "Think about how having NO alkyl groups at all (rather than just one) leaves the carbonyl carbon even less shielded and even more electrophilic.",
+              "explanation_text": "With no alkyl groups at all on its carbonyl carbon (just two hydrogens), formaldehyde's carbon experiences even less electron donation and steric shielding than a typical aldehyde (which has one alkyl group), leaving it even more electrophilic and reactive.",
+              "options": [
+                {
+                  "text": "With no alkyl groups at all, formaldehyde's carbonyl carbon is even less shielded and more electrophilic",
+                  "is_correct": true
+                },
+                {
+                  "text": "Formaldehyde is actually less reactive than typical aldehydes, contrary to what's described",
+                  "is_correct": false
+                },
+                {
+                  "text": "This heightened reactivity has no established chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Formaldehyde actually contains no carbonyl group at all, unlike other aldehydes",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The reaction of a carboxylic acid with an alcohol, in the presence of an acid catalyst, produces:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific type of product (an ester) this esterification reaction produces, along with water.",
+              "explanation_text": "This esterification reaction produces an ester, along with water as a byproduct.",
+              "options": [
+                {
+                  "text": "An ester, plus water as a byproduct",
+                  "is_correct": true
+                },
+                {
+                  "text": "An identical carboxylic acid, with no actual chemical change",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined chemical meaning or product",
+                  "is_correct": false
+                },
+                {
+                  "text": "A completely unrelated halogen compound",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does adding an electron-withdrawing group (like a chlorine atom) near a carboxylic acid's -COOH group generally increase its acidity?",
+              "difficulty": "hard",
+              "hint_text": "Think about how an electron-withdrawing group can further help stabilize the negative charge on the resulting carboxylate anion, beyond the resonance effect alone.",
+              "explanation_text": "An electron-withdrawing group pulls additional electron density away from the carboxylate anion, providing further stabilization of its negative charge (on top of the existing resonance delocalization), making the acid even more willing to lose its proton - increasing acidity.",
+              "options": [
+                {
+                  "text": "It further stabilizes the carboxylate anion's negative charge by pulling additional electron density away",
+                  "is_correct": true
+                },
+                {
+                  "text": "Electron-withdrawing groups actually always decrease a carboxylic acid's acidity",
+                  "is_correct": false
+                },
+                {
+                  "text": "This effect has no established chemical or electronic explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Electron-withdrawing groups actually have no genuine effect on carboxylic acid acidity",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The general formula for a carboxylic acid's functional group is:",
+              "difficulty": "medium",
+              "hint_text": "Recall the specific combination of a carbonyl and a hydroxyl group that defines this functional group.",
+              "explanation_text": "The carboxylic acid functional group is -COOH, combining a carbonyl (C=O) and a hydroxyl (-OH) group on the same carbon.",
+              "options": [
+                {
+                  "text": "-COOH",
+                  "is_correct": true
+                },
+                {
+                  "text": "-CHO",
+                  "is_correct": false
+                },
+                {
+                  "text": "-OH alone, with no carbonyl group present",
+                  "is_correct": false
+                },
+                {
+                  "text": "This functional group has no defined general formula",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a nucleophile find it easier to attack an aldehyde's carbonyl carbon compared to a carboxylic acid's carbonyl carbon, even setting aside the resonance-based electronic effect?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether the specific atoms attached to each type of carbonyl carbon create meaningfully different amounts of steric hindrance.",
+              "explanation_text": "While the primary reason is the resonance-based electronic effect, the specific groups attached can also create differing steric environments around the carbonyl carbon, which can further influence how easily a nucleophile can approach and attack that carbon.",
+              "options": [
+                {
+                  "text": "The specific attached groups can create differing steric environments, further influencing nucleophile approach",
+                  "is_correct": true
+                },
+                {
+                  "text": "Steric factors actually have absolutely no relevance to this specific comparison",
+                  "is_correct": false
+                },
+                {
+                  "text": "This consideration has no established chemical basis whatsoever",
+                  "is_correct": false
+                },
+                {
+                  "text": "Carboxylic acids and aldehydes actually have identical steric environments around their carbonyl carbons",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The reduction of an aldehyde using a reducing agent like sodium borohydride (NaBH4) produces:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific type of alcohol (primary or secondary) an aldehyde's carbonyl group is reduced to.",
+              "explanation_text": "Reduction of an aldehyde produces a primary alcohol, since the aldehyde's carbonyl carbon has one alkyl group (or none, for formaldehyde) and one hydrogen already attached.",
+              "options": [
+                {
+                  "text": "A primary alcohol",
+                  "is_correct": true
+                },
+                {
+                  "text": "A secondary alcohol",
+                  "is_correct": false
+                },
+                {
+                  "text": "A tertiary alcohol",
+                  "is_correct": false
+                },
+                {
+                  "text": "This reaction produces no alcohol product at all",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A student claims 'since carboxylic acids and aldehydes both contain a carbonyl group, they must behave identically toward nucleophiles, since the reactive group is the same.' What's wrong with this claim?",
+              "difficulty": "medium",
+              "hint_text": "Think about whether sharing the same core functional group guarantees identical reactivity, given the carboxylic acid's adjacent -OH group's resonance effect.",
+              "explanation_text": "This claim is incorrect - despite sharing the carbonyl group, carboxylic acids strongly resist nucleophilic addition due to their adjacent -OH group's resonance donation, which reduces the carbonyl carbon's electrophilicity - a genuinely significant reactivity difference, not identical behavior.",
+              "options": [
+                {
+                  "text": "The adjacent -OH group's resonance donation makes carboxylic acids resist nucleophilic addition, unlike aldehydes",
+                  "is_correct": true
+                },
+                {
+                  "text": "This claim is completely accurate, and these compounds truly behave identically",
+                  "is_correct": false
+                },
+                {
+                  "text": "Carboxylic acids and aldehydes actually share no functional group similarity at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aldehydes are actually less reactive toward nucleophiles than carboxylic acids",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Why does a carboxylic acid, unlike an aldehyde or ketone, generally NOT react with Grignard reagents in the same simple, single-addition way?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the acidic -OH proton of a carboxylic acid would immediately react with (and destroy) the highly basic Grignard reagent before any addition could occur.",
+              "explanation_text": "A carboxylic acid's acidic -OH proton would immediately, rapidly react with the highly basic Grignard reagent (an acid-base reaction), destroying the Grignard reagent before any nucleophilic addition to the carbonyl could actually take place.",
+              "options": [
+                {
+                  "text": "The acidic -OH proton immediately destroys the basic Grignard reagent via an acid-base reaction first",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carboxylic acids actually react with Grignard reagents in exactly the same simple way as aldehydes",
+                  "is_correct": false
+                },
+                {
+                  "text": "This limitation has no established chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Grignard reagents actually have no reactivity toward acidic protons of any kind",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The iodoform test, using iodine and sodium hydroxide, is used to identify compounds containing which specific structural feature?",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific arrangement (a methyl group directly attached to a carbonyl carbon, or a related alcohol) this test detects.",
+              "explanation_text": "The iodoform test identifies compounds containing a methyl ketone group (CH3-CO-) or a secondary alcohol that can be oxidized to one, producing a characteristic yellow precipitate of iodoform.",
+              "options": [
+                {
+                  "text": "A methyl ketone group (CH3-CO-), or an alcohol oxidizable to one",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only pure carboxylic acids, with no reference to any ketone structure",
+                  "is_correct": false
+                },
+                {
+                  "text": "This test has no established structural basis or specificity",
+                  "is_correct": false
+                },
+                {
+                  "text": "Any compound containing a benzene ring, regardless of other groups",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Carboxylic acids contain the same carbonyl (C=O) group found in aldehydes and ketones, yet they don't readily undergo nucleophilic addition the way aldehydes and ketones do. Explain, using resonance, why the presence of an adjacent -OH group specifically prevents this reaction.",
+              "difficulty": "hard",
+              "hint_text": "Focus specifically on how the -OH oxygen's lone pair donation into the carbonyl system reduces the carbon's electrophilicity, making it a less attractive nucleophile target.",
+              "explanation_text": "The -OH group's oxygen donates a lone pair of electrons into the carbonyl system through resonance, partially neutralizing the carbonyl carbon's usual partial positive charge - this electron donation makes the carbon considerably less electrophilic, and therefore much less attractive to an incoming nucleophile, than the more exposed, more positively-charged carbonyl carbon found in aldehydes and ketones.",
+              "options": [
+                {
+                  "text": "The -OH oxygen's resonance donation into the carbonyl system reduces the carbon's positive charge, making it less attractive to nucleophiles",
+                  "is_correct": true
+                },
+                {
+                  "text": "Carboxylic acids actually undergo nucleophilic addition even more readily than aldehydes do",
+                  "is_correct": false
+                },
+                {
+                  "text": "This resistance to nucleophilic addition has no genuine chemical or structural explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "The -OH group in carboxylic acids actually has no connection whatsoever to the carbonyl group's reactivity",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

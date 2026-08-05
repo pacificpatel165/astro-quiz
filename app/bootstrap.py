@@ -120,6 +120,12 @@ SEED_FILES = [
     "physics_electromagnetic_induction.json",
     "chemistry_coordination_compounds.json",
     "chemistry_haloalkanes_haloarenes.json",
+    "mathematics_integrals.json",
+    "mathematics_application_integrals.json",
+    "physics_alternating_current.json",
+    "physics_electromagnetic_waves.json",
+    "chemistry_alcohols_phenols_ethers.json",
+    "chemistry_aldehydes_ketones_carboxylic_acids.json",
 ]
 
 # Every Subject a student should be able to pick from the dropdown, even

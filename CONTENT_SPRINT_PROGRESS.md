@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 58 / 75
+## Progress: 64 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -92,13 +92,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Coordination Compounds 🟢
 - ✅ Chemistry — Haloalkanes and Haloarenes 🟡
 
-## Day 10 — Class 12
-- [ ] Math — Integrals 🟢
-- [ ] Math — Application of Integrals 🟢
-- [ ] Physics — Alternating Current 🟡
-- [ ] Physics — Electromagnetic Waves 🟡
-- [ ] Chemistry — Alcohols, Phenols and Ethers 🟡
-- [ ] Chemistry — Aldehydes, Ketones and Carboxylic Acids 🟢
+## Day 10 — Class 12 ✅ COMPLETE
+- ✅ Math — Integrals 🟢
+- ✅ Math — Application of Integrals 🟢
+- ✅ Physics — Alternating Current 🟡
+- ✅ Physics — Electromagnetic Waves 🟡
+- ✅ Chemistry — Alcohols, Phenols and Ethers 🟡
+- ✅ Chemistry — Aldehydes, Ketones and Carboxylic Acids 🟢
 
 ## Day 11 — Class 12
 - [ ] Math — Differential Equations 🟢
