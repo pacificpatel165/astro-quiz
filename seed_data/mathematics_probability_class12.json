@@ -1,0 +1,589 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        {
+          "name": "Probability",
+          "class_level": "12",
+          "content_tier": "strong",
+          "description": "How a medical test that's 99% accurate can still mean a person who tests positive has a genuinely surprising, much lower chance of actually having the disease - a counterintuitive result Bayes' Theorem precisely explains, by properly weighing test accuracy against how rare the disease actually is.",
+          "motivation_text": "A medical test correctly identifies 99% of people who truly have a rare disease, and correctly clears 99% of people who don't. Test positive, and it feels like you should be almost certain you have the disease. Yet if the disease is genuinely rare, the actual probability of truly having it, given a positive test, can be shockingly lower than 99% - sometimes even below 50%. Bayes' Theorem reveals why: a test's raw accuracy and your actual probability of having the disease, given a positive result, are two genuinely different questions.",
+          "curiosity_questions": [
+            "A medical test is 99% accurate, yet someone testing positive for a rare disease might have a much lower than 99% actual chance of having it. How can a test's high accuracy and a low actual probability of having the disease coexist?",
+            "Conditional probability, P(A|B), represents the probability of event A occurring GIVEN that event B has already occurred. Why is this generally a completely different number than P(B|A), the probability of B given A?",
+            "Bayes' Theorem allows you to 'reverse' a conditional probability, calculating P(A|B) from P(B|A). Why is this reversal genuinely useful, rather than simply working with whichever conditional probability you already know?",
+            "Two events are described as independent if the occurrence of one has absolutely no effect on the probability of the other. Why does this specific condition simplify the calculation of their combined joint probability so significantly?",
+            "A random variable's probability distribution assigns a specific probability to every possible value the variable could take. Why must these probabilities, across every single possible value, always sum to exactly 1?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Conditional probability: updating based on new information",
+              "text": "Conditional probability, P(A|B), represents the probability of event A occurring, given that event B has already occurred - defined as P(A|B) = P(A∩B)/P(B). This concept captures how learning that one event has happened can genuinely update (increase, decrease, or leave unchanged) the probability we assign to a different event."
+            },
+            {
+              "title": "Step 2 - Bayes' Theorem: reversing the direction of a conditional probability",
+              "text": "Bayes' Theorem provides a formula for calculating P(A|B) when you actually know P(B|A) instead - the formula is P(A|B) = P(B|A)·P(A) / P(B). This 'reversal' is genuinely useful because these two conditional probabilities are often fundamentally different questions, with only one of them typically being directly known or measurable in a real situation."
+            },
+            {
+              "title": "Step 3 - Why test accuracy and disease probability are different questions",
+              "text": "A medical test's accuracy is P(positive test | has disease) - how likely a truly sick person is to test positive. But what a patient actually wants to know is P(has disease | positive test) - the reverse conditional probability. Since the disease itself is rare, there are far more healthy people taking the test than sick people, so even a small false-positive rate among that much larger healthy population can produce a substantial number of false positives, genuinely comparable to or exceeding the number of true positives from the much smaller sick population."
+            },
+            {
+              "title": "Step 4 - Independent events and random variables",
+              "text": "Two events are independent if P(A∩B) = P(A)·P(B) - the occurrence of one event has no effect whatsoever on the probability of the other, allowing their joint (combined) probability to be calculated by simple multiplication. A random variable's probability distribution assigns a specific probability to each possible outcome, and since the variable must take on exactly one of its possible values, these probabilities are required to sum to precisely 1 across every possibility."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><rect x=\"40\" y=\"40\" width=\"400\" height=\"110\" fill=\"#4ade8022\" stroke=\"#4ade80\" stroke-width=\"1\"/><text x=\"50\" y=\"30\" font-size=\"9\" fill=\"#4ade80\">Population: mostly healthy (disease is rare)</text><circle cx=\"200\" cy=\"95\" r=\"25\" fill=\"#f87171\" opacity=\"0.4\"/><text x=\"170\" y=\"100\" font-size=\"8\" fill=\"#f87171\">Sick, tests +</text><circle cx=\"300\" cy=\"95\" r=\"12\" fill=\"#f5c542\"/><text x=\"270\" y=\"130\" font-size=\"8\" fill=\"#f5c542\">Healthy, false + (small % of a huge group)</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">Even a small false-positive rate can rival true positives, if disease is rare</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Mathematics - Probability)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Brilliant.org - Bayes' Theorem and Conditional Probability",
+              "url": "https://brilliant.org/wiki/bayes-theorem/",
+              "category": "External"
+            },
+            {
+              "title": "GeeksforGeeks - Bayes's Theorem for Conditional Probability",
+              "url": "https://www.geeksforgeeks.org/maths/bayess-theorem-for-conditional-probability/",
+              "category": "External"
+            },
+            {
+              "title": "Bayes' Theorem - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "A medical test is 99% accurate, yet someone testing positive for a genuinely rare disease might have a much lower than 99% actual chance of having it. Explain, using Bayes' Theorem, how a test's high accuracy and a surprisingly low actual probability of having the disease can coexist.",
+          "challenge_answer_text": "A test's 99% accuracy is P(positive test | has disease), but the patient actually wants P(has disease | positive test) - a genuinely different quantity; since the disease is rare, the healthy population vastly outnumbers the sick population, so even a small 1% false-positive rate applied to that much larger healthy group can produce a substantial number of false positives, genuinely comparable to (or exceeding) the number of true positives from the much smaller sick population, dragging the actual probability of having the disease, given a positive test, well below 99%.",
+          "challenge_reasoning_text": "Suppose a disease affects just 1 in 1,000 people, and a test is 99% accurate in both directions - it correctly identifies 99% of sick people (a 1% false-negative rate) and correctly clears 99% of healthy people (a 1% false-positive rate). Now imagine testing 100,000 people. Since the disease affects 1 in 1,000, exactly 100 of these people are genuinely sick, and 99,900 are genuinely healthy. Among the 100 sick people, the test correctly identifies 99% of them as positive - that's 99 true positives. Among the 99,900 healthy people, however, the test still incorrectly flags 1% of them as false positives - and 1% of 99,900 is 999 false positives. Now consider a patient who has just received a positive test result. Out of everyone who tested positive, there are 99 true positives (genuinely sick) plus 999 false positives (genuinely healthy but incorrectly flagged) - a total of 1,098 positive results. Of these 1,098 positive results, only 99 are genuinely sick - meaning the actual probability of having the disease, GIVEN a positive test result, is only 99/1,098, or approximately 9%, dramatically lower than the test's stated 99% accuracy. This is precisely Bayes' Theorem in action: P(disease | positive test) is calculated using P(positive test | disease), P(disease), and P(positive test) together, and because the disease's rarity (a very low prior probability, P(disease)) is factored into the calculation, it dramatically pulls down the final answer, even though the test's raw accuracy remains genuinely high at 99% in both directions. The key insight is that test accuracy and posterior probability (the actual probability of having the disease given a positive result) are simply two different questions, connected by Bayes' Theorem, and the disease's rarity is precisely what causes them to diverge so dramatically.",
+          "flashcards": [
+            {
+              "front": "What is conditional probability, P(A|B)?",
+              "back": "The probability of event A occurring, given that event B has already occurred: P(A|B) = P(A∩B)/P(B)."
+            },
+            {
+              "front": "What does Bayes' Theorem allow you to do?",
+              "back": "Calculate P(A|B) when you actually know P(B|A) instead - reversing the direction of a conditional probability."
+            },
+            {
+              "front": "Why can a 99%-accurate medical test still give a low actual probability of disease, given a positive result?",
+              "back": "Since the disease is rare, the vastly larger healthy population's small false-positive rate can produce more false positives than true positives from the small sick population."
+            },
+            {
+              "front": "What defines two events as independent?",
+              "back": "P(A∩B) = P(A)·P(B) - the occurrence of one has no effect on the probability of the other."
+            },
+            {
+              "front": "Why must a random variable's probabilities across all possible values sum to exactly 1?",
+              "back": "The variable must take on exactly one of its possible values, so the total probability across all possibilities must equal certainty (1)."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Conditional probability, P(A|B), is defined as:",
+              "difficulty": "easy",
+              "hint_text": "Recall the formula involving the probability of both events occurring, divided by the probability of the given (conditioning) event.",
+              "explanation_text": "Conditional probability is defined as P(A|B) = P(A∩B)/P(B).",
+              "options": [
+                {
+                  "text": "P(A|B) = P(A∩B)/P(B)",
+                  "is_correct": true
+                },
+                {
+                  "text": "P(A|B) = P(A) + P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "P(A|B) = P(A) × P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "This quantity has no defined mathematical formula",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a courtroom's use of DNA evidence probability sometimes lead to a misleading conclusion, if the 'prosecutor's fallacy' (confusing P(evidence|innocent) with P(innocent|evidence)) is committed?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a very small P(matching DNA | innocent) does not automatically mean a very small P(innocent | matching DNA), especially depending on the size of the suspect pool.",
+              "explanation_text": "A very small probability of an innocent person coincidentally matching the DNA evidence, P(match|innocent), does not automatically translate into an equally small P(innocent|match) - the actual posterior probability depends on additional factors, like how large the pool of potential suspects is, exactly the kind of reversal Bayes' Theorem correctly accounts for.",
+              "options": [
+                {
+                  "text": "A small P(match|innocent) doesn't automatically mean a small P(innocent|match) - the reversal depends on other factors like suspect pool size",
+                  "is_correct": true
+                },
+                {
+                  "text": "This legal reasoning error actually has no genuine connection to conditional probability or Bayes' Theorem",
+                  "is_correct": false
+                },
+                {
+                  "text": "P(evidence|innocent) and P(innocent|evidence) are actually always exactly the same probability",
+                  "is_correct": false
+                },
+                {
+                  "text": "This scenario has no established mathematical or legal explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Bayes' Theorem is expressed as:",
+              "difficulty": "medium",
+              "hint_text": "Recall the formula involving the reversed conditional probability, combined with the prior probabilities of each event.",
+              "explanation_text": "Bayes' Theorem is P(A|B) = P(B|A)·P(A) / P(B).",
+              "options": [
+                {
+                  "text": "P(A|B) = P(B|A)·P(A) / P(B)",
+                  "is_correct": true
+                },
+                {
+                  "text": "P(A|B) = P(B|A)",
+                  "is_correct": false
+                },
+                {
+                  "text": "P(A|B) = P(A) - P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "This theorem has no defined mathematical formula",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Bayes' Theorem allows you to 'reverse' a conditional probability, calculating P(A|B) from P(B|A). Why is this reversal genuinely useful?",
+              "difficulty": "hard",
+              "hint_text": "Think about how these two conditional probabilities are often fundamentally different questions, with typically only one being directly known or measurable.",
+              "explanation_text": "P(A|B) and P(B|A) are often fundamentally different, genuinely useful questions, with typically only one being directly known or measurable in a real situation - Bayes' Theorem lets you calculate the harder-to-measure one from the easier-to-measure one.",
+              "options": [
+                {
+                  "text": "These are often different questions, and typically only one is directly measurable - Bayes' lets you calculate the other",
+                  "is_correct": true
+                },
+                {
+                  "text": "P(A|B) and P(B|A) are actually always exactly identical numbers, making reversal pointless",
+                  "is_correct": false
+                },
+                {
+                  "text": "This reversal has no genuine practical or mathematical usefulness",
+                  "is_correct": false
+                },
+                {
+                  "text": "Bayes' Theorem actually cannot genuinely calculate one conditional probability from the other",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Two events are independent if:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific mathematical relationship (involving multiplication) that defines this property.",
+              "explanation_text": "Two events are independent if P(A∩B) = P(A)·P(B).",
+              "options": [
+                {
+                  "text": "P(A∩B) = P(A)·P(B)",
+                  "is_correct": true
+                },
+                {
+                  "text": "P(A∩B) = P(A) + P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "P(A∩B) always equals exactly zero",
+                  "is_correct": false
+                },
+                {
+                  "text": "This property has no defined mathematical formula",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Two events are independent if one's occurrence has no effect on the other's probability. Why does this condition simplify calculating their joint probability so significantly?",
+              "difficulty": "hard",
+              "hint_text": "Think about how independence allows the joint probability to be calculated by simple multiplication, rather than requiring more complex conditional information.",
+              "explanation_text": "Independence means P(A|B) simply equals P(A) (since B's occurrence has no effect), allowing the joint probability formula P(A∩B)=P(A|B)·P(B) to simplify directly to P(A)·P(B) - a simple multiplication, rather than requiring more complex conditional probability information.",
+              "options": [
+                {
+                  "text": "Independence lets P(A|B) simplify to just P(A), reducing the joint probability formula to a simple multiplication",
+                  "is_correct": true
+                },
+                {
+                  "text": "Independence actually makes joint probability calculation more complex, not simpler",
+                  "is_correct": false
+                },
+                {
+                  "text": "This simplification has no established mathematical basis or explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Independent events actually never have a well-defined joint probability at all",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A random variable's probability distribution must sum to exactly 1 across all possible values. Why must this specific total always hold?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the variable must take on exactly one of its possible values, meaning total probability must equal certainty.",
+              "explanation_text": "Since the random variable must take on exactly one of its possible values (it's certain to take SOME value), the total probability across all possibilities must equal certainty, which is represented by the value 1 in probability theory.",
+              "options": [
+                {
+                  "text": "The variable must take exactly one value, so total probability across all possibilities equals certainty (1)",
+                  "is_correct": true
+                },
+                {
+                  "text": "This requirement is actually a purely arbitrary mathematical convention, with no genuine basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Random variable probabilities actually never need to sum to any specific particular total",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no established mathematical or logical explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The Theorem of Total Probability is used to calculate the overall probability of an event by:",
+              "difficulty": "medium",
+              "hint_text": "Think about how this theorem breaks down the calculation using a partition of the sample space into mutually exclusive scenarios.",
+              "explanation_text": "The Theorem of Total Probability calculates an event's overall probability by summing its probability across a partition of mutually exclusive, exhaustive scenarios, weighted by each scenario's own probability.",
+              "options": [
+                {
+                  "text": "Summing the event's probability across a partition of mutually exclusive scenarios, weighted appropriately",
+                  "is_correct": true
+                },
+                {
+                  "text": "Simply multiplying all relevant probabilities together directly",
+                  "is_correct": false
+                },
+                {
+                  "text": "This theorem has no established mathematical method or basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Averaging the probabilities of every single possible individual outcome",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is Bayes' Theorem considered particularly valuable in fields like medical diagnosis, spam filtering, and legal reasoning, beyond its purely abstract mathematical elegance?",
+              "difficulty": "hard",
+              "hint_text": "Think about how these fields commonly need to update an initial belief (a prior probability) based on new evidence, exactly what Bayes' Theorem is designed to do.",
+              "explanation_text": "These fields commonly need to systematically update an initial belief (a prior probability, like disease prevalence or the likelihood an email is spam) based on new evidence (like a test result or specific email content) - exactly the type of calculation Bayes' Theorem is specifically designed to perform.",
+              "options": [
+                {
+                  "text": "These fields need to update an initial belief based on new evidence, exactly what Bayes' Theorem calculates",
+                  "is_correct": true
+                },
+                {
+                  "text": "Bayes' Theorem actually has no genuine practical application in any of these real-world fields",
+                  "is_correct": false
+                },
+                {
+                  "text": "This value has no established mathematical or practical justification",
+                  "is_correct": false
+                },
+                {
+                  "text": "These fields actually never involve any form of probabilistic reasoning or updating beliefs",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The expected value of a discrete random variable is calculated as:",
+              "difficulty": "medium",
+              "hint_text": "Recall the formula involving summing each possible value multiplied by its own specific probability.",
+              "explanation_text": "Expected value is calculated as the sum of each possible value multiplied by its probability: E(X) = Σx·P(x).",
+              "options": [
+                {
+                  "text": "The sum of each possible value multiplied by its probability",
+                  "is_correct": true
+                },
+                {
+                  "text": "Simply the largest possible value the variable could take",
+                  "is_correct": false
+                },
+                {
+                  "text": "This quantity has no established mathematical formula",
+                  "is_correct": false
+                },
+                {
+                  "text": "Simply the smallest possible value the variable could take",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is the expected value of a random variable NOT necessarily one of the variable's actual possible outcomes?",
+              "difficulty": "hard",
+              "hint_text": "Think about how expected value is a probability-weighted average, which can land on a value the variable itself can never actually take (like 3.5 for a standard die roll).",
+              "explanation_text": "Expected value is a probability-weighted average across all possible outcomes, and an average can genuinely land on a value the variable itself can never actually take - for example, a standard six-sided die's expected value is 3.5, even though the die can never actually show 3.5.",
+              "options": [
+                {
+                  "text": "Expected value is a probability-weighted average, which can land on a value the variable can never actually take",
+                  "is_correct": true
+                },
+                {
+                  "text": "Expected value actually always coincides exactly with one of the variable's genuine possible outcomes",
+                  "is_correct": false
+                },
+                {
+                  "text": "This scenario has no established mathematical or logical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "This property only applies to continuous random variables, never to discrete ones",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Multiplication theorem for two dependent events A and B states that P(A∩B) equals:",
+              "difficulty": "medium",
+              "hint_text": "Recall the formula relating joint probability to a conditional probability and a marginal probability.",
+              "explanation_text": "For dependent events, P(A∩B) = P(A|B)·P(B), or equivalently P(B|A)·P(A).",
+              "options": [
+                {
+                  "text": "P(A|B)·P(B)",
+                  "is_correct": true
+                },
+                {
+                  "text": "P(A) + P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "P(A) - P(B)",
+                  "is_correct": false
+                },
+                {
+                  "text": "This quantity has no defined mathematical formula",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a spam filter's underlying algorithm use Bayes' Theorem to classify an incoming email as spam or legitimate?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the filter needs to update the probability an email is spam, based on the specific words it contains, exactly the kind of calculation Bayes' Theorem performs.",
+              "explanation_text": "The filter needs to update the prior probability that an email is spam, based on new evidence (the specific words the email contains) - exactly the belief-updating calculation Bayes' Theorem performs, making it a natural, practical fit for this classification task.",
+              "options": [
+                {
+                  "text": "The filter updates spam probability based on email content, exactly what Bayes' Theorem calculates",
+                  "is_correct": true
+                },
+                {
+                  "text": "Spam filters actually never use any form of probabilistic reasoning or calculation",
+                  "is_correct": false
+                },
+                {
+                  "text": "This application has no established mathematical or practical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Bayes' Theorem actually has no genuine connection to email classification of any kind",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Why must the events used in the Theorem of Total Probability form a genuine partition of the sample space?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a partition (mutually exclusive, collectively exhaustive) ensures every outcome is counted exactly once, with no overlaps or gaps.",
+              "explanation_text": "A genuine partition (mutually exclusive, collectively exhaustive scenarios) ensures every possible outcome is counted exactly once in the calculation, with no overlaps (which would double-count some outcomes) and no gaps (which would miss some outcomes entirely).",
+              "options": [
+                {
+                  "text": "A genuine partition ensures every outcome is counted exactly once, with no overlaps or gaps",
+                  "is_correct": true
+                },
+                {
+                  "text": "This requirement actually has no genuine mathematical or logical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "The Theorem of Total Probability actually works identically well without requiring a genuine partition",
+                  "is_correct": false
+                },
+                {
+                  "text": "Partitions actually always allow outcomes to be counted multiple times, without issue",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "If P(A)=0.5 and P(B)=0.4, and A and B are independent, what is P(A∩B)?",
+              "difficulty": "medium",
+              "hint_text": "Apply the independence formula, multiplying the two individual probabilities together.",
+              "explanation_text": "For independent events, P(A∩B) = P(A)×P(B) = 0.5×0.4 = 0.2.",
+              "options": [
+                {
+                  "text": "0.2",
+                  "is_correct": true
+                },
+                {
+                  "text": "0.9",
+                  "is_correct": false
+                },
+                {
+                  "text": "0.1",
+                  "is_correct": false
+                },
+                {
+                  "text": "0.5",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is it important to distinguish between mutually exclusive events and independent events, since students sometimes confuse these two distinct concepts?",
+              "difficulty": "hard",
+              "hint_text": "Think about how mutually exclusive events (which cannot both occur) are actually maximally DEPENDENT, not independent, since one occurring makes the other's probability drop to exactly zero.",
+              "explanation_text": "Mutually exclusive events (which cannot both occur simultaneously) are actually maximally dependent, not independent - if one occurs, it makes the other's probability drop to exactly zero, a strong, direct dependence, genuinely different from the true independence where one event's occurrence has no effect at all on the other.",
+              "options": [
+                {
+                  "text": "Mutually exclusive events are actually maximally dependent, since one occurring forces the other's probability to zero",
+                  "is_correct": true
+                },
+                {
+                  "text": "Mutually exclusive and independent events are actually always exactly the same concept",
+                  "is_correct": false
+                },
+                {
+                  "text": "This distinction has no genuine mathematical or logical importance",
+                  "is_correct": false
+                },
+                {
+                  "text": "Independent events are actually always simultaneously mutually exclusive as well",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A binomial distribution models the number of successes in a fixed number of trials, where each trial:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific two conditions (a constant success probability, and independence) each trial must satisfy for this distribution to apply.",
+              "explanation_text": "Each trial in a binomial distribution must have a constant probability of success, and must be independent of every other trial.",
+              "options": [
+                {
+                  "text": "Has a constant probability of success and is independent of other trials",
+                  "is_correct": true
+                },
+                {
+                  "text": "Has a probability of success that changes randomly with each trial",
+                  "is_correct": false
+                },
+                {
+                  "text": "This distribution has no defined requirements for individual trials",
+                  "is_correct": false
+                },
+                {
+                  "text": "Must always have exactly a 50% probability of success",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is it useful to model a real-world scenario, like a series of coin flips, using a well-established probability distribution like the binomial distribution, rather than calculating each individual outcome's probability from scratch?",
+              "difficulty": "hard",
+              "hint_text": "Think about how an established distribution provides ready-made formulas for quantities like expected value and variance, saving significant calculation effort.",
+              "explanation_text": "An established distribution like the binomial provides ready-made, well-studied formulas for calculating quantities like expected value, variance, and specific outcome probabilities - saving significant calculation effort compared to deriving everything from scratch for each new scenario.",
+              "options": [
+                {
+                  "text": "Established distributions provide ready-made formulas, saving significant calculation effort compared to starting from scratch",
+                  "is_correct": true
+                },
+                {
+                  "text": "Using an established distribution actually provides no genuine practical or calculational benefit",
+                  "is_correct": false
+                },
+                {
+                  "text": "This modeling approach has no established mathematical or practical justification",
+                  "is_correct": false
+                },
+                {
+                  "text": "Every real-world probability scenario actually requires an entirely unique, from-scratch calculation method",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A student claims 'since Bayes' Theorem involves conditional probability, and P(A|B) is just a number like any other probability, there's no meaningful difference between knowing P(A|B) and knowing P(B|A).' What's wrong with this claim?",
+              "difficulty": "medium",
+              "hint_text": "Think about the medical testing example, where P(positive|disease)=99% is genuinely very different from P(disease|positive), which can be much lower.",
+              "explanation_text": "This claim is incorrect - P(A|B) and P(B|A) are often dramatically different numbers, as vividly illustrated by medical testing, where P(positive test|disease)=99% can correspond to a much lower P(disease|positive test) - genuinely different, non-interchangeable quantities.",
+              "options": [
+                {
+                  "text": "P(A|B) and P(B|A) can be dramatically different, as the medical testing example vividly illustrates",
+                  "is_correct": true
+                },
+                {
+                  "text": "This claim is completely accurate, and these two conditional probabilities are always identical",
+                  "is_correct": false
+                },
+                {
+                  "text": "Conditional probability actually has no genuine mathematical distinction from ordinary probability",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship between P(A|B) and P(B|A) has no established mathematical basis",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A medical test is 99% accurate, yet someone testing positive for a rare disease might have a much lower than 99% actual chance of having it. Explain, using Bayes' Theorem, how a test's high accuracy and a surprisingly low actual probability of having the disease can coexist.",
+              "difficulty": "hard",
+              "hint_text": "Focus specifically on how the disease's rarity means the large healthy population's small false-positive rate can produce a substantial number of false positives, comparable to true positives from the smaller sick population.",
+              "explanation_text": "A test's 99% accuracy is P(positive test | has disease), but the patient actually wants P(has disease | positive test) - a genuinely different quantity; since the disease is rare, the healthy population vastly outnumbers the sick population, so even a small 1% false-positive rate applied to that much larger healthy group can produce a substantial number of false positives, genuinely comparable to (or exceeding) the number of true positives from the much smaller sick population, dragging the actual probability of having the disease, given a positive test, well below 99%.",
+              "options": [
+                {
+                  "text": "Since the disease is rare, the large healthy group's small false-positive rate can rival true positives from the small sick group, dragging down the actual probability",
+                  "is_correct": true
+                },
+                {
+                  "text": "This scenario is actually mathematically impossible, and test accuracy always equals the actual probability of disease",
+                  "is_correct": false
+                },
+                {
+                  "text": "This coexistence has no genuine mathematical or statistical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Bayes' Theorem actually has no genuine connection to explaining this type of medical testing scenario",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

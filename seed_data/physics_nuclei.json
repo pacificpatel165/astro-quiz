@@ -1,0 +1,589 @@
+{
+  "subjects": [
+    {
+      "name": "Physics",
+      "topics": [
+        {
+          "name": "Nuclei",
+          "class_level": "12",
+          "content_tier": "strong",
+          "description": "How a nucleus's mass is always slightly LESS than the combined mass of its individual protons and neutrons - a genuine 'missing mass' that hasn't vanished at all, but has been converted directly into the very energy binding the nucleus together, exactly as Einstein's E=mc² demands.",
+          "motivation_text": "Weigh a nucleus, then separately weigh each of its individual protons and neutrons, add those weights up, and something strange happens: the nucleus always weighs slightly LESS than the sum of its separate parts. This isn't a measurement error - it's mass defect, a genuine, physically real disappearance of mass. That missing mass hasn't been destroyed; it's been converted directly into the nuclear binding energy holding the nucleus together, a direct, striking demonstration of Einstein's mass-energy equivalence in action.",
+          "curiosity_questions": [
+            "A nucleus's mass is always slightly less than the combined mass of its individual, separated protons and neutrons. Where does this 'missing mass' actually go?",
+            "Nuclear binding energy is described as the energy required to completely separate a nucleus into its individual protons and neutrons. Why does a LARGER binding energy correspond to a MORE stable nucleus, rather than a less stable one?",
+            "The binding energy per nucleon peaks around iron (element 26), being lower for both much lighter and much heavier elements. Why does this specific peak shape explain why both nuclear fusion (light elements) and nuclear fission (heavy elements) release energy?",
+            "Radioactive decay is described as a purely random, unpredictable process for any single individual nucleus, yet a large sample of identical radioactive nuclei decays with a highly predictable, precise half-life. How can genuine randomness at the individual level produce such precise predictability at the bulk level?",
+            "The strong nuclear force holds protons together within a nucleus, despite their mutual electrical repulsion (since like charges repel). Why must this strong force be so much more powerful than the electromagnetic force, at least at very short nuclear distances?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Mass defect: the nucleus weighs less than its parts",
+              "text": "The mass defect of a nucleus is the difference between the combined mass of its individual, separated protons and neutrons, and the nucleus's own actual, measured mass - the nucleus always weighs slightly LESS than the sum of its individual constituent parts."
+            },
+            {
+              "title": "Step 2 - Binding energy: the missing mass converted to energy",
+              "text": "According to Einstein's mass-energy equivalence, E=mc², this mass defect represents energy that has been converted away from mass - specifically, the nuclear binding energy, the energy that was released when the nucleus originally formed from its separate protons and neutrons, and correspondingly, the energy that would be REQUIRED to pull the nucleus back apart into its separate pieces."
+            },
+            {
+              "title": "Step 3 - Binding energy per nucleon: a measure of nuclear stability",
+              "text": "Binding energy per nucleon (total binding energy divided by the number of protons and neutrons) provides a direct measure of nuclear stability - a higher binding energy per nucleon means the nucleons are more tightly, more strongly bound together, corresponding to a more stable nucleus. This value peaks around iron, and is lower for both much lighter and much heavier nuclei."
+            },
+            {
+              "title": "Step 4 - Fusion, fission, and the strong nuclear force",
+              "text": "Since binding energy per nucleon is lower for both very light and very heavy nuclei, fusing light nuclei together (increasing their average binding energy per nucleon) or splitting heavy nuclei apart (also increasing their average binding energy per nucleon) both release energy - explaining why fusion powers stars and fission powers nuclear reactors. This all happens because the strong nuclear force, though powerful enough at very short nuclear distances to overcome the mutual electrical repulsion between protons, has an extremely short range, fundamentally limiting how it can hold together larger, more heavily populated nuclei."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><circle cx=\"100\" cy=\"90\" r=\"8\" fill=\"#7dd3fc\"/><circle cx=\"130\" cy=\"70\" r=\"8\" fill=\"#f5c542\"/><circle cx=\"130\" cy=\"110\" r=\"8\" fill=\"#7dd3fc\"/><text x=\"60\" y=\"140\" font-size=\"9\" fill=\"#9aa0a6\">Separate nucleons: total mass M1</text><path d=\"M 180 90 L 240 90\" stroke=\"#4ade80\" stroke-width=\"2\" marker-end=\"url(#a)\"/><circle cx=\"320\" cy=\"90\" r=\"18\" fill=\"#f87171\"/><text x=\"270\" y=\"140\" font-size=\"9\" fill=\"#f87171\">Bound nucleus: mass M2 &lt; M1</text><text x=\"260\" y=\"60\" font-size=\"9\" fill=\"#4ade80\">Missing mass = binding energy released</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">Mass defect: the nucleus weighs less than its separate parts</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Physics - Nuclei)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "HSC Physics - Mass Defect and Binding Energy",
+              "url": "https://scienceready.com.au/pages/mass-defect-and-binding-energy",
+              "category": "External"
+            },
+            {
+              "title": "Chemistry LibreTexts - Converting Mass to Energy: Mass Defect and Nuclear Binding Energy",
+              "url": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map:_Structure_and_Properties_(Tro)/21:_Radioactivity_and_Nuclear_Chemistry/21.08:_Converting_Mass_to_Energy-_Mass_Defect_and_Nuclear_Binding_Energy",
+              "category": "External"
+            },
+            {
+              "title": "Nuclear Binding Energy - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "A nucleus's mass is always slightly less than the combined mass of its individual, separated protons and neutrons. Explain, using Einstein's mass-energy equivalence, where this 'missing mass' actually goes.",
+          "challenge_answer_text": "The missing mass hasn't disappeared or been destroyed - according to E=mc², it has been directly converted into energy, specifically the nuclear binding energy that was released when the nucleus originally formed from its separate protons and neutrons; this same amount of energy would need to be supplied back to the nucleus to pull it apart again into its individual, separated constituent nucleons.",
+          "challenge_reasoning_text": "This apparent mystery - a nucleus weighing less than the sum of its individual parts - is resolved directly by Einstein's mass-energy equivalence, E=mc², which establishes that mass and energy are not two entirely separate, independent quantities, but are instead two different, interconvertible forms of the very same underlying physical quantity. When individual protons and neutrons come together to form a bound nucleus, they release energy in the process - specifically the nuclear binding energy - as they settle into a lower-energy, more stable, bound configuration, held together by the strong nuclear force. According to E=mc², this released energy corresponds directly to an equivalent amount of mass, calculated by dividing the released energy by the speed of light squared. Since energy was released (and therefore left the system) as the nucleus formed, the nucleus's final, resulting mass is correspondingly less than the total mass of the separate, individual nucleons before they combined - the 'missing mass' precisely and exactly corresponds to the energy that was released and carried away during the nucleus's formation. This isn't a violation of conservation of mass, or some kind of illusion or measurement error; it's mass being genuinely converted into energy according to Einstein's equation, with the total mass-energy of the entire system remaining perfectly conserved throughout the process. Correspondingly, this same specific amount of energy (the binding energy) is precisely the amount that would need to be SUPPLIED, from an external source, to break the nucleus back apart into its individual, separated protons and neutrons - since you would need to reverse this same energy-releasing process, supplying back exactly the energy that was originally released, converting that supplied energy back into the additional mass the separated nucleons would need to reacquire. This elegant, precise mass-energy accounting is a direct, real-world demonstration of Einstein's equation in action, and it's precisely what makes nuclear binding energy calculable directly from a careful, precise measurement of mass alone.",
+          "flashcards": [
+            {
+              "front": "What is mass defect?",
+              "back": "The difference between the combined mass of a nucleus's individual, separated protons and neutrons, and the nucleus's own actual, measured mass."
+            },
+            {
+              "front": "Where does the 'missing mass' (mass defect) actually go?",
+              "back": "According to E=mc², it's converted into nuclear binding energy - the energy released when the nucleus formed, and the energy required to pull it apart again."
+            },
+            {
+              "front": "What does a higher binding energy per nucleon indicate?",
+              "back": "Greater nuclear stability - the nucleons are more tightly, more strongly bound together."
+            },
+            {
+              "front": "Why does binding energy per nucleon peak around iron, explaining both fusion and fission energy release?",
+              "back": "Both fusing light nuclei and splitting heavy nuclei move the resulting nuclei toward iron's higher binding energy per nucleon, releasing energy in the process."
+            },
+            {
+              "front": "Why is the strong nuclear force needed to hold protons together in a nucleus?",
+              "back": "It must overcome the mutual electrical repulsion between protons (since like charges repel), but only at very short nuclear distances."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Mass defect refers to:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific comparison (nucleus versus separated parts) this term describes.",
+              "explanation_text": "Mass defect is the difference between the combined mass of a nucleus's separated protons and neutrons, and the nucleus's own actual mass.",
+              "options": [
+                {
+                  "text": "The difference between separated nucleons' combined mass and the nucleus's actual mass",
+                  "is_correct": true
+                },
+                {
+                  "text": "The exact total mass of a nucleus, with no comparison involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined physical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "The mass of a single, isolated proton alone",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a geologist use the known half-life of uranium-238 decaying into lead-206 to estimate the age of very old rock samples, over billions of years?",
+              "difficulty": "hard",
+              "hint_text": "Think about how uranium-238's very long, precisely known half-life makes it suitable for dating extremely old geological samples, unlike shorter-lived isotopes like carbon-14.",
+              "explanation_text": "Uranium-238's very long, precisely known half-life (billions of years) makes it specifically suitable for dating extremely old geological samples - measuring the ratio of remaining uranium-238 to accumulated lead-206 in a rock sample allows geologists to calculate its age over these vast, billion-year timescales, unlike much shorter-lived isotopes like carbon-14.",
+              "options": [
+                {
+                  "text": "Uranium-238's very long half-life makes it suitable for dating extremely old geological samples over billions of years",
+                  "is_correct": true
+                },
+                {
+                  "text": "This dating method actually has no genuine connection to radioactive decay or half-life principles",
+                  "is_correct": false
+                },
+                {
+                  "text": "Uranium-238 is actually only useful for dating very young, recently formed samples",
+                  "is_correct": false
+                },
+                {
+                  "text": "This application has no established scientific or geological basis",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Nuclear binding energy is defined as the energy required to:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific process (separating, or combining) this energy quantity is associated with.",
+              "explanation_text": "Nuclear binding energy is the energy required to completely separate a nucleus into its individual protons and neutrons.",
+              "options": [
+                {
+                  "text": "Completely separate a nucleus into its individual protons and neutrons",
+                  "is_correct": true
+                },
+                {
+                  "text": "Add one additional proton to an existing nucleus",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined physical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "Completely destroy a nucleus's mass entirely",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does a LARGER binding energy correspond to a MORE stable nucleus, rather than a less stable one?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a larger binding energy means more energy would be required to break the nucleus apart, directly reflecting a more tightly, strongly bound structure.",
+              "explanation_text": "A larger binding energy means more energy would be required to break the nucleus apart into its separate nucleons - directly reflecting a more tightly, strongly bound, and therefore more stable nuclear structure, harder to disrupt.",
+              "options": [
+                {
+                  "text": "A larger binding energy means more energy is needed to break the nucleus apart, reflecting a more tightly bound structure",
+                  "is_correct": true
+                },
+                {
+                  "text": "Binding energy actually has no genuine connection to nuclear stability at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "A larger binding energy actually corresponds to a LESS stable, not more stable, nucleus",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no established mathematical or physical explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Binding energy per nucleon peaks around which element?",
+              "difficulty": "medium",
+              "hint_text": "Recall the specific mid-range element around which this quantity reaches its maximum value.",
+              "explanation_text": "Binding energy per nucleon peaks around iron (element 26).",
+              "options": [
+                {
+                  "text": "Iron",
+                  "is_correct": true
+                },
+                {
+                  "text": "Hydrogen",
+                  "is_correct": false
+                },
+                {
+                  "text": "Uranium",
+                  "is_correct": false
+                },
+                {
+                  "text": "This quantity has no defined peak element",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does binding energy per nucleon peaking around iron explain why both fusion and fission release energy?",
+              "difficulty": "hard",
+              "hint_text": "Think about how both fusing light nuclei and splitting heavy nuclei move the resulting products toward iron's higher binding energy per nucleon.",
+              "explanation_text": "Both fusing light nuclei together (moving toward iron from below) and splitting heavy nuclei apart (moving toward iron from above) increase the resulting products' average binding energy per nucleon - and this increase in binding energy per nucleon directly corresponds to energy being released in the process.",
+              "options": [
+                {
+                  "text": "Both fusion and fission move resulting nuclei toward iron's higher binding energy per nucleon, releasing energy",
+                  "is_correct": true
+                },
+                {
+                  "text": "This peak shape actually has no genuine connection to explaining fusion or fission energy release",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only fusion, not fission, actually releases any energy at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no established mathematical or physical explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Radioactive decay is random for any single nucleus, yet a large sample decays with a highly predictable half-life. How can individual randomness produce bulk predictability?",
+              "difficulty": "hard",
+              "hint_text": "Think about the statistical principle that, while individual outcomes are unpredictable, the AVERAGE behavior of an enormous number of independent random events becomes highly predictable.",
+              "explanation_text": "This reflects a general statistical principle: while any single random event is unpredictable, the AVERAGE behavior of an enormous number of independent random events becomes highly predictable, since individual random fluctuations average out across a huge sample - a radioactive sample typically contains an astronomically large number of nuclei, making this statistical averaging extremely precise.",
+              "options": [
+                {
+                  "text": "The average behavior of an enormous number of independent random events becomes highly predictable, even though individual events aren't",
+                  "is_correct": true
+                },
+                {
+                  "text": "This apparent contradiction has no established statistical or physical resolution",
+                  "is_correct": false
+                },
+                {
+                  "text": "Radioactive decay is actually not genuinely random at the level of any single individual nucleus",
+                  "is_correct": false
+                },
+                {
+                  "text": "Half-life predictions are actually never genuinely accurate for any real radioactive sample",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why must the strong nuclear force be so much more powerful than the electromagnetic force, at least at very short nuclear distances?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the strong force must overcome the mutual electrical repulsion between protons (since like charges repel) to hold a nucleus together.",
+              "explanation_text": "The strong nuclear force must overcome the mutual electrical repulsion between the nucleus's protons (since like electric charges repel each other) in order to hold the nucleus together at all - this requires the strong force to be considerably more powerful than the electromagnetic force, at least within the very short distances characteristic of a nucleus.",
+              "options": [
+                {
+                  "text": "The strong force must overcome the mutual electrical repulsion between protons to hold the nucleus together",
+                  "is_correct": true
+                },
+                {
+                  "text": "The strong nuclear force actually has no genuine relationship to overcoming any repulsive force",
+                  "is_correct": false
+                },
+                {
+                  "text": "Protons within a nucleus actually experience no genuine electrical repulsion between each other",
+                  "is_correct": false
+                },
+                {
+                  "text": "This requirement has no established physical or nuclear explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The half-life of a radioactive substance refers to:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific fraction (half) of a sample, and the specific time this term measures.",
+              "explanation_text": "Half-life is the time required for half of a sample's radioactive nuclei to decay.",
+              "options": [
+                {
+                  "text": "The time required for half of a sample's radioactive nuclei to decay",
+                  "is_correct": true
+                },
+                {
+                  "text": "The exact total lifetime of a single individual nucleus",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined physical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "The time required for an entire sample to completely decay",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is radioactive dating (like carbon-14 dating) a genuinely reliable method for estimating the age of ancient organic materials?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a radioactive isotope's precisely known, constant half-life allows scientists to calculate elapsed time from the measured remaining fraction of that isotope.",
+              "explanation_text": "A radioactive isotope's half-life is a precisely known, constant physical quantity, unaffected by external chemical or physical conditions - measuring the remaining fraction of that isotope in a sample allows scientists to precisely calculate how much time has elapsed since the material's formation, using this well-established decay relationship.",
+              "options": [
+                {
+                  "text": "A precisely known, constant half-life allows calculating elapsed time from the measured remaining fraction",
+                  "is_correct": true
+                },
+                {
+                  "text": "Radioactive dating actually has no genuine scientific or physical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Half-life values actually change unpredictably based on external chemical conditions",
+                  "is_correct": false
+                },
+                {
+                  "text": "This dating method has no established connection to radioactive decay principles",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Alpha decay involves the emission of:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific particle (equivalent to a helium nucleus) emitted during this type of radioactive decay.",
+              "explanation_text": "Alpha decay involves the emission of an alpha particle, equivalent to a helium nucleus (2 protons and 2 neutrons).",
+              "options": [
+                {
+                  "text": "An alpha particle (a helium nucleus: 2 protons, 2 neutrons)",
+                  "is_correct": true
+                },
+                {
+                  "text": "A single, isolated electron",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined physical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single, isolated photon of visible light",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a nuclear power plant deliberately use nuclear fission, rather than fusion, given fission's byproduct of radioactive waste?",
+              "difficulty": "hard",
+              "hint_text": "Think about how fission can be achieved and controlled at far lower, more practically achievable temperatures and pressures than fusion currently requires.",
+              "explanation_text": "Fission can be achieved and controlled at far lower, more practically achievable temperatures and pressures than fusion currently requires (which needs conditions comparable to the sun's core) - despite fission's radioactive waste byproduct, this practical achievability is precisely why fission, not fusion, currently powers commercial nuclear reactors.",
+              "options": [
+                {
+                  "text": "Fission can be controlled at far more practically achievable conditions than fusion currently requires",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nuclear fusion is actually already widely, commercially used for power generation today",
+                  "is_correct": false
+                },
+                {
+                  "text": "This practical distinction has no established scientific or engineering basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Fission actually produces no genuine radioactive waste byproduct at all",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The strong nuclear force has an extremely short range, meaning it only acts effectively over distances of about:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific scale (comparable to a nucleus's own size) over which this force is effective.",
+              "explanation_text": "The strong nuclear force acts effectively only over distances comparable to a nucleus's own size, roughly a few femtometers (10⁻¹⁵ meters).",
+              "options": [
+                {
+                  "text": "A few femtometers (comparable to nuclear size)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Several meters, a genuinely macroscopic distance",
+                  "is_correct": false
+                },
+                {
+                  "text": "This force actually has no defined effective range at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "Distances comparable to an entire atom's overall size",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does the strong nuclear force's extremely short range fundamentally limit how large a stable nucleus can grow?",
+              "difficulty": "hard",
+              "hint_text": "Think about how, as a nucleus grows larger, protons on opposite sides become too far apart for the short-range strong force to bind them, while the longer-range electrical repulsion still acts across the entire nucleus.",
+              "explanation_text": "As a nucleus grows larger, protons on opposite sides of the nucleus become too far apart for the short-range strong force to effectively bind them together, while the longer-range electrical repulsion between protons continues to act across the entire nucleus - this imbalance eventually makes very large nuclei increasingly unstable, fundamentally limiting nuclear size.",
+              "options": [
+                {
+                  "text": "Large nuclei have distant protons too far apart for the short-range strong force, while repulsion still acts across the whole nucleus",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nuclear size actually has no genuine relationship to the strong force's range at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This limitation has no established physical or nuclear explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "The strong nuclear force actually has an unlimited, infinite effective range",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Beta decay involves the transformation of a neutron into:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific particles (including a proton) this type of decay produces from a neutron.",
+              "explanation_text": "Beta decay transforms a neutron into a proton, an electron (the beta particle), and an antineutrino.",
+              "options": [
+                {
+                  "text": "A proton, an electron, and an antineutrino",
+                  "is_correct": true
+                },
+                {
+                  "text": "Two separate, individual protons",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined physical transformation",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single, isolated photon of gamma radiation",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might a medical physicist need to carefully select a radioactive isotope with an appropriately SHORT half-life for use in a diagnostic imaging procedure, like a PET scan?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a short half-life ensures the isotope decays away relatively quickly after the procedure, minimizing the patient's prolonged radiation exposure.",
+              "explanation_text": "A short half-life ensures the radioactive isotope decays away relatively quickly after the diagnostic procedure is complete, minimizing the patient's prolonged, unnecessary radiation exposure - a genuine, important safety consideration in selecting isotopes for medical imaging applications.",
+              "options": [
+                {
+                  "text": "A short half-life minimizes the patient's prolonged radiation exposure after the procedure",
+                  "is_correct": true
+                },
+                {
+                  "text": "Half-life actually has no genuine relevance to selecting isotopes for medical procedures",
+                  "is_correct": false
+                },
+                {
+                  "text": "Medical imaging procedures actually always require isotopes with the longest possible half-life",
+                  "is_correct": false
+                },
+                {
+                  "text": "This consideration has no established medical or physical basis",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Why is nuclear fusion considered a potentially highly attractive future energy source, despite the significant current engineering challenges involved?",
+              "difficulty": "hard",
+              "hint_text": "Think about fusion's potential for abundant fuel supply, minimal long-lived radioactive waste, and inherent safety compared to current fission reactors.",
+              "explanation_text": "Fusion offers the potential for an abundant fuel supply (like hydrogen isotopes from seawater), minimal long-lived radioactive waste compared to fission, and inherently safer reactor operation (since fusion reactions are difficult to sustain without precise, continuous control) - genuinely attractive advantages, despite the current significant engineering challenges in achieving practical, sustained fusion.",
+              "options": [
+                {
+                  "text": "Fusion offers abundant fuel, minimal long-lived waste, and inherent safety, despite current engineering challenges",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nuclear fusion actually offers no genuine advantages over current fission technology",
+                  "is_correct": false
+                },
+                {
+                  "text": "This potential has no established scientific or engineering basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Fusion reactors actually produce significantly more long-lived radioactive waste than fission",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A student claims 'since mass defect represents mass that's converted into energy, this must mean mass is sometimes not genuinely conserved, contradicting a fundamental law of physics.' What's wrong with this claim?",
+              "difficulty": "medium",
+              "hint_text": "Think about how mass-ENERGY, taken together as a single combined quantity, remains perfectly conserved throughout this process, even though mass alone changes.",
+              "explanation_text": "This claim is incorrect - while mass alone does change during this process, mass-ENERGY, taken together as a single combined quantity (as unified by Einstein's E=mc²), remains perfectly conserved throughout; the 'missing' mass is fully, precisely accounted for by the released energy, upholding the broader, more fundamental principle of mass-energy conservation.",
+              "options": [
+                {
+                  "text": "Mass-energy, taken together as one combined quantity, remains perfectly conserved, even though mass alone changes",
+                  "is_correct": true
+                },
+                {
+                  "text": "This claim is completely accurate, and mass conservation is indeed genuinely violated in this process",
+                  "is_correct": false
+                },
+                {
+                  "text": "Mass defect actually has no genuine connection to any conservation principle in physics",
+                  "is_correct": false
+                },
+                {
+                  "text": "Energy conservation actually has no genuine relevance to understanding nuclear mass defect",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Gamma decay differs from alpha and beta decay in that it involves:",
+              "difficulty": "medium",
+              "hint_text": "Think about whether this type of decay changes the nucleus's proton or neutron count, unlike alpha and beta decay.",
+              "explanation_text": "Gamma decay involves the emission of high-energy electromagnetic radiation (a gamma-ray photon) without any change in the nucleus's proton or neutron count, unlike alpha and beta decay, which both transform the nucleus's composition.",
+              "options": [
+                {
+                  "text": "The emission of a gamma-ray photon, with no change in proton or neutron count",
+                  "is_correct": true
+                },
+                {
+                  "text": "The emission of an alpha particle, changing the nucleus's proton count",
+                  "is_correct": false
+                },
+                {
+                  "text": "This type of decay has no established distinguishing characteristic",
+                  "is_correct": false
+                },
+                {
+                  "text": "The emission of a beta particle, changing the nucleus's neutron count",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A nucleus's mass is always slightly less than the combined mass of its individual, separated protons and neutrons. Explain, using Einstein's mass-energy equivalence, where this 'missing mass' actually goes.",
+              "difficulty": "hard",
+              "hint_text": "Focus specifically on how the missing mass converts directly into the nuclear binding energy released when the nucleus originally formed, per E=mc².",
+              "explanation_text": "The missing mass hasn't disappeared or been destroyed - according to E=mc², it has been directly converted into energy, specifically the nuclear binding energy that was released when the nucleus originally formed from its separate protons and neutrons; this same amount of energy would need to be supplied back to the nucleus to pull it apart again into its individual, separated constituent nucleons.",
+              "options": [
+                {
+                  "text": "The missing mass converts directly into nuclear binding energy released during nuclear formation, per E=mc²",
+                  "is_correct": true
+                },
+                {
+                  "text": "This missing mass has actually simply vanished, with no genuine physical explanation or accounting",
+                  "is_correct": false
+                },
+                {
+                  "text": "Nuclei actually never genuinely weigh less than their combined, separated nucleons",
+                  "is_correct": false
+                },
+                {
+                  "text": "This mass difference has no established connection to Einstein's mass-energy equivalence principle",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
