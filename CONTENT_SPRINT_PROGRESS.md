@@ -8,7 +8,7 @@ This file is maintained directly by Claude across sessions (no memory carries ov
 
 ---
 
-## Progress: 64 / 75
+## Progress: 70 / 75
 
 Already built, before this sprint began (not counted against any day below):
 - ✅ Math — Permutations and Combinations 🟢
@@ -100,13 +100,13 @@ Already built, before this sprint began (not counted against any day below):
 - ✅ Chemistry — Alcohols, Phenols and Ethers 🟡
 - ✅ Chemistry — Aldehydes, Ketones and Carboxylic Acids 🟢
 
-## Day 11 — Class 12
-- [ ] Math — Differential Equations 🟢
-- [ ] Math — Vectors 🟢
-- [ ] Physics — Ray Optics and Optical Instruments 🟢
-- [ ] Physics — Wave Optics 🟢
-- [ ] Chemistry — Amines 🟡
-- [ ] Chemistry — Biomolecules 🟡
+## Day 11 — Class 12 ✅ COMPLETE
+- ✅ Math — Differential Equations 🟢
+- ✅ Math — Vectors 🟢
+- ✅ Physics — Ray Optics and Optical Instruments 🟢
+- ✅ Physics — Wave Optics 🟢
+- ✅ Chemistry — Amines 🟡
+- ✅ Chemistry — Biomolecules 🟡
 
 ## Day 12 — Class 12 (Class 12 complete after this day)
 - [ ] Math — Three-Dimensional Geometry 🟢

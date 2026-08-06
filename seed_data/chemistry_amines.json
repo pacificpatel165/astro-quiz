@@ -1,0 +1,593 @@
+{
+  "subjects": [
+    {
+      "name": "Chemistry",
+      "topics": [
+        {
+          "name": "Amines",
+          "class_level": "12",
+          "content_tier": "medium",
+          "description": "How aniline, an amine with its nitrogen attached directly to a benzene ring, turns out to be roughly a million times LESS basic than a comparable alkyl amine - the exact same resonance-delocalization story that made phenol a million times MORE acidic than an alcohol.",
+          "motivation_text": "Amines are generally considered good bases, readily accepting a proton thanks to nitrogen's available lone pair. But attach that same nitrogen directly to a benzene ring, as in aniline, and something dramatic happens: the amine becomes roughly a million times weaker as a base. The culprit is exactly the same phenomenon that made phenol a million times more acidic than an ordinary alcohol - resonance delocalization into the aromatic ring, just now working in the opposite direction, weakening basicity instead of strengthening acidity.",
+          "curiosity_questions": [
+            "Aniline, with its nitrogen attached directly to a benzene ring, is roughly a million times less basic than a comparable alkyl amine. What structural feature of aniline specifically explains this dramatic reduction in basicity?",
+            "Alkyl amines are generally MORE basic than ammonia itself, while aromatic amines like aniline are generally LESS basic than ammonia. Why would attaching different types of groups to nitrogen produce such opposite effects on basicity?",
+            "The basicity of an amine depends heavily on how readily available its nitrogen's lone pair is to accept an incoming proton. What specifically determines how 'available' this lone pair actually is?",
+            "Amines can be classified as primary, secondary, or tertiary, based on the number of carbon groups attached to the nitrogen. Why doesn't this same classification system directly predict which type is most basic in every case?",
+            "Diazonium salts, formed from primary aromatic amines, are famously useful in organic synthesis despite being quite unstable and reactive. Why would chemists specifically value such an unstable, reactive intermediate?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - Amines: nitrogen's available lone pair makes them basic",
+              "text": "Amines are organic compounds containing a nitrogen atom bonded to one or more carbon groups, with nitrogen retaining a lone pair of electrons - this available lone pair allows amines to act as bases, readily accepting a proton (H⁺) to form an ammonium ion."
+            },
+            {
+              "title": "Step 2 - Alkyl amines: electron-donating groups increase basicity",
+              "text": "In alkyl amines, the attached alkyl groups donate electron density toward the nitrogen (through the inductive effect), making the nitrogen's lone pair even more electron-rich and more readily available to accept a proton - this is why alkyl amines are generally MORE basic than ammonia itself."
+            },
+            {
+              "title": "Step 3 - Aromatic amines: resonance delocalization decreases basicity",
+              "text": "In aromatic amines like aniline, the nitrogen's lone pair can delocalize through resonance into the adjacent benzene ring's pi system - this delocalization spreads the lone pair's electron density away from the nitrogen atom, making it considerably LESS available to accept a proton, and directly explaining why aromatic amines are significantly LESS basic than both ammonia and alkyl amines."
+            },
+            {
+              "title": "Step 4 - Diazonium salts: an unstable intermediate with genuine synthetic value",
+              "text": "Primary aromatic amines react with nitrous acid to form diazonium salts (Ar-N₂⁺), which are genuinely unstable and highly reactive - but this very instability and reactivity is precisely what makes them so valuable synthetically, since the diazonium group can be readily replaced by a wide variety of other functional groups, allowing chemists to construct many otherwise difficult-to-access aromatic compounds."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><text x=\"60\" y=\"40\" font-size=\"11\" fill=\"#7dd3fc\">Alkyl amine: N lone pair localized</text><circle cx=\"110\" cy=\"90\" r=\"8\" fill=\"#4ade80\"/><text x=\"70\" y=\"120\" font-size=\"9\" fill=\"#4ade80\">Available, basic</text><text x=\"280\" y=\"40\" font-size=\"11\" fill=\"#f5c542\">Aniline: N lone pair delocalized</text><ellipse cx=\"340\" cy=\"90\" rx=\"60\" ry=\"35\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"1.5\" stroke-dasharray=\"3,2\"/><circle cx=\"340\" cy=\"55\" r=\"8\" fill=\"#f87171\"/><text x=\"280\" y=\"140\" font-size=\"9\" fill=\"#f87171\">Spread thin, less basic</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">Resonance into the ring weakens basicity by ~1 million times</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Chemistry - Amines)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Chemistry LibreTexts - Basicity of Arylamines (UConn)",
+              "url": "https://chem.libretexts.org/Courses/University_of_Connecticut/Chem_2444:_(Second_Semester_Organic_Chemistry)_UConn/11:_Chemistry_of_Amines/11.04:_Basicity_of_Arylamines",
+              "category": "External"
+            },
+            {
+              "title": "Fiveable - Aromatic Amines",
+              "url": "https://fiveable.me/organic-chem/key-terms/aromatic-amines",
+              "category": "External"
+            },
+            {
+              "title": "Amine - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Amine",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "Aniline, with its nitrogen attached directly to a benzene ring, is roughly a million times less basic than a comparable alkyl amine. Explain, using resonance, what structural feature of aniline specifically explains this dramatic reduction in basicity.",
+          "challenge_answer_text": "Aniline's nitrogen lone pair delocalizes through resonance into the adjacent benzene ring's pi system, spreading that electron density away from the nitrogen and making it considerably less available to accept an incoming proton - an alkyl amine's nitrogen lone pair, lacking any adjacent aromatic ring, remains fully localized and readily available, making it far more basic.",
+          "challenge_reasoning_text": "Basicity fundamentally depends on how readily a lone pair of electrons is available to bond with (accept) an incoming proton - a more available, more electron-dense lone pair corresponds to a stronger base. In an alkyl amine, nitrogen's lone pair sits in a simple sp3 orbital, essentially 'just sitting there' with no competing electronic demands, fully available and ready to grab an incoming proton the moment one approaches. In aniline, however, the nitrogen is directly attached to the aromatic ring's conjugated pi-electron system, and the nitrogen's lone pair can participate in that ring's resonance - specifically, several valid resonance structures can be drawn where the nitrogen's lone pair has effectively become part of a new pi bond, delocalized into the ring, spreading partial negative charge onto specific ring carbons instead of remaining concentrated on nitrogen. This delocalization means that, in aniline's true, resonance-averaged structure, nitrogen's lone pair is only partially available at the nitrogen itself - a meaningful fraction of that electron density has effectively been 'borrowed' by the ring. For the lone pair to actually accept a proton, this resonance stabilization must be sacrificed (broken), a genuine energetic cost that a simple alkyl amine's fully localized, non-resonance-stabilized lone pair never has to pay. This resonance-based reduction in lone pair availability - and the energetic penalty of breaking that resonance stabilization upon protonation - directly explains why aniline is roughly a millionfold weaker base than a comparable alkyl amine, an effect of precisely the same magnitude and mechanism as phenol's roughly millionfold greater acidity compared to an ordinary alcohol.",
+          "flashcards": [
+            {
+              "front": "Why are amines basic?",
+              "back": "Nitrogen retains an available lone pair of electrons, allowing it to accept a proton (H⁺) to form an ammonium ion."
+            },
+            {
+              "front": "Why are alkyl amines generally MORE basic than ammonia?",
+              "back": "Alkyl groups donate electron density toward nitrogen (inductive effect), making the lone pair more electron-rich and available."
+            },
+            {
+              "front": "Why is aniline roughly a million times LESS basic than a comparable alkyl amine?",
+              "back": "Aniline's nitrogen lone pair delocalizes through resonance into the benzene ring, making it far less available to accept a proton."
+            },
+            {
+              "front": "What is a diazonium salt, and why is it synthetically valuable?",
+              "back": "Ar-N₂⁺, formed from primary aromatic amines - despite being unstable, the diazonium group can be replaced by many other functional groups, enabling versatile synthesis."
+            },
+            {
+              "front": "What is the parallel between aniline's reduced basicity and phenol's increased acidity?",
+              "back": "Both arise from the same mechanism (resonance delocalization into an adjacent aromatic ring) and produce a similar roughly millionfold magnitude effect."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "Amines are basic because:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific feature (an available lone pair) on nitrogen that enables this basic behavior.",
+              "explanation_text": "Amines are basic because nitrogen retains an available lone pair of electrons, allowing it to accept a proton.",
+              "options": [
+                {
+                  "text": "Nitrogen retains an available lone pair, able to accept a proton",
+                  "is_correct": true
+                },
+                {
+                  "text": "Nitrogen actually has no lone pair of electrons at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This basicity has no defined chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Amines are actually never capable of accepting any proton",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Quaternary ammonium salts, formed when a tertiary amine reacts with a haloalkane, carry a permanent positive charge on nitrogen. Why can't these compounds act as bases at all, unlike ordinary amines?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether nitrogen in a quaternary ammonium salt has any lone pair remaining to accept a proton.",
+              "explanation_text": "In a quaternary ammonium salt, nitrogen is bonded to four separate carbon groups, using up all available bonding positions and leaving no lone pair remaining - without a lone pair, there's nothing left for nitrogen to use to accept a proton, so these compounds cannot act as bases.",
+              "options": [
+                {
+                  "text": "Nitrogen is bonded to four carbon groups, using up all positions and leaving no lone pair to accept a proton",
+                  "is_correct": true
+                },
+                {
+                  "text": "Quaternary ammonium salts actually still retain a fully available lone pair on nitrogen",
+                  "is_correct": false
+                },
+                {
+                  "text": "This inability to act as a base has no established structural explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Quaternary ammonium salts actually behave identically to ordinary tertiary amines in every respect",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Alkyl amines are generally MORE basic than ammonia, while aromatic amines are generally LESS basic. Why do these two types of substituents produce opposite effects?",
+              "difficulty": "hard",
+              "hint_text": "Think about how alkyl groups donate electron density toward nitrogen, while aromatic rings can withdraw the lone pair away via resonance.",
+              "explanation_text": "Alkyl groups donate electron density toward nitrogen (inductive effect), making the lone pair more available; aromatic rings instead accept and delocalize the lone pair away from nitrogen via resonance, making it less available - genuinely opposite electronic effects.",
+              "options": [
+                {
+                  "text": "Alkyl groups donate electron density toward nitrogen; aromatic rings withdraw the lone pair away via resonance",
+                  "is_correct": true
+                },
+                {
+                  "text": "These two substituent types actually produce identical effects on basicity",
+                  "is_correct": false
+                },
+                {
+                  "text": "This difference has no established electronic or chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Alkyl groups actually decrease basicity, while aromatic rings increase it, reversed from the standard description",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The basicity of an amine depends heavily on how available its nitrogen's lone pair is. What specifically determines this availability?",
+              "difficulty": "medium",
+              "hint_text": "Think about whether the lone pair is delocalized (spread out via resonance) or remains fully localized on nitrogen.",
+              "explanation_text": "Availability depends on whether the lone pair remains fully localized on nitrogen (highly available) or is delocalized via resonance into an adjacent system, like an aromatic ring (less available).",
+              "options": [
+                {
+                  "text": "Whether the lone pair is localized on nitrogen or delocalized via resonance into an adjacent system",
+                  "is_correct": true
+                },
+                {
+                  "text": "This availability actually has no connection to any structural feature of the amine",
+                  "is_correct": false
+                },
+                {
+                  "text": "Availability is actually completely random and unpredictable for any given amine",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the amine's exact physical color determines this availability",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Amines are classified as primary, secondary, or tertiary based on the number of carbon groups attached to nitrogen. Why doesn't this classification alone directly predict basicity in every case?",
+              "difficulty": "hard",
+              "hint_text": "Think about how other factors, like resonance delocalization (as in aromatic amines) or steric hindrance, can override the simple carbon-count classification.",
+              "explanation_text": "Other factors, like resonance delocalization (dramatically reducing basicity in aromatic amines regardless of primary/secondary/tertiary classification) or steric hindrance, can significantly override or complicate the simple pattern that carbon-group count alone would suggest.",
+              "options": [
+                {
+                  "text": "Other factors, like resonance delocalization or steric hindrance, can override the simple carbon-count pattern",
+                  "is_correct": true
+                },
+                {
+                  "text": "This classification actually perfectly and reliably predicts basicity in every single case",
+                  "is_correct": false
+                },
+                {
+                  "text": "Primary, secondary, and tertiary amines actually always have identical basicity",
+                  "is_correct": false
+                },
+                {
+                  "text": "This classification system has no established chemical basis or meaning",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A diazonium salt is formed by reacting a primary aromatic amine with:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific reagent this reaction requires to form the diazonium group.",
+              "explanation_text": "A diazonium salt is formed by reacting a primary aromatic amine with nitrous acid (HNO2).",
+              "options": [
+                {
+                  "text": "Nitrous acid (HNO2)",
+                  "is_correct": true
+                },
+                {
+                  "text": "Ordinary water, with no other reagent involved",
+                  "is_correct": false
+                },
+                {
+                  "text": "This type of salt has no established formation method",
+                  "is_correct": false
+                },
+                {
+                  "text": "Concentrated sulfuric acid alone, with no nitrous acid",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Diazonium salts are famously useful in synthesis despite being unstable and reactive. Why would chemists specifically value such an unstable intermediate?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the diazonium group's very instability allows it to be readily replaced by many other functional groups.",
+              "explanation_text": "The diazonium group's instability and reactivity are precisely what make it valuable - the group can be readily replaced by a wide variety of other functional groups, allowing chemists to construct many otherwise difficult-to-access aromatic compounds through this reactive intermediate.",
+              "options": [
+                {
+                  "text": "The group's instability allows it to be readily replaced by many other functional groups, enabling versatile synthesis",
+                  "is_correct": true
+                },
+                {
+                  "text": "Diazonium salts are actually never genuinely useful for any synthetic purpose",
+                  "is_correct": false
+                },
+                {
+                  "text": "This synthetic value has no established chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Diazonium salts are actually completely stable and unreactive, contrary to what's described",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The Hinsberg test is used to distinguish between primary, secondary, and tertiary amines based on:",
+              "difficulty": "medium",
+              "hint_text": "Think about how the reaction of each amine type with a specific reagent (benzenesulfonyl chloride) produces genuinely different, distinguishable results.",
+              "explanation_text": "The Hinsberg test distinguishes amine types based on their different reactivity with benzenesulfonyl chloride, producing distinguishable products (or lack thereof) for primary, secondary, and tertiary amines respectively.",
+              "options": [
+                {
+                  "text": "Their differing reactivity with benzenesulfonyl chloride",
+                  "is_correct": true
+                },
+                {
+                  "text": "Their exact physical color, with no reference to any chemical reaction",
+                  "is_correct": false
+                },
+                {
+                  "text": "This test has no established chemical basis for distinguishing amine types",
+                  "is_correct": false
+                },
+                {
+                  "text": "All three amine types actually react identically in this test",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why might an electron-withdrawing substituent (like -NO2) on an aromatic amine's ring further DECREASE its basicity, beyond the baseline reduction already caused by the ring itself?",
+              "difficulty": "hard",
+              "hint_text": "Think about how such a substituent could pull even more electron density away from the nitrogen, in addition to the ring's own resonance withdrawal.",
+              "explanation_text": "An electron-withdrawing substituent pulls additional electron density away from the nitrogen (both inductively and through additional resonance pathways), further reducing the already-diminished availability of the lone pair, and further decreasing basicity beyond the ring's own baseline effect.",
+              "options": [
+                {
+                  "text": "The substituent pulls additional electron density away from nitrogen, further reducing lone pair availability",
+                  "is_correct": true
+                },
+                {
+                  "text": "Electron-withdrawing substituents actually always increase, rather than decrease, an amine's basicity",
+                  "is_correct": false
+                },
+                {
+                  "text": "This effect has no established electronic or chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Substituents on the ring actually have no genuine effect on an aromatic amine's basicity at all",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why might an electron-DONATING substituent (like -OCH3) on an aromatic amine's ring INCREASE its basicity, compared to unsubstituted aniline?",
+              "difficulty": "hard",
+              "hint_text": "Think about how such a substituent could push additional electron density toward the ring/nitrogen system, partially offsetting the ring's own resonance withdrawal.",
+              "explanation_text": "An electron-donating substituent pushes additional electron density into the ring system, partially offsetting the ring's own resonance withdrawal of the nitrogen's lone pair, making the lone pair somewhat more available than in unsubstituted aniline, and increasing basicity.",
+              "options": [
+                {
+                  "text": "The substituent pushes additional electron density into the ring, partially offsetting the ring's own withdrawal of the lone pair",
+                  "is_correct": true
+                },
+                {
+                  "text": "Electron-donating substituents actually always decrease, rather than increase, basicity",
+                  "is_correct": false
+                },
+                {
+                  "text": "This effect has no established electronic or chemical explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Substituents on the ring actually have no genuine effect on basicity in any case",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Amines can be prepared from haloalkanes through a reaction with ammonia. What type of reaction mechanism does this represent?",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific type of substitution reaction (involving a nucleophile displacing a leaving group) this preparation method uses.",
+              "explanation_text": "This is a nucleophilic substitution reaction, with ammonia acting as the nucleophile, displacing the halide leaving group from the haloalkane.",
+              "options": [
+                {
+                  "text": "Nucleophilic substitution",
+                  "is_correct": true
+                },
+                {
+                  "text": "Electrophilic addition",
+                  "is_correct": false
+                },
+                {
+                  "text": "This reaction has no established mechanistic classification",
+                  "is_correct": false
+                },
+                {
+                  "text": "Simple elimination, with no substitution involved",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why might this haloalkane-to-amine preparation method sometimes produce an unwanted mixture of primary, secondary, and tertiary amines, rather than a clean, single product?",
+              "difficulty": "hard",
+              "hint_text": "Think about whether the initially formed primary amine product could itself act as a nucleophile, reacting further with additional haloalkane.",
+              "explanation_text": "The initially formed primary amine product is itself nucleophilic (having its own available lone pair), and can react further with additional haloalkane molecules, producing secondary and then tertiary amines in a cascading, difficult-to-control sequence of reactions.",
+              "options": [
+                {
+                  "text": "The initially formed primary amine can itself react further with more haloalkane, producing a mixture of products",
+                  "is_correct": true
+                },
+                {
+                  "text": "This preparation method actually always produces a perfectly clean, single product with no mixture",
+                  "is_correct": false
+                },
+                {
+                  "text": "This complication has no established chemical or mechanistic explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Primary amines are actually completely non-nucleophilic, unable to react any further",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "The boiling point of a primary amine is generally higher than that of a comparable tertiary amine (same molecular formula). Why?",
+              "difficulty": "hard",
+              "hint_text": "Think about the specific number of N-H bonds available for hydrogen bonding in a primary amine, compared to a tertiary amine.",
+              "explanation_text": "A primary amine has two N-H bonds available for hydrogen bonding between molecules, while a tertiary amine has none at all - this greater capacity for intermolecular hydrogen bonding in the primary amine requires more energy to overcome, resulting in a higher boiling point.",
+              "options": [
+                {
+                  "text": "Primary amines have N-H bonds available for hydrogen bonding, unlike tertiary amines, which have none",
+                  "is_correct": true
+                },
+                {
+                  "text": "Boiling point actually has no genuine connection to hydrogen bonding capacity for amines",
+                  "is_correct": false
+                },
+                {
+                  "text": "Tertiary amines actually always have a higher boiling point than primary amines",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no established physical or chemical explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why is understanding amine basicity practically important in medicinal chemistry, beyond pure theoretical interest?",
+              "difficulty": "hard",
+              "hint_text": "Think about how many drug molecules contain amine groups, and how their basicity affects properties like solubility and how the drug interacts with the body.",
+              "explanation_text": "Many drug molecules contain amine functional groups, and their specific basicity significantly affects properties like water solubility, how the drug is absorbed and distributed in the body, and how it interacts with biological receptors - making amine basicity a genuinely important, practical consideration in drug design.",
+              "options": [
+                {
+                  "text": "Many drugs contain amines, and their basicity affects solubility, absorption, and receptor interactions",
+                  "is_correct": true
+                },
+                {
+                  "text": "Amine basicity actually has no genuine relevance to medicinal chemistry or drug design",
+                  "is_correct": false
+                },
+                {
+                  "text": "This practical application has no established scientific or pharmaceutical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Drug molecules actually never contain any amine functional groups at all",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "The Gabriel phthalimide synthesis is a method specifically valued for its ability to prepare:",
+              "difficulty": "hard",
+              "hint_text": "Think about the specific, cleanly-selective type of amine product (avoiding the mixture problem) this synthesis method is designed to produce.",
+              "explanation_text": "The Gabriel phthalimide synthesis is specifically valued for its ability to cleanly prepare pure primary amines, avoiding the problematic mixture of primary/secondary/tertiary products that simpler haloalkane-ammonia reactions often produce.",
+              "options": [
+                {
+                  "text": "Pure primary amines, avoiding the mixture problem of simpler preparation methods",
+                  "is_correct": true
+                },
+                {
+                  "text": "This synthesis method actually produces no genuine amine product of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "This method has no established chemical basis or advantage over other approaches",
+                  "is_correct": false
+                },
+                {
+                  "text": "This method is specifically designed to produce only tertiary amines exclusively",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Why might a chemist prefer to use an amine's conjugate acid pKa (rather than the amine's own basicity directly) as a standard way to quantitatively compare amine strength?",
+              "difficulty": "hard",
+              "hint_text": "Think about how using a standard, comparable numerical scale (pKa) allows for precise, quantitative comparison across many different amines.",
+              "explanation_text": "Using the conjugate acid's pKa provides a standard, precise, quantitative numerical scale for comparing amine basicity across many different compounds - a higher conjugate acid pKa directly corresponds to a stronger base, allowing for genuinely precise, rigorous comparisons.",
+              "options": [
+                {
+                  "text": "pKa provides a standard, precise, quantitative scale for comparing basicity across many compounds",
+                  "is_correct": true
+                },
+                {
+                  "text": "This approach actually provides no genuine quantitative benefit for comparing amines",
+                  "is_correct": false
+                },
+                {
+                  "text": "pKa values actually have no established connection to amine basicity at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This method has no genuine chemical or practical justification",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A student claims 'since amines are generally considered basic compounds, every single amine must be more basic than water, without exception.' What's wrong with this claim?",
+              "difficulty": "medium",
+              "hint_text": "Think about whether aromatic amines like aniline, with their dramatically reduced basicity, could actually be a genuine counterexample to this claim.",
+              "explanation_text": "This claim is incorrect - while many amines are indeed more basic than water, aromatic amines like aniline have their basicity dramatically reduced by resonance delocalization, and depending on the specific comparison and conditions, this reduction can be substantial enough to genuinely challenge or complicate this blanket generalization.",
+              "options": [
+                {
+                  "text": "Aromatic amines like aniline have basicity dramatically reduced by resonance, challenging this blanket generalization",
+                  "is_correct": true
+                },
+                {
+                  "text": "This claim is completely accurate, and every single amine is always more basic than water",
+                  "is_correct": false
+                },
+                {
+                  "text": "Amines are actually never basic under any circumstances whatsoever",
+                  "is_correct": false
+                },
+                {
+                  "text": "This claim has no genuine connection to the concept of amine basicity at all",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Why might a food chemist need to be aware that certain amines, called biogenic amines (like histamine), can form in improperly stored or spoiled protein-rich foods?",
+              "difficulty": "hard",
+              "hint_text": "Think about how bacterial decomposition of amino acids in spoiling food can produce these amines, which may pose genuine health risks if consumed.",
+              "explanation_text": "Bacterial decomposition of amino acids in spoiling protein-rich food can produce biogenic amines like histamine, which, if consumed in sufficient quantity, can cause genuine adverse health reactions - making awareness of this process a practical food-safety concern.",
+              "options": [
+                {
+                  "text": "Bacterial decomposition of amino acids in spoiling food produces amines that can pose genuine health risks",
+                  "is_correct": true
+                },
+                {
+                  "text": "This concern has no genuine connection to food safety or amine chemistry",
+                  "is_correct": false
+                },
+                {
+                  "text": "Biogenic amines actually never form in any food under any storage conditions",
+                  "is_correct": false
+                },
+                {
+                  "text": "This process has no established biological or chemical explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Why is the carbylamine test (isocyanide test) specifically useful for detecting primary amines, but not secondary or tertiary amines?",
+              "difficulty": "hard",
+              "hint_text": "Think about how this test's reaction mechanism specifically requires a nitrogen with at least two available N-H bonds, present only in primary amines.",
+              "explanation_text": "The carbylamine test's reaction mechanism specifically requires a primary amine's structure (with two available N-H bonds) to form the characteristic foul-smelling isocyanide product - secondary and tertiary amines lack the necessary structural arrangement to undergo this specific reaction.",
+              "options": [
+                {
+                  "text": "The test's mechanism specifically requires a primary amine's structure (two N-H bonds) to form the isocyanide product",
+                  "is_correct": true
+                },
+                {
+                  "text": "This test actually works equally well for detecting all three types of amines",
+                  "is_correct": false
+                },
+                {
+                  "text": "This selectivity has no established chemical or mechanistic explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "The carbylamine test actually only detects secondary amines, not primary ones",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "Aniline, with its nitrogen attached directly to a benzene ring, is roughly a million times less basic than a comparable alkyl amine. Explain, using resonance, what structural feature of aniline specifically explains this dramatic reduction in basicity.",
+              "difficulty": "hard",
+              "hint_text": "Focus specifically on how aniline's nitrogen lone pair delocalizes into the ring via resonance, spreading electron density away and reducing availability for protonation.",
+              "explanation_text": "Aniline's nitrogen lone pair delocalizes through resonance into the adjacent benzene ring's pi system, spreading that electron density away from the nitrogen and making it considerably less available to accept an incoming proton - an alkyl amine's nitrogen lone pair, lacking any adjacent aromatic ring, remains fully localized and readily available, making it far more basic.",
+              "options": [
+                {
+                  "text": "Aniline's lone pair delocalizes into the ring via resonance, spreading electron density away and reducing availability for protonation",
+                  "is_correct": true
+                },
+                {
+                  "text": "This dramatic basicity difference is actually purely coincidental, with no structural explanation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aniline and alkyl amines actually have identical, indistinguishable basicity in every respect",
+                  "is_correct": false
+                },
+                {
+                  "text": "Aniline is actually significantly more basic than comparable alkyl amines, contrary to what's described",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

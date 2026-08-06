@@ -1,0 +1,586 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        {
+          "name": "Differential Equations",
+          "class_level": "12",
+          "content_tier": "strong",
+          "description": "How a single differential equation actually represents an entire infinite FAMILY of curves at once - and how one extra piece of information, an initial condition, is precisely what's needed to pick out just one specific curve from that family.",
+          "motivation_text": "Solve an ordinary algebraic equation, and you typically get a specific number. Solve a differential equation, and you get something stranger: an entire infinite family of curves, all sharing the same underlying relationship between a function and its rate of change, but differing by an arbitrary constant. Pinning down one single, specific curve from that family requires one more piece of information - an initial condition - and the number of such conditions needed exactly matches the equation's order.",
+          "curiosity_questions": [
+            "A general solution to a differential equation includes an arbitrary constant, representing infinitely many possible specific solutions. Why does knowing just one single additional piece of information - an initial condition - let you pick out one specific solution from all these possibilities?",
+            "The order of a differential equation refers to the highest derivative appearing in it. Why does this specific number directly determine how many arbitrary constants the general solution will contain?",
+            "A first-order differential equation requires exactly one initial condition to determine a particular solution, while a second-order equation requires two. Why does this specific number of required conditions match the equation's order so precisely?",
+            "Many real-world phenomena - population growth, radioactive decay, cooling objects - are modeled using differential equations rather than simple algebraic formulas. Why would a relationship involving a RATE OF CHANGE be the natural way to describe these kinds of changing systems?",
+            "The 'degree' of a differential equation and its 'order' are two genuinely different properties. What specifically distinguishes these two concepts from each other?"
+          ],
+          "concept_explanation": [
+            {
+              "title": "Step 1 - What a differential equation actually is",
+              "text": "A differential equation is an equation that relates a function to one or more of its derivatives. Unlike an ordinary algebraic equation, whose solution is typically a specific number, a differential equation's solution is an entire function (or family of functions) satisfying that specified relationship between the function and its rate(s) of change."
+            },
+            {
+              "title": "Step 2 - Order and degree: two distinct classifying properties",
+              "text": "The order of a differential equation is the highest derivative appearing in it (a first derivative gives order 1, a second derivative gives order 2, and so on). The degree is the power to which that highest-order derivative is raised, once the equation is written in polynomial form. Order and degree are genuinely distinct properties, and must be determined separately."
+            },
+            {
+              "title": "Step 3 - General solutions: an entire family of curves",
+              "text": "The general solution to a differential equation contains arbitrary constants - as many constants as the equation's order - representing an entire infinite family of curves, all satisfying the same underlying differential relationship, but differing from each other by the specific value of those constants."
+            },
+            {
+              "title": "Step 4 - Particular solutions: pinning down one specific curve",
+              "text": "A particular solution is obtained by using additional given information - called initial conditions (or boundary conditions) - to solve for the specific value of each arbitrary constant, picking out exactly one single curve from the general solution's entire family. The number of initial conditions needed always exactly matches the differential equation's order, since each order of derivative introduces exactly one arbitrary constant that needs to be pinned down."
+            }
+          ],
+          "topic_diagram_svg": "<svg viewBox=\"0 0 480 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"480\" height=\"180\" fill=\"#0b1020\"/><path d=\"M 40 60 Q 240 20 440 60\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" opacity=\"0.4\"/><path d=\"M 40 90 Q 240 50 440 90\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" opacity=\"0.4\"/><path d=\"M 40 120 Q 240 80 440 120\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"1.5\" opacity=\"0.4\"/><path d=\"M 40 150 Q 240 110 440 150\" fill=\"none\" stroke=\"#f5c542\" stroke-width=\"3\"/><circle cx=\"240\" cy=\"120\" r=\"5\" fill=\"#4ade80\"/><text x=\"250\" y=\"115\" font-size=\"9\" fill=\"#4ade80\">Initial condition picks ONE curve</text><text x=\"10\" y=\"20\" font-size=\"10\" fill=\"#9aa0a6\">General solution: a whole family. One condition selects one curve.</text></svg>",
+          "gallery_images": [],
+          "space_mission_title": null,
+          "space_mission_text": null,
+          "space_mission_url": null,
+          "mission_fun_fact": null,
+          "references": [
+            {
+              "title": "NCERT Official Textbook Portal (Mathematics - Differential Equations)",
+              "url": "https://ncert.nic.in/textbook.php",
+              "category": "NCERT Textbook"
+            },
+            {
+              "title": "Utah State University - Homogeneous, Particular, and General Solutions",
+              "url": "https://engineering.usu.edu/students/engineering-math-resource-center/topics/differential-equations/homogeneous-particular-and-general-solutions",
+              "category": "External"
+            },
+            {
+              "title": "Mathematics LibreTexts - Basics of Differential Equations",
+              "url": "https://math.libretexts.org/Courses/Monroe_Community_College/MTH_211_Calculus_II/Chapter_8:_Introduction_to_Differential_Equations/8.1:_Basics_of_Differential_Equations",
+              "category": "External"
+            },
+            {
+              "title": "Differential Equation - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Differential_equation",
+              "category": "External"
+            }
+          ],
+          "challenge_question_text": "A general solution to a differential equation includes an arbitrary constant, representing infinitely many possible specific solutions. Explain why knowing just one single additional piece of information - an initial condition - lets you pick out one specific solution from all these possibilities.",
+          "challenge_answer_text": "Since the general solution's family of curves differs from each other only by the specific value of that one arbitrary constant, providing one specific data point (an x-value and its corresponding y-value) gives exactly one equation with exactly one unknown (the constant) - solving this single equation for the single unknown constant uniquely determines its value, and therefore uniquely determines which one specific curve, out of the entire family, is the actual particular solution being sought.",
+          "challenge_reasoning_text": "A first-order differential equation's general solution can be written in a form like y = f(x) + C, where C is the single arbitrary constant, and f(x) represents the specific functional relationship shared by every curve in the entire family. Each different value of C produces a genuinely different curve - but critically, all of these different curves share the exact same underlying SHAPE (since they all satisfy the same differential equation), just shifted or scaled according to the value of C. When an initial condition is provided - for example, stating that y equals some specific value y₀ when x equals some specific value x₀ - this gives you one concrete equation: y₀ = f(x₀) + C. Since x₀, y₀, and f(x₀) are all already known, specific numbers, this equation contains exactly one unknown quantity: C itself. With exactly one equation and exactly one unknown, this system has one specific, unique solution for C - solving directly gives you the one, specific numerical value of C that makes the general solution pass exactly through the given initial point. Once C is pinned down to this specific numerical value, substituting it back into the general solution y = f(x) + C produces one single, particular equation - no longer describing the entire family of curves, but instead describing precisely and only the ONE curve from that family that happens to satisfy the given initial condition. This is precisely why the number of initial conditions needed always matches a differential equation's order: each order of derivative in the equation introduces exactly one additional arbitrary constant into the general solution, and each initial condition provides exactly the information needed to solve for exactly one of those constants.",
+          "flashcards": [
+            {
+              "front": "What is a differential equation?",
+              "back": "An equation relating a function to one or more of its derivatives - its solution is a function (or family of functions), not a single number."
+            },
+            {
+              "front": "What is the order of a differential equation?",
+              "back": "The highest derivative appearing in the equation."
+            },
+            {
+              "front": "What is the degree of a differential equation?",
+              "back": "The power to which the highest-order derivative is raised, once the equation is in polynomial form."
+            },
+            {
+              "front": "What does a general solution contain, and what does it represent?",
+              "back": "As many arbitrary constants as the equation's order, representing an entire infinite family of curves satisfying the equation."
+            },
+            {
+              "front": "What is a particular solution, and how is it found?",
+              "back": "One specific curve picked from the general solution's family, found by using initial conditions to solve for the value of each arbitrary constant."
+            }
+          ],
+          "questions": [
+            {
+              "question_text": "A differential equation is an equation that relates a function to:",
+              "difficulty": "easy",
+              "hint_text": "Think about the specific mathematical quantity (beyond just the function's own values) this type of equation involves.",
+              "explanation_text": "A differential equation relates a function to one or more of its derivatives.",
+              "options": [
+                {
+                  "text": "One or more of its derivatives",
+                  "is_correct": true
+                },
+                {
+                  "text": "Only its own value at a single point",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined mathematical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only the values of a completely unrelated function",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The order of a differential equation refers to:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific derivative (among possibly several present) that determines this classification.",
+              "explanation_text": "The order of a differential equation is the highest derivative appearing in it.",
+              "options": [
+                {
+                  "text": "The highest derivative appearing in the equation",
+                  "is_correct": true
+                },
+                {
+                  "text": "The exact number of terms present in the equation",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined mathematical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "The lowest derivative appearing in the equation",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "The degree of a differential equation refers to:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific exponent (once the equation is in polynomial form) that determines this classification.",
+              "explanation_text": "The degree is the power to which the highest-order derivative is raised, once the equation is written in polynomial form.",
+              "options": [
+                {
+                  "text": "The power of the highest-order derivative, in polynomial form",
+                  "is_correct": true
+                },
+                {
+                  "text": "The exact same quantity as the equation's order",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined mathematical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "The total number of arbitrary constants present",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does the order of a differential equation directly determine how many arbitrary constants its general solution will contain?",
+              "difficulty": "hard",
+              "hint_text": "Think about how each successive integration step, needed to undo each order of derivative, introduces one new constant.",
+              "explanation_text": "Solving a differential equation of order n requires n successive integrations to undo each order of derivative, and each individual integration step introduces exactly one new arbitrary constant, resulting in n total constants in the general solution.",
+              "options": [
+                {
+                  "text": "Each of the n integrations needed to solve an order-n equation introduces one new constant",
+                  "is_correct": true
+                },
+                {
+                  "text": "This relationship between order and constants is actually purely coincidental",
+                  "is_correct": false
+                },
+                {
+                  "text": "The number of constants actually has no genuine connection to an equation's order",
+                  "is_correct": false
+                },
+                {
+                  "text": "Higher-order equations actually always have FEWER arbitrary constants, not more",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A general solution to a differential equation represents:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific number of distinct curves (one, or infinitely many) this type of solution actually describes.",
+              "explanation_text": "A general solution represents an entire infinite family of curves, all satisfying the same differential equation, differing by the value of the arbitrary constant(s).",
+              "options": [
+                {
+                  "text": "An entire infinite family of curves satisfying the equation",
+                  "is_correct": true
+                },
+                {
+                  "text": "Exactly one single, specific curve",
+                  "is_correct": false
+                },
+                {
+                  "text": "A term with no defined mathematical meaning",
+                  "is_correct": false
+                },
+                {
+                  "text": "A single specific numerical value, not a curve at all",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A particular solution to a differential equation is obtained by:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific additional information (beyond the general solution alone) needed to find this type of solution.",
+              "explanation_text": "A particular solution is obtained by using initial conditions to solve for the specific values of the arbitrary constants in the general solution.",
+              "options": [
+                {
+                  "text": "Using initial conditions to solve for the specific values of the arbitrary constants",
+                  "is_correct": true
+                },
+                {
+                  "text": "Simply guessing a random numerical value with no further calculation",
+                  "is_correct": false
+                },
+                {
+                  "text": "A process with no defined mathematical method",
+                  "is_correct": false
+                },
+                {
+                  "text": "Multiplying the general solution by an arbitrary, unrelated factor",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does a first-order differential equation require exactly one initial condition, while a second-order equation requires two?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the number of arbitrary constants (matching the order) directly determines the number of conditions needed to pin them all down.",
+              "explanation_text": "The number of initial conditions needed always exactly matches the number of arbitrary constants in the general solution, which in turn exactly matches the equation's order - each condition is needed to solve for exactly one constant.",
+              "options": [
+                {
+                  "text": "The number of conditions needed matches the number of arbitrary constants, which matches the order",
+                  "is_correct": true
+                },
+                {
+                  "text": "This relationship between order and required conditions is purely arbitrary convention",
+                  "is_correct": false
+                },
+                {
+                  "text": "Second-order equations actually require the exact same number of conditions as first-order ones",
+                  "is_correct": false
+                },
+                {
+                  "text": "This requirement has no established mathematical basis or explanation",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "Many real-world phenomena, like population growth or radioactive decay, are modeled using differential equations. Why is a rate-of-change relationship the natural way to describe these systems?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the physical or biological process governing these systems often directly determines the RATE at which the quantity changes, rather than its absolute value.",
+              "explanation_text": "The underlying physical or biological process often directly determines the RATE at which a quantity changes (for example, decay rate proportional to the amount currently present) rather than dictating the quantity's absolute value directly - making a rate-based differential equation the natural mathematical language for expressing this kind of relationship.",
+              "options": [
+                {
+                  "text": "The underlying process often directly determines the rate of change, rather than the absolute value",
+                  "is_correct": true
+                },
+                {
+                  "text": "Differential equations actually have no genuine connection to modeling real-world phenomena",
+                  "is_correct": false
+                },
+                {
+                  "text": "This modeling approach is purely a mathematical convenience with no physical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "Algebraic equations are actually always the more natural choice for these systems",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The differential equation dy/dx = 2x has the general solution:",
+              "difficulty": "medium",
+              "hint_text": "Integrate both sides with respect to x.",
+              "explanation_text": "Integrating dy/dx = 2x with respect to x gives y = x² + C.",
+              "options": [
+                {
+                  "text": "y = x² + C",
+                  "is_correct": true
+                },
+                {
+                  "text": "y = 2x + C",
+                  "is_correct": false
+                },
+                {
+                  "text": "y = x² (with no arbitrary constant)",
+                  "is_correct": false
+                },
+                {
+                  "text": "This equation actually has no solution at all",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Given the general solution y = x² + C, and the initial condition that y = 5 when x = 0, find the particular solution.",
+              "difficulty": "medium",
+              "hint_text": "Substitute the given x and y values into the general solution and solve for C.",
+              "explanation_text": "Substituting x=0, y=5 gives 5 = 0 + C, so C = 5, and the particular solution is y = x² + 5.",
+              "options": [
+                {
+                  "text": "y = x² + 5",
+                  "is_correct": true
+                },
+                {
+                  "text": "y = x² + 0",
+                  "is_correct": false
+                },
+                {
+                  "text": "y = 5x²",
+                  "is_correct": false
+                },
+                {
+                  "text": "This initial condition provides insufficient information to solve",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "An ordinary differential equation (ODE), as opposed to a partial differential equation (PDE), involves:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific number of independent variables an ODE's function depends on.",
+              "explanation_text": "An ordinary differential equation involves a function of a single independent variable, with ordinary (not partial) derivatives.",
+              "options": [
+                {
+                  "text": "A function of a single independent variable",
+                  "is_correct": true
+                },
+                {
+                  "text": "A function of multiple independent variables",
+                  "is_correct": false
+                },
+                {
+                  "text": "This term has no defined distinguishing characteristic",
+                  "is_correct": false
+                },
+                {
+                  "text": "Only functions with no derivatives present at all",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is it standard practice to find the general solution of a differential equation FIRST, before ever considering any given initial conditions?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the general solution captures the equation's underlying structure, independent of any specific starting point.",
+              "explanation_text": "The general solution captures the differential equation's underlying mathematical structure completely, independent of any specific starting conditions - finding it first, then applying initial conditions afterward, is a more organized, systematic approach than trying to incorporate specific conditions from the very start.",
+              "options": [
+                {
+                  "text": "The general solution captures the equation's structure completely, independent of specific starting conditions",
+                  "is_correct": true
+                },
+                {
+                  "text": "This ordering is actually purely arbitrary, with no genuine mathematical benefit",
+                  "is_correct": false
+                },
+                {
+                  "text": "Initial conditions actually must always be applied before finding any general solution",
+                  "is_correct": false
+                },
+                {
+                  "text": "This practice has no established mathematical or practical justification",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A differential equation modeling exponential growth or decay typically takes the form:",
+              "difficulty": "medium",
+              "hint_text": "Think about the specific relationship (proportionality) between a quantity's rate of change and its current value.",
+              "explanation_text": "Exponential growth/decay is typically modeled as dy/dx = ky, where the rate of change is directly proportional to the current value of the quantity itself.",
+              "options": [
+                {
+                  "text": "dy/dx = ky (rate of change proportional to current value)",
+                  "is_correct": true
+                },
+                {
+                  "text": "dy/dx = k (a constant rate of change, unrelated to current value)",
+                  "is_correct": false
+                },
+                {
+                  "text": "This type of growth has no established differential equation model",
+                  "is_correct": false
+                },
+                {
+                  "text": "y = kx (a simple algebraic equation, with no derivative involved)",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why does the equation dy/dx = ky specifically capture the essential feature of exponential growth or decay?",
+              "difficulty": "hard",
+              "hint_text": "Think about how this equation directly states that the rate of change scales with the amount currently present - larger amounts change faster.",
+              "explanation_text": "This equation directly states that the rate of change scales proportionally with the amount currently present - larger quantities grow (or decay) faster in absolute terms, exactly the defining characteristic of exponential behavior.",
+              "options": [
+                {
+                  "text": "It states the rate of change scales proportionally with the current amount, the defining feature of exponential behavior",
+                  "is_correct": true
+                },
+                {
+                  "text": "This equation actually models linear, not exponential, growth or decay",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship has no genuine connection to exponential behavior at all",
+                  "is_correct": false
+                },
+                {
+                  "text": "This equation actually describes a constant, unchanging quantity",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "The differential equation d²y/dx² + 4 = 0 has what order and degree?",
+              "difficulty": "medium",
+              "hint_text": "Identify the highest derivative present, and the power to which it's raised.",
+              "explanation_text": "The highest derivative present is the second derivative (order 2), and it's raised to the first power (degree 1).",
+              "options": [
+                {
+                  "text": "Order 2, degree 1",
+                  "is_correct": true
+                },
+                {
+                  "text": "Order 1, degree 2",
+                  "is_correct": false
+                },
+                {
+                  "text": "Order 2, degree 2",
+                  "is_correct": false
+                },
+                {
+                  "text": "This equation has no defined order or degree",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "A separable differential equation is one that can be rewritten so that:",
+              "difficulty": "hard",
+              "hint_text": "Think about how the variables (x-terms and y-terms) can be algebraically isolated on opposite sides of the equation.",
+              "explanation_text": "A separable differential equation can be rewritten so that all terms involving one variable (like y and dy) are on one side, and all terms involving the other variable (like x and dx) are on the other side, allowing each side to be integrated independently.",
+              "options": [
+                {
+                  "text": "All terms involving one variable are isolated on one side, the other variable on the other side",
+                  "is_correct": true
+                },
+                {
+                  "text": "This type of equation actually cannot be solved using any integration technique",
+                  "is_correct": false
+                },
+                {
+                  "text": "This term has no defined mathematical meaning or method",
+                  "is_correct": false
+                },
+                {
+                  "text": "The equation contains absolutely no variables of any kind",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "question_text": "Why is being able to identify a differential equation as 'separable' practically useful for actually solving it?",
+              "difficulty": "hard",
+              "hint_text": "Think about how separating the variables transforms the problem into two independent, more straightforward single-variable integration problems.",
+              "explanation_text": "Once separated, the equation transforms into two independent, more straightforward single-variable integration problems - one for each variable - rather than requiring more complex techniques designed for equations where the variables can't be so cleanly isolated.",
+              "options": [
+                {
+                  "text": "It transforms the problem into two independent, simpler single-variable integration problems",
+                  "is_correct": true
+                },
+                {
+                  "text": "This classification actually provides no genuine practical benefit for solving the equation",
+                  "is_correct": false
+                },
+                {
+                  "text": "Separable equations are actually always impossible to solve using any known technique",
+                  "is_correct": false
+                },
+                {
+                  "text": "This property has no established mathematical or practical significance",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A student claims 'since a general solution has an arbitrary constant, it must be a less complete or less useful solution than a particular solution.' What's wrong with this claim?",
+              "difficulty": "medium",
+              "hint_text": "Think about how the general solution actually captures MORE information (the entire family of possibilities) than any single particular solution does.",
+              "explanation_text": "This claim is incorrect - the general solution is actually MORE complete in an important sense, capturing the entire family of all possible solutions satisfying the differential equation; a particular solution is simply one specific member of that broader, more general family, chosen using additional given information.",
+              "options": [
+                {
+                  "text": "The general solution captures the entire family of possibilities - it's more complete, not less",
+                  "is_correct": true
+                },
+                {
+                  "text": "This claim is completely accurate, and general solutions are indeed less useful",
+                  "is_correct": false
+                },
+                {
+                  "text": "General and particular solutions are actually always exactly identical to each other",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship between general and particular solutions has no established mathematical basis",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky"
+            },
+            {
+              "question_text": "A linear differential equation is characterized by the fact that:",
+              "difficulty": "hard",
+              "hint_text": "Think about the specific restriction on how the dependent variable and its derivatives can appear within the equation.",
+              "explanation_text": "A linear differential equation has the dependent variable and all its derivatives appearing only to the first power, with no products between them (like y times dy/dx) and no other nonlinear functions applied to them.",
+              "options": [
+                {
+                  "text": "The dependent variable and its derivatives appear only to the first power, with no products between them",
+                  "is_correct": true
+                },
+                {
+                  "text": "The equation must contain absolutely no derivatives of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "This term has no defined mathematical meaning for differential equations",
+                  "is_correct": false
+                },
+                {
+                  "text": "The equation must always have a degree greater than one",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "fun_fact"
+            },
+            {
+              "question_text": "A general solution to a differential equation includes an arbitrary constant, representing infinitely many possible specific solutions. Explain why knowing just one single additional piece of information - an initial condition - lets you pick out one specific solution from all these possibilities.",
+              "difficulty": "hard",
+              "hint_text": "Focus on how one initial condition provides exactly one equation with exactly one unknown (the constant), uniquely determining its value.",
+              "explanation_text": "Since the general solution's family of curves differs from each other only by the specific value of that one arbitrary constant, providing one specific data point (an x-value and its corresponding y-value) gives exactly one equation with exactly one unknown (the constant) - solving this single equation for the single unknown constant uniquely determines its value, and therefore uniquely determines which one specific curve, out of the entire family, is the actual particular solution being sought.",
+              "options": [
+                {
+                  "text": "One data point gives one equation with one unknown (the constant), uniquely solving for it and selecting one curve",
+                  "is_correct": true
+                },
+                {
+                  "text": "This process actually never succeeds in narrowing down to a single specific solution",
+                  "is_correct": false
+                },
+                {
+                  "text": "This relationship between initial conditions and solutions has no genuine mathematical basis",
+                  "is_correct": false
+                },
+                {
+                  "text": "An initial condition actually provides no meaningful new information beyond the general solution alone",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
