@@ -214,28 +214,29 @@
               ]
             },
             {
-              "question_text": "Why did NASA describe the Cheyava Falls finding as a 'potential' biosignature rather than confirmed evidence of past life?",
+              "question_text": "Why might scientists specifically look for chirality (a consistent 'handedness' in a molecule's structure) as one possible clue distinguishing biological from non-biological chemical processes?",
               "difficulty": "hard",
-              "hint_text": "Think about what alternative, non-biological explanation might also account for the same chemical pattern.",
-              "explanation_text": "The observed chemical patterns could conceivably also be produced by non-biological (abiotic) processes, and definitively ruling out every plausible non-biological explanation requires more detailed analysis than currently possible with a rover's onboard instruments alone.",
+              "hint_text": "Think about how ordinary, non-biological chemical processes tend to produce a roughly even mix of both 'handed' versions of a molecule, while known biological processes on Earth strongly favor just one.",
+              "explanation_text": "Ordinary, non-biological chemical processes tend to produce a roughly even mix of both possible 'handed' versions of a chiral molecule, while known biological processes on Earth strongly and consistently favor just one specific handedness - so finding a strong, consistent handedness preference in a sample can serve as one additional, though not conclusive, clue potentially pointing toward biological origin.",
               "options": [
                 {
-                  "text": "The pattern could conceivably also be explained by non-biological processes",
+                  "text": "Non-biological processes tend to produce an even mix of handedness, while known biology strongly favors just one",
                   "is_correct": true
                 },
                 {
-                  "text": "NASA does not believe the finding has any scientific value",
+                  "text": "Chirality actually has no genuine connection to distinguishing biological from non-biological chemistry",
                   "is_correct": false
                 },
                 {
-                  "text": "The sample was later found to contain no organic material at all",
+                  "text": "This consideration has no established scientific basis in astrobiology research",
                   "is_correct": false
                 },
                 {
-                  "text": "This language has no particular scientific meaning or purpose",
+                  "text": "Biological processes actually produce an even mix of handedness, unlike non-biological ones",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "The Cheyava Falls sample was found in which specific location on Mars?",

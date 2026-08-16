@@ -190,28 +190,29 @@
               ]
             },
             {
-              "question_text": "Molecular clouds, despite their extremely low density compared to Earth's atmosphere, still allow molecules to form because:",
-              "difficulty": "hard",
-              "hint_text": "Think about the relationship between low density and the enormous scale of these clouds.",
-              "explanation_text": "Although the average density is very low, molecular clouds span such enormous volumes that the total number of atoms present is still large enough for occasional productive collisions to occur over the immense timescales available.",
+              "question_text": "Why might astronomers be especially interested in detecting complex organic molecules specifically within a protoplanetary disk, rather than in a more general, diffuse interstellar cloud?",
+              "difficulty": "medium",
+              "hint_text": "Think about how a protoplanetary disk is the specific structure a forming planetary system directly emerges from, making its chemical content especially relevant to a new planet's starting composition.",
+              "explanation_text": "A protoplanetary disk is the specific structure from which an entire planetary system directly forms, so molecules detected there are the most directly relevant candidates for what a newly forming planet's initial chemistry might actually inherit - a more specific, higher-stakes question than simply cataloging molecules in a general interstellar cloud.",
               "options": [
                 {
-                  "text": "Their enormous total volume still allows for occasional productive collisions over long timescales",
+                  "text": "A protoplanetary disk's molecules are the most direct candidates for what a forming planet actually inherits",
                   "is_correct": true
                 },
                 {
-                  "text": "Density calculations for interstellar clouds have always been fundamentally incorrect",
+                  "text": "Protoplanetary disks and general interstellar clouds are actually chemically identical in every way",
                   "is_correct": false
                 },
                 {
-                  "text": "Molecules in space do not actually require any atomic collisions to form",
+                  "text": "This distinction has no genuine scientific relevance to astrochemistry research",
                   "is_correct": false
                 },
                 {
-                  "text": "These clouds are actually far denser than Earth's own atmosphere",
+                  "text": "Molecules can actually never be detected within a protoplanetary disk specifically",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Among the molecules detected in interstellar space are ethyl formate and glycolaldehyde (a simple sugar). Their detection is significant because it demonstrates:",

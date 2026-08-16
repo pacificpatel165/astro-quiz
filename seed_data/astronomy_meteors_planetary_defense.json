@@ -191,28 +191,29 @@
               ]
             },
             {
-              "question_text": "The 2013 Chelyabinsk event caused injuries to over 1,000 people primarily through:",
+              "question_text": "Why might astronomers specifically track 'near-Earth objects' (NEOs) as a distinct category, rather than simply cataloging every asteroid and comet in the solar system equally?",
               "difficulty": "medium",
-              "hint_text": "Think about the indirect effect of the meteor's atmospheric explosion, rather than a direct impact.",
-              "explanation_text": "The meteor's atmospheric explosion produced a powerful shockwave that shattered windows, and it was this flying glass and debris - not any direct impact from the object itself - that caused most of the injuries.",
+              "hint_text": "Think about which objects' orbits actually bring them close enough to Earth to represent a genuine, ongoing monitoring priority.",
+              "explanation_text": "Near-Earth objects are specifically those whose orbits bring them close enough to Earth's orbit to pose a potential future impact risk - prioritizing tracking of this specific subset, rather than treating every solar system object equally, focuses limited observational resources on the objects that actually matter for planetary defense.",
               "options": [
                 {
-                  "text": "A shockwave that shattered windows, causing injuries from flying glass",
+                  "text": "NEOs are the specific subset whose orbits bring them close enough to pose a potential impact risk",
                   "is_correct": true
                 },
                 {
-                  "text": "The meteor directly striking each individual person",
+                  "text": "This distinction actually has no genuine scientific or practical basis",
                   "is_correct": false
                 },
                 {
-                  "text": "A large crater forming directly beneath a populated city",
+                  "text": "All asteroids and comets in the solar system are already tracked with completely equal priority",
                   "is_correct": false
                 },
                 {
-                  "text": "No injuries actually occurred during this event",
+                  "text": "Near-Earth objects are actually a term unrelated to any object's orbital path",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "The Chelyabinsk meteor demonstrated that:",

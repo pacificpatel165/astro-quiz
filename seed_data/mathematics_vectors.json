@@ -505,29 +505,29 @@
               ]
             },
             {
-              "question_text": "A student claims 'since both the dot product and cross product involve multiplying two vectors, they must ultimately answer the exact same geometric question, just expressed differently.' What's wrong with this claim?",
-              "difficulty": "medium",
-              "hint_text": "Think about whether these two operations actually measure fundamentally different geometric properties (overlap versus perpendicular spanning).",
-              "explanation_text": "This claim is incorrect - the dot product measures directional overlap/alignment (a fundamentally different question), while the cross product measures the perpendicular direction and area the two vectors span together - genuinely different geometric questions, not the same question expressed differently.",
+              "question_text": "A GPS navigation system uses vector dot products to determine how much of a car's velocity is actually directed toward its destination, versus off to the side. Why is the dot product specifically suited to this calculation?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the dot product between the velocity vector and the direction-to-destination vector directly measures the useful, 'toward destination' component of motion.",
+              "explanation_text": "The dot product between the car's velocity vector and a unit vector pointing toward the destination directly measures the component of velocity actually directed toward that destination - exactly the kind of 'how much overlap in this specific direction' question the dot product is designed to answer.",
               "options": [
                 {
-                  "text": "These operations measure fundamentally different things: overlap (dot product) versus perpendicular spanning (cross product)",
+                  "text": "The dot product directly measures the velocity component actually directed toward the destination",
                   "is_correct": true
                 },
                 {
-                  "text": "This claim is completely accurate, and both operations do answer the identical question",
+                  "text": "GPS systems actually never make use of vector dot products in their calculations",
                   "is_correct": false
                 },
                 {
-                  "text": "The dot product and cross product are actually mathematically identical operations, just with different names",
+                  "text": "This application would actually require the cross product instead, not the dot product",
                   "is_correct": false
                 },
                 {
-                  "text": "Neither of these two operations actually answers any genuine geometric question at all",
+                  "text": "This calculation has no established mathematical or navigational basis",
                   "is_correct": false
                 }
               ],
-              "question_type": "tricky"
+              "question_type": "application"
             },
             {
               "question_text": "The magnitude (length) of a vector v = (x, y, z) is calculated using the formula:",

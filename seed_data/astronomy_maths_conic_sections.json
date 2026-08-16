@@ -430,13 +430,38 @@
               ]
             },
             {
-              "question_text": "Two objects are the same distance from the Sun right now. Object A has orbital eccentricity 0.9; Object B has eccentricity 1.5. Which one will eventually return?",
+              "question_text": "Why might a mission planner deliberately design a spacecraft's trajectory to be very slightly hyperbolic (eccentricity just barely above 1), rather than parabolic (exactly 1), when the goal is simply to escape a planet's gravity?",
               "difficulty": "hard",
-              "hint_text": "The single number that matters is whether e is above or below 1 - not how large the distance is right now.",
-              "explanation_text": "Object A (e=0.9) is on a closed ellipse, however elongated, and must eventually swing back. Object B (e=1.5) is on an open hyperbola and has more than enough energy to escape permanently - it will never return, regardless of how close it currently is.",
+              "hint_text": "Think about how a parabolic trajectory represents the exact minimum energy needed to escape, with zero margin for error, while a slightly hyperbolic path provides a small safety buffer.",
+              "explanation_text": "A parabolic trajectory (e exactly 1) represents the precise minimum energy needed to escape, with the spacecraft's speed approaching (but never quite reaching) zero infinitely far away - a razor-thin margin vulnerable to any small measurement or execution error. A slightly hyperbolic trajectory instead provides genuine excess energy, guaranteeing escape with a small safety buffer even if real-world conditions aren't perfectly ideal.",
               "options": [
                 {
-                  "text": "Only Object A (e=0.9) will return",
+                  "text": "A parabolic path has zero energy margin; a slightly hyperbolic one provides a small safety buffer against real-world imperfections",
+                  "is_correct": true
+                },
+                {
+                  "text": "This distinction actually has no genuine practical relevance to real spacecraft mission planning",
+                  "is_correct": false
+                },
+                {
+                  "text": "Parabolic and hyperbolic trajectories actually require identical amounts of energy to achieve",
+                  "is_correct": false
+                },
+                {
+                  "text": "This consideration has no established basis in orbital mechanics or engineering",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "application"
+            },
+            {
+              "question_text": "Two objects are the same distance from the Sun right now. Object A is on an elliptical orbit with eccentricity 0.9. Object B is on a hyperbolic trajectory with eccentricity 1.5. Which one will ever come back, and which one is gone forever?",
+              "difficulty": "hard",
+              "hint_text": "The single number that matters is whether e is above or below 1 - not how large the distance is right now.",
+              "explanation_text": "Object A (elliptical, e=0.9) will return. Object B (hyperbolic, e=1.5) is gone forever. Any eccentricity between 0 and 1 describes a closed, bound ellipse - no matter how stretched, the object must eventually swing back. Any eccentricity greater than 1 describes an open hyperbola - the object has more than enough energy to escape permanently and will never retrace its path.",
+              "options": [
+                {
+                  "text": "Object A (e=0.9) will return; Object B (e=1.5) is gone forever",
                   "is_correct": true
                 },
                 {
@@ -452,6 +477,7 @@
                   "is_correct": false
                 }
               ],
+              "question_type": "tricky",
               "is_challenge": true
             }
           ],

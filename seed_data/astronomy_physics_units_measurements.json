@@ -286,28 +286,29 @@
               ]
             },
             {
-              "question_text": "Why does a small error in a stellar parallax angle measurement cause a disproportionately large error in the calculated distance?",
+              "question_text": "Why can't stellar parallax be used at all to measure the distance to extremely distant galaxies, rather than just becoming less accurate for them?",
               "difficulty": "hard",
-              "hint_text": "Think about the specific mathematical relationship between distance and parallax angle.",
-              "explanation_text": "Since distance is inversely proportional to parallax angle (d = 1/p), a small absolute error in a very small angle represents a large relative (percentage) error - and that percentage error carries directly through to the calculated distance.",
+              "hint_text": "Think about what happens to the parallax angle itself as distance grows extremely large - does it just get harder to measure, or does it eventually become genuinely undetectable?",
+              "explanation_text": "As distance grows extremely large, the true parallax angle shrinks toward an amount far too tiny for any current instrument to detect at all - beyond a certain distance, the method doesn't just lose accuracy, it stops working entirely, since there's no longer a measurable angle to work with in the first place.",
               "options": [
                 {
-                  "text": "Because distance is inversely proportional to the parallax angle",
+                  "text": "Beyond a certain distance, the true parallax angle becomes too tiny for any instrument to detect at all",
                   "is_correct": true
                 },
                 {
-                  "text": "Because parallax angles have no mathematical relationship to distance",
+                  "text": "Parallax actually works equally well at any distance, with no genuine limitation",
                   "is_correct": false
                 },
                 {
-                  "text": "Because distance is directly proportional to the parallax angle",
+                  "text": "This limitation has no established mathematical or observational basis",
                   "is_correct": false
                 },
                 {
-                  "text": "Measurement errors in astronomy always cancel out automatically",
+                  "text": "Galaxies actually don't exhibit any parallax effect at all, regardless of distance",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "In measurement theory, what is the key difference between 'precision' and 'accuracy'?",

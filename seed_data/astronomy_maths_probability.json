@@ -239,28 +239,29 @@
               ]
             },
             {
-              "question_text": "Why can the Drake Equation produce dramatically different final answers depending on who calculates it?",
+              "question_text": "Why might a scientist deliberately calculate the Drake Equation using both a deliberately optimistic set of assumptions AND a deliberately pessimistic set, rather than trying to find one single 'best guess' value for each factor?",
               "difficulty": "hard",
-              "hint_text": "Think about what happens when several uncertain guesses are all multiplied together.",
-              "explanation_text": "Because several of the equation's factors are still genuinely unknown, differing assumptions for those uncertain terms compound multiplicatively across all seven factors, easily producing final answers that differ by many orders of magnitude, even with entirely correct arithmetic.",
+              "hint_text": "Think about how presenting a genuine range, rather than one potentially misleading precise number, more honestly communicates the true state of current scientific knowledge.",
+              "explanation_text": "Presenting a genuine range between optimistic and pessimistic scenarios more honestly communicates the true state of current scientific uncertainty than a single 'best guess' number would - a lone precise-looking value could misleadingly suggest more confidence in the uncertain factors than actually exists.",
               "options": [
                 {
-                  "text": "Uncertain factors compound multiplicatively, producing widely different results",
+                  "text": "A genuine range more honestly communicates real scientific uncertainty than one falsely precise-looking number",
                   "is_correct": true
                 },
                 {
-                  "text": "The equation's mathematical formula itself changes depending on the user",
+                  "text": "This approach is actually never used by scientists working with the Drake Equation",
                   "is_correct": false
                 },
                 {
-                  "text": "Only one version of the Drake Equation is considered mathematically valid",
+                  "text": "Optimistic and pessimistic calculations would actually always produce identical results",
                   "is_correct": false
                 },
                 {
-                  "text": "This variation never actually occurs in practice",
+                  "text": "This practice has no genuine connection to how scientific uncertainty is typically communicated",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "The real value of the Drake Equation, given that it cannot currently produce one precise, agreed-upon answer, is best described as:",

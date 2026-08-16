@@ -238,28 +238,29 @@
               ]
             },
             {
-              "question_text": "Why can't freezing point depression from dissolved salts alone fully explain a liquid ocean on a moon as far from the Sun as Europa?",
+              "question_text": "Why might scientists specifically look for evidence of hydrothermal activity on Europa's rocky seafloor, rather than being satisfied with simply confirming liquid water exists there?",
               "difficulty": "hard",
-              "hint_text": "Think about the magnitude of temperature change realistic salt concentrations can actually produce.",
-              "explanation_text": "The magnitude of freezing point depression achievable from realistic salt concentrations is limited - it can lower the freezing point by a meaningful but bounded amount, not nearly enough on its own to overcome Europa's extreme distance-driven cold, which is why an additional heat source (tidal heating) is also required.",
+              "hint_text": "Think about what additional chemical and energy conditions hydrothermal vents could provide, beyond liquid water alone, that are relevant to potential habitability.",
+              "explanation_text": "Hydrothermal activity would provide additional chemical energy sources and mineral-rich conditions beyond simply liquid water alone - on Earth, hydrothermal vent environments support entire ecosystems independent of sunlight, making their potential presence on Europa a significant additional astrobiological consideration beyond just confirming an ocean exists.",
               "options": [
                 {
-                  "text": "Realistic salt concentrations only produce a limited freezing point change, not enough alone",
+                  "text": "Hydrothermal activity would add chemical energy sources and mineral-rich conditions relevant to potential habitability, beyond water alone",
                   "is_correct": true
                 },
                 {
-                  "text": "Dissolved salts actually raise freezing points rather than lowering them",
+                  "text": "Hydrothermal activity actually has no genuine connection to astrobiology or habitability considerations",
                   "is_correct": false
                 },
                 {
-                  "text": "Europa's ocean has actually been proven to contain no salt at all",
+                  "text": "Confirming liquid water alone is actually already considered fully sufficient evidence for life",
                   "is_correct": false
                 },
                 {
-                  "text": "Freezing point depression does not apply to water in space",
+                  "text": "This consideration has no established scientific basis in astrobiology research",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Which best describes the combined explanation scientists currently favor for why Europa's ocean remains liquid?",

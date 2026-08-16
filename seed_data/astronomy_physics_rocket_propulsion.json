@@ -310,28 +310,29 @@
               ]
             },
             {
-              "question_text": "A rocket in deep space, far from any planet, fires its engine. There is no air and nothing nearby to push against. Will the rocket accelerate?",
-              "difficulty": "medium",
-              "hint_text": "Think about what the rocket is actually pushing against, according to Newton's Third Law.",
-              "explanation_text": "Yes - the rocket pushes against its own expelled exhaust gas, not against any external medium. This action-reaction pair requires nothing external at all, which is exactly why rockets work in the vacuum of space.",
+              "question_text": "Why might a rocket engineer specifically choose liquid hydrogen and liquid oxygen as propellants for an upper stage, despite the significant engineering challenge of keeping them at extremely cold cryogenic temperatures?",
+              "difficulty": "hard",
+              "hint_text": "Think about how this specific propellant combination produces one of the highest achievable exhaust velocities of any chemical rocket fuel, directly translating into greater thrust efficiency per unit of propellant mass.",
+              "explanation_text": "Liquid hydrogen and liquid oxygen produce one of the highest achievable exhaust velocities of any chemical rocket propellant combination - since momentum transfer (and therefore thrust efficiency) scales directly with exhaust velocity, engineers accept the substantial engineering difficulty of cryogenic storage in exchange for genuinely superior propulsive performance per unit of fuel mass.",
               "options": [
                 {
-                  "text": "Yes - it pushes against its own expelled exhaust gas",
+                  "text": "This combination produces one of the highest achievable exhaust velocities, directly improving thrust efficiency per unit of fuel mass",
                   "is_correct": true
                 },
                 {
-                  "text": "No - there is nothing external to push against, so it cannot move",
+                  "text": "This propellant choice actually has no genuine connection to exhaust velocity or thrust efficiency",
                   "is_correct": false
                 },
                 {
-                  "text": "Only if there happens to be a nearby planet's gravity to assist it",
+                  "text": "Liquid hydrogen and oxygen are actually the easiest propellants to store, requiring no special engineering",
                   "is_correct": false
                 },
                 {
-                  "text": "Only if the rocket is still within Earth's atmosphere",
+                  "text": "This choice has no established basis in real rocket engineering practice",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Which factor most directly determines how efficiently a rocket engine converts a given mass of propellant into thrust?",

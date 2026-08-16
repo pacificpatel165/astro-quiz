@@ -415,25 +415,25 @@
               "is_challenge": false
             },
             {
-              "question_text": "A hot, low-density gas cloud (like a glowing nebula), viewed against a dark background with no bright source behind it, produces what kind of spectrum?",
-              "difficulty": "medium",
-              "hint_text": "Here, excited atoms in the gas emit light directly at their characteristic wavelengths, rather than absorbing light passing through them.",
-              "explanation_text": "A hot, low-density gas produces an emission line spectrum — bright lines at specific wavelengths, against an otherwise dark background. This is the reverse situation of absorption lines: instead of cooler gas absorbing specific wavelengths from light passing through it, excited atoms here directly emit light at those same characteristic wavelengths.",
+              "question_text": "Two stars have exactly the same luminosity, but Star A is much hotter than Star B. Without calculating anything, which star must be physically larger?",
+              "difficulty": "hard",
+              "hint_text": "Recall that in L = 4πR²σT⁴, temperature is raised to the fourth power, dominating luminosity far more than radius does.",
+              "explanation_text": "Star B - the cooler one - must be larger. Since temperature is raised to the fourth power in L = 4πR²σT⁴, it dominates luminosity far more than radius does. If Star B is cooler but matches Star A's luminosity, it must compensate with a much larger surface area (radius) - exactly why cool but enormous red giants can be far more luminous than small, hot white dwarfs.",
               "options": [
                 {
-                  "text": "An emission line spectrum",
+                  "text": "Star B, the cooler star, must be physically larger",
                   "is_correct": true
                 },
                 {
-                  "text": "An absorption line spectrum",
+                  "text": "Star A, the hotter star, must be physically larger",
                   "is_correct": false
                 },
                 {
-                  "text": "A continuous spectrum",
+                  "text": "Both stars must be exactly the same physical size",
                   "is_correct": false
                 },
                 {
-                  "text": "No spectrum at all",
+                  "text": "Size cannot be determined from luminosity and temperature alone",
                   "is_correct": false
                 }
               ],
@@ -441,7 +441,7 @@
               "image_url": null,
               "image_caption": null,
               "image_credit": null,
-              "is_challenge": false
+              "is_challenge": true
             }
           ],
           "motivation_text": "In Physics, you learn about blackbody radiation, Wien's Law, and the Stefan-Boltzmann Law as formulas to solve numerically. But astronomers use these exact same relationships as their primary tools for understanding stars - reading a star's temperature, size, and life stage from nothing but its color and brightness, without ever visiting it.",

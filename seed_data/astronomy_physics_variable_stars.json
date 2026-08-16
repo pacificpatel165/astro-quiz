@@ -406,28 +406,29 @@
               ]
             },
             {
-              "question_text": "Two Cepheid variable stars are observed. Star A pulses with a much longer period than Star B. Without knowing anything else, which star has the greater true (intrinsic) luminosity?",
-              "difficulty": "medium",
-              "hint_text": "Apply the period-luminosity relationship directly.",
-              "explanation_text": "Star A, with the longer pulsation period, has the greater true luminosity - this is exactly what the period-luminosity relationship for Cepheid variables states.",
+              "question_text": "A newly discovered pulsar is found to have a much longer rotation period (seconds between pulses) than most known pulsars, which typically spin many times per second. What does this most likely suggest about the pulsar's age?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a pulsar's rotation gradually slows down over time as it loses energy, meaning an older pulsar would generally spin more slowly than a young one.",
+              "explanation_text": "Pulsars gradually lose rotational energy over time (through the very radiation that makes them detectable), causing their spin rate to slow down as they age - a pulsar with an unusually long rotation period compared to typical fast-spinning pulsars most likely suggests it is considerably older, having had more time to slow down from its original, much faster birth spin rate.",
               "options": [
                 {
-                  "text": "Star A (longer period)",
+                  "text": "It most likely suggests the pulsar is considerably older, having slowed down over time",
                   "is_correct": true
                 },
                 {
-                  "text": "Star B (shorter period)",
+                  "text": "A pulsar's rotation rate actually has no genuine connection to its age",
                   "is_correct": false
                 },
                 {
-                  "text": "They must have exactly the same luminosity",
+                  "text": "This would actually suggest the pulsar is unusually young, not old",
                   "is_correct": false
                 },
                 {
-                  "text": "Pulsation period cannot indicate luminosity at all",
+                  "text": "This scenario has no established astrophysical explanation",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Two Cepheid variable stars are observed: Star A has a much longer pulsation period than Star B. Explain, using only the period-luminosity relationship, which star must have the greater true luminosity, and why this relationship is scientifically useful.",

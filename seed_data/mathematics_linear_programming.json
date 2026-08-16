@@ -162,29 +162,29 @@
               ]
             },
             {
-              "question_text": "The objective function in a linear programming problem is always linear. Why does this restriction to linearity matter so much for the corner point guarantee to hold?",
+              "question_text": "Why might a farmer use linear programming to decide how many acres of two different crops to plant, given limited land, water, and labor?",
               "difficulty": "hard",
-              "hint_text": "Think about how linearity ensures no interior local peaks or valleys are possible, forcing extreme values to the boundary/corners.",
-              "explanation_text": "A linear function has a constant rate of change in any direction, with no interior local peaks or valleys possible - this guarantees extreme values must occur at the region's boundary and corners; a nonlinear function could have its own interior maximum/minimum, breaking this guarantee.",
+              "hint_text": "Think about how maximizing total profit (objective) subject to land, water, and labor limits (constraints) naturally fits the linear programming framework.",
+              "explanation_text": "Maximizing total profit (a natural linear objective, summing profit-per-acre for each crop) subject to fixed land, water, and labor availability (natural linear constraints, since each crop consumes these resources proportionally per acre) fits the linear programming framework well, letting the farmer systematically find the most profitable planting mix.",
               "options": [
                 {
-                  "text": "Linearity ensures no interior peaks/valleys exist, guaranteeing extreme values occur at corners",
+                  "text": "Maximizing profit subject to resource limits naturally fits the linear programming framework",
                   "is_correct": true
                 },
                 {
-                  "text": "This restriction actually has no genuine bearing on where the optimal solution occurs",
+                  "text": "This type of agricultural planning problem actually has no genuine connection to linear programming",
                   "is_correct": false
                 },
                 {
-                  "text": "Nonlinear objective functions would actually also always guarantee corner-point optimal solutions",
+                  "text": "This application has no established mathematical or agricultural basis",
                   "is_correct": false
                 },
                 {
-                  "text": "This relationship has no established mathematical or geometric explanation",
+                  "text": "Linear programming is actually never used for agricultural or crop-planning problems",
                   "is_correct": false
                 }
               ],
-              "question_type": "fun_fact"
+              "question_type": "application"
             },
             {
               "question_text": "A linear programming problem's feasible region can be unbounded. Why might such a problem still fail to have any optimal solution, despite the region being non-empty?",

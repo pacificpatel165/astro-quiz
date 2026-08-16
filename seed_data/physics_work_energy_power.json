@@ -99,15 +99,15 @@
               ]
             },
             {
-              "question_text": "If you hold a heavy suitcase perfectly still for an hour, the physics work done on the suitcase is:",
+              "question_text": "A satellite orbits Earth in a perfect circle at constant speed, with gravity constantly pulling it toward Earth's center. How much work does gravity do on the satellite during one complete orbit?",
               "difficulty": "medium",
-              "hint_text": "Think about whether the suitcase actually moves at all during this time.",
-              "explanation_text": "Since the suitcase has zero displacement (it never moves), the physics work done on it is exactly zero, regardless of how much force is applied or how tired your arm gets.",
+              "hint_text": "Think about the angle between the gravitational force (pointing toward the center) and the satellite's velocity (pointing along its circular path) at every instant.",
+              "explanation_text": "Gravity does zero work on the satellite over a complete orbit - at every instant, the gravitational force points directly toward Earth's center, exactly perpendicular (90°) to the satellite's velocity, which points along its circular path; since cos(90°)=0, the force never has any component along the direction of motion.",
               "options": [
                 {"text": "Zero", "is_correct": true},
                 {"text": "A large positive amount", "is_correct": false},
                 {"text": "A large negative amount", "is_correct": false},
-                {"text": "It cannot be determined without knowing the suitcase's mass", "is_correct": false}
+                {"text": "It cannot be determined without knowing the satellite's exact mass", "is_correct": false}
               ],
               "question_type": "tricky"
             },

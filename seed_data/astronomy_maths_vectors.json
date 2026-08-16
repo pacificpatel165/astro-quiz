@@ -382,28 +382,29 @@
               ]
             },
             {
-              "question_text": "During a gravity-assist flyby, a spacecraft's velocity vector's DIRECTION changes significantly, but its MAGNITUDE (relative to the planet) barely changes at all. What is the best explanation for why both of these can be true simultaneously?",
+              "question_text": "Two spacecraft approach the same planet for a gravity assist, but from opposite sides of its orbital path. Why might mission planners expect one flyby to boost the spacecraft's solar-frame speed while the other actually reduces it?",
               "difficulty": "hard",
-              "hint_text": "Think about what gravity is actually doing to the spacecraft's path during the encounter, in the planet's own frame.",
-              "explanation_text": "In the planet's own reference frame, gravity acts purely to bend the spacecraft's path (changing direction), while energy conservation in that frame keeps the spacecraft's speed relative to the planet essentially the same before and after the encounter - exactly like a ball rolling into a valley and back out, ending at nearly the same speed it started with, just moving a different way.",
+              "hint_text": "Think about how the planet's velocity vector adds to a spacecraft leaving in roughly the same direction the planet is moving, versus one leaving in roughly the opposite direction.",
+              "explanation_text": "When the spacecraft departs the encounter moving roughly in the same direction the planet itself is traveling around the Sun, the planet's velocity vector adds constructively, boosting solar-frame speed; when the spacecraft instead departs moving roughly opposite to the planet's own motion, that same vector addition works against it, reducing solar-frame speed instead - the geometry of the encounter, not the planet itself, determines which outcome occurs.",
               "options": [
                 {
-                  "text": "In the planet's frame, gravity bends the path (direction) while energy conservation keeps the relative speed nearly the same",
+                  "text": "Departure direction relative to the planet's own motion determines whether the vector addition boosts or reduces solar-frame speed",
                   "is_correct": true
                 },
                 {
-                  "text": "The spacecraft's engines are firing constantly throughout the encounter",
+                  "text": "A gravity assist actually always produces the exact same speed change, regardless of approach geometry",
                   "is_correct": false
                 },
                 {
-                  "text": "This is a measurement error, and one of the two facts must be false",
+                  "text": "This scenario has no genuine connection to vector addition or orbital mechanics",
                   "is_correct": false
                 },
                 {
-                  "text": "Direction and magnitude can never both be described by a single vector",
+                  "text": "Only the planet's mass, not its velocity direction, determines the outcome of a flyby",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Vector cross products (used to find a vector perpendicular to two given vectors) have a direct application in spacecraft operations for:",

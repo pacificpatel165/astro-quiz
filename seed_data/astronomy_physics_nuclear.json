@@ -382,28 +382,29 @@
               ]
             },
             {
-              "question_text": "In the fusion reaction converting hydrogen into helium, which of the following best describes where the released energy primarily comes from?",
+              "question_text": "Beyond hydrogen-to-helium fusion, a star can eventually fuse helium into heavier elements like carbon, once its core hydrogen supply is exhausted. Why does this next fusion stage require an even higher core temperature than hydrogen fusion did?",
               "difficulty": "hard",
-              "hint_text": "Focus specifically on what physical quantity is being converted into energy.",
-              "explanation_text": "The energy comes from the conversion of a small amount of mass (the difference between the mass of the starting hydrogen nuclei and the resulting helium nucleus) directly into energy, exactly as described by E=mc² - not from any chemical reaction or external energy source.",
+              "hint_text": "Think about how helium nuclei carry more positive charge than hydrogen nuclei, requiring even more energy to overcome their mutual electric repulsion.",
+              "explanation_text": "Helium nuclei carry twice the positive charge of a single hydrogen nucleus (proton), producing a stronger mutual electric repulsion that must be overcome before the strong nuclear force can take over - this requires pushing the nuclei together with even greater energy, meaning an even higher core temperature than hydrogen fusion needed.",
               "options": [
                 {
-                  "text": "The conversion of a small amount of mass directly into energy (E=mc²)",
+                  "text": "Helium's greater positive charge produces stronger mutual repulsion, requiring higher temperature to overcome",
                   "is_correct": true
                 },
                 {
-                  "text": "A chemical reaction between hydrogen and oxygen",
+                  "text": "Helium fusion actually requires a lower temperature than hydrogen fusion did",
                   "is_correct": false
                 },
                 {
-                  "text": "Energy absorbed from sunlight reflecting back into the Sun's core",
+                  "text": "This temperature requirement has no genuine connection to nuclear charge or repulsion",
                   "is_correct": false
                 },
                 {
-                  "text": "Friction between hydrogen atoms colliding at low speed",
+                  "text": "Stars actually never progress beyond fusing hydrogen into helium",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Which best distinguishes nuclear fusion (as in the Sun) from nuclear fission (as in most nuclear power plants on Earth)?",

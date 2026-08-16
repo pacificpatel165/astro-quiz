@@ -142,28 +142,29 @@
               ]
             },
             {
-              "question_text": "Why is it technically inaccurate to call the MMRTG a 'battery' in the chemistry sense?",
-              "difficulty": "medium",
-              "hint_text": "Think about the defining feature of a true battery, and whether the MMRTG has that feature.",
-              "explanation_text": "A true battery generates power through chemical (redox) reactions at its electrodes - the MMRTG involves no chemical reaction at all, generating power instead through a purely physical, thermoelectric process.",
+              "question_text": "Why might NASA specifically choose plutonium-238, rather than a more common radioactive isotope, as the fuel for Perseverance's MMRTG?",
+              "difficulty": "hard",
+              "hint_text": "Think about the specific combination of decay properties - long enough half-life for a multi-year mission, but still producing substantial, usable heat - that makes this isotope well-suited for this purpose.",
+              "explanation_text": "Plutonium-238 has a decay profile well-suited to this specific purpose - a half-life long enough to provide reliable power throughout a multi-year mission, while still decaying quickly enough to release substantial, continuously usable heat, along with primarily emitting alpha radiation that's more easily shielded than other radiation types.",
               "options": [
                 {
-                  "text": "It involves no chemical reaction at all, unlike a true battery",
+                  "text": "Its decay profile balances a long enough half-life for the mission with generating substantial, usable heat",
                   "is_correct": true
                 },
                 {
-                  "text": "It is actually smaller than any conventional battery",
+                  "text": "Plutonium-238 was actually chosen arbitrarily, with no genuine scientific reasoning behind it",
                   "is_correct": false
                 },
                 {
-                  "text": "It produces far too little power to be called a battery",
+                  "text": "This isotope was chosen because it is the single most common isotope in the universe",
                   "is_correct": false
                 },
                 {
-                  "text": "There is actually no meaningful technical distinction at all",
+                  "text": "This selection has no established scientific or engineering basis",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Perseverance's rechargeable lithium-ion batteries are best described as:",

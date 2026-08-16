@@ -262,28 +262,29 @@
               ]
             },
             {
-              "question_text": "Which best explains why gold is far rarer on Earth than iron?",
+              "question_text": "Uranium, one of the heaviest naturally occurring elements, is radioactive and slowly decays over billions of years. Why does this decay actually make uranium a useful tool for dating the age of ancient rocks, tying directly back to its origin story?",
               "difficulty": "hard",
-              "hint_text": "Think about how common the process that makes each element actually is.",
-              "explanation_text": "Iron forms through ordinary stellar fusion, a routine process happening inside countless massive stars throughout galactic history. Gold requires much rarer, more extreme events - supernovae and neutron star mergers - so far less of it has ever been produced and scattered through the universe.",
+              "hint_text": "Think about how uranium's known, steady decay rate lets scientists work backward from how much has decayed to calculate how long ago that original uranium (forged in a supernova or merger) was incorporated into the rock.",
+              "explanation_text": "Because uranium decays at a known, steady, predictable rate, scientists can measure how much of an original amount has decayed into other elements within a rock sample, then work backward to calculate how long ago that rock formed - directly connecting uranium's violent cosmic origin (forged in a supernova or neutron star merger) to a practical, present-day scientific tool for dating geological history.",
               "options": [
                 {
-                  "text": "Gold requires much rarer, more violent formation events than iron",
+                  "text": "Uranium's known, steady decay rate lets scientists calculate a rock's age by measuring how much has decayed",
                   "is_correct": true
                 },
                 {
-                  "text": "Gold atoms are physically larger and don't fit in rock",
+                  "text": "Uranium's radioactivity actually has no genuine connection to dating rocks or geological history",
                   "is_correct": false
                 },
                 {
-                  "text": "Gold was never actually formed in stars",
+                  "text": "Uranium actually does not decay at any predictable or measurable rate",
                   "is_correct": false
                 },
                 {
-                  "text": "Iron is radioactive and gold is not",
+                  "text": "This dating method has no established scientific basis",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Carl Sagan's famous phrase 'we are made of star stuff' refers to the fact that:",

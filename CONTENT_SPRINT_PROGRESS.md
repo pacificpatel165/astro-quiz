@@ -17,22 +17,11 @@ Already built, before this sprint began (not counted against any day below):
 
 ---
 
-## 🔧 STANDING FOLLOW-UP ACTIONS (pending — content sprint itself is done, these are separate)
+## 🔧 STANDING FOLLOW-UP ACTIONS — now tracked in `AUDIT_PROGRESS.md`
 
-### 1. Duplicate-question audit (all 75 topics)
-A recurring pattern surfaced from around Day 9 onward: a mid-list question (usually testing the topic's single deepest insight) ends up semantically duplicating the `is_challenge` question at the end of the same topic — same core insight, just reworded. This was caught and fixed live in every topic from Day 9 through Day 12, but topics from **Day 1–8 were built before this check became a habit and have NOT been swept for this issue**.
-- **Action:** Re-open each of the 75 seed JSON files, compare every question against its own topic's `challenge_question_text`/`is_challenge` question for semantic (not just exact-string) overlap, and replace any duplicate with a genuinely distinct question.
-- **Priority order:** Day 1–8 topics first (48 topics, never checked); Day 9–12 topics (27 topics) as a lower-priority re-verification pass, since these were already caught once.
-- **Also worth checking while in there:** malformed options (missing `is_correct` key) — this was caught and fixed programmatically a few times in Day 12 topics specifically; worth a quick `is_correct` presence/count validation sweep across all 75 files as part of the same pass.
+The duplicate-question audit and reference-quality refactor described here have been merged into a single combined pass, scoped to **all 107 files in `seed_data/`** (the 75 non-astronomy sprint topics plus the 32 pre-existing astronomy topics, which turned out to have the same duplicate-question issue despite already having solid references). Batched into 11 groups of ~10 files each, one combined pass per file so nothing gets revisited.
 
-### 2. Reference quality refactor (all 75 topics)
-Per the reference-quality standards established mid-sprint:
-- Replace the bogus `ncert.nic.in/textbook.php` portal link (used as a placeholder NCERT citation in early topics) with the actual direct chapter PDF where one can be found — e.g. the pattern discovered for Magnetism and Matter (`ncert.nic.in/textbook/pdf/leph105.pdf`). Later topics still mostly used the portal link too, since finding the exact per-chapter PDF wasn't consistently prioritized — worth applying broadly now.
-- Verify all reference URLs are still live and pointing to the correct content (dead/moved links).
-- Check for genuine source diversity — some early topics leaned on the same 3–4 rotating sites (LibreTexts, Vedantu, BYJU'S) more than ideal; diversify where a topic's reference list looks repetitive across the full 75.
-- Target: 4+ well-researched, genuinely distinct references per topic by the end of this pass.
-
-**Neither of these blocks the content from being usable now** — both are quality-polish passes on top of a functionally complete 75/75 library. Tackle whenever convenient; no dependency on picking up in any particular order relative to each other.
+**See `AUDIT_PROGRESS.md` in the project root for the live checklist and progress count.** To resume: open this project and say "let's do Audit Batch N."
 
 ---
 

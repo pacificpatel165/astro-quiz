@@ -382,28 +382,29 @@
               ]
             },
             {
-              "question_text": "Before the 2022 direct image of Sagittarius A*, astronomers were already highly confident it was a supermassive black hole. Their confidence was based primarily on:",
+              "question_text": "A black hole's mass can theoretically range from just a few times the Sun's mass up to billions of times the Sun's mass. Why is there no theoretical upper limit on how massive a black hole can eventually become?",
               "difficulty": "hard",
-              "hint_text": "This work, based on tracking individual stars, later won a Nobel Prize.",
-              "explanation_text": "For years, astronomers tracked individual stars orbiting an apparently empty point at the galactic center at extremely high speeds. Applying orbital mechanics to those observed orbits revealed that an enormous, invisible mass had to be concentrated there - work that won the 2020 Nobel Prize in Physics, well before any direct image existed.",
+              "hint_text": "Think about how a black hole can continue growing indefinitely simply by consuming more matter or merging with other black holes, with no known physical mechanism that would ever halt this process.",
+              "explanation_text": "Unlike a star, which is limited by the fuel it can fuse before dying, a black hole can continue growing indefinitely by consuming surrounding matter or merging with other black holes - there's no known physical mechanism that would ever cap this growth, which is exactly why supermassive black holes can reach billions of solar masses over cosmic timescales.",
               "options": [
                 {
-                  "text": "Observing stars orbiting an invisible point at extremely high speeds",
+                  "text": "A black hole can grow indefinitely by consuming matter or merging with others, with no known mechanism to cap this growth",
                   "is_correct": true
                 },
                 {
-                  "text": "A blurry photograph taken decades earlier",
+                  "text": "Black holes actually cannot grow larger once they initially form",
                   "is_correct": false
                 },
                 {
-                  "text": "Pure theoretical speculation, with no supporting observations at all",
+                  "text": "This mass range has no established physical or astronomical explanation",
                   "is_correct": false
                 },
                 {
-                  "text": "Direct radio contact with the black hole itself",
+                  "text": "There is actually a strict, well-established upper mass limit for all black holes",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "A star's core collapses after a supernova, ending up more massive than the neutron star limit (~3 solar masses). Based on what you've learned in Life Cycle of Stars, what must this core become?",

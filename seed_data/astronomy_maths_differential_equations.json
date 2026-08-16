@@ -190,28 +190,29 @@
               ]
             },
             {
-              "question_text": "Newton's key achievement, compared to Kepler's original discovery, was that Newton:",
+              "question_text": "Why did it take Kepler many years of painstaking, manual data analysis to arrive at his three laws, while Newton's approach, once gravitation was correctly formulated, could in principle derive the same laws through calculation alone?",
               "difficulty": "medium",
-              "hint_text": "Think about the difference between describing a pattern and explaining why it must occur.",
-              "explanation_text": "Newton showed that Kepler's laws weren't just an accurate empirical pattern, but a necessary, provable mathematical consequence of a single deeper physical law (gravitation) - transforming a description into an explanation.",
+              "hint_text": "Think about the fundamentally different starting points and methods of these two approaches - fitting patterns to raw observational data, versus deriving consequences from an established underlying equation.",
+              "explanation_text": "Kepler had to painstakingly search for hidden patterns directly within raw, imperfect observational data, with no theoretical guide for what shape to expect - an inherently slow, trial-and-error process; Newton's method instead started from an already-established physical law and used established mathematical techniques to derive its necessary consequences, a fundamentally faster and more direct route once the underlying equation itself was correctly identified.",
               "options": [
                 {
-                  "text": "Showed the laws were a necessary mathematical consequence of gravitation itself",
+                  "text": "Kepler searched for hidden patterns in raw data with no guide; Newton derived consequences from an established equation",
                   "is_correct": true
                 },
                 {
-                  "text": "Simply repeated Kepler's original observations with no new insight",
+                  "text": "Kepler's method was actually faster overall than Newton's mathematical approach",
                   "is_correct": false
                 },
                 {
-                  "text": "Proved that Kepler's laws were actually incorrect",
+                  "text": "This difference in approach has no genuine mathematical or historical basis",
                   "is_correct": false
                 },
                 {
-                  "text": "Discovered the laws independently before Kepler did",
+                  "text": "Both approaches actually required an identical amount of time and effort",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Modern spacecraft trajectory design relies on:",

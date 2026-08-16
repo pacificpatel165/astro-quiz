@@ -262,17 +262,30 @@
               ]
             },
             {
-              "question_text": "A student calculates that choosing 3 books from a shelf of 5 to place in a specific order (1st, 2nd, 3rd position) gives the same answer as choosing 3 books to form an unordered stack. What is wrong with this reasoning?",
+              "question_text": "A committee of 3 people is being chosen from a group of 5 candidates. Without calculating anything, explain why the number of possible committees is smaller than the number of possible ways to assign 3 specific roles (President, Secretary, Treasurer) to 3 of those same 5 candidates.",
               "difficulty": "hard",
-              "hint_text": "Think about whether these two scenarios actually treat order the same way.",
-              "explanation_text": "This reasoning is incorrect - placing books in specific ordered positions is a permutation problem (5P3 = 60), while forming an unordered stack is a combination problem (5C3 = 10). These give different answers precisely because one scenario cares about order and the other does not.",
+              "hint_text": "Think about how assigning distinct roles cares about which specific person gets which role, while a committee simply groups people together with no internal distinction.",
+              "explanation_text": "Assigning distinct roles cares about order (who gets which specific role), while choosing a committee does not - so the same group of 3 people corresponds to multiple different possible role-assignments (specifically 3! = 6 of them), but only ever counts as one single committee.",
               "options": [
-                {"text": "The two scenarios treat order differently and should use different formulas, giving different answers", "is_correct": true},
-                {"text": "The reasoning is actually completely correct in this case", "is_correct": false},
-                {"text": "Permutations and combinations always give identical answers regardless of context", "is_correct": false},
-                {"text": "Neither scenario can actually be solved using permutations or combinations", "is_correct": false}
+                {
+                  "text": "Role assignment cares about order (multiple role-orderings per group), while a committee does not, collapsing all of them into one",
+                  "is_correct": true
+                },
+                {
+                  "text": "The number of possible committees is actually always larger than the number of role assignments",
+                  "is_correct": false
+                },
+                {
+                  "text": "These two scenarios would actually always produce exactly the same count",
+                  "is_correct": false
+                },
+                {
+                  "text": "This difference has no established mathematical explanation",
+                  "is_correct": false
+                }
               ],
-              "question_type": "tricky"
+              "question_type": "tricky",
+              "is_challenge": true
             },
             {
               "question_text": "The relationship between permutations and combinations for the same n and r is given by:",
@@ -335,8 +348,7 @@
                 {"text": "PIN length actually has no effect on the total number of combinations", "is_correct": false},
                 {"text": "This effect only applies to letters, not to numeric digits", "is_correct": false}
               ],
-              "question_type": "tricky",
-              "is_challenge": true
+              "question_type": "tricky"
             }
           ]
         }

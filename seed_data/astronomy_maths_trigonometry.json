@@ -346,8 +346,7 @@
                   "text": "Divide the angle by the speed of light",
                   "is_correct": false
                 }
-              ],
-              "is_challenge": true
+              ]
             },
             {
               "question_text": "Which of these best summarizes why trigonometry (not just algebra) is essential to the parallax distance method?",
@@ -372,6 +371,32 @@
                   "is_correct": false
                 }
               ]
+            },
+            {
+              "question_text": "Suppose one nearby star has a measured parallax angle exactly twice as large as another star's. Without doing any calculation - which star is closer to Earth?",
+              "difficulty": "medium",
+              "hint_text": "Recall the inverse relationship between distance and parallax angle: d = 1/p.",
+              "explanation_text": "The star with the larger parallax angle is closer. Nearby objects show a larger apparent shift than distant objects - just like a nearby tree appears to move more than distant mountains when you change your position. Since distance and parallax angle are inversely related (d = 1/p), a bigger angle always means a smaller distance, with no calculation needed to know which star wins that comparison.",
+              "options": [
+                {
+                  "text": "The star with the larger (twice-as-large) parallax angle is closer",
+                  "is_correct": true
+                },
+                {
+                  "text": "The star with the smaller parallax angle is closer",
+                  "is_correct": false
+                },
+                {
+                  "text": "Both stars must be at exactly the same distance",
+                  "is_correct": false
+                },
+                {
+                  "text": "This cannot be determined without knowing the exact angle values",
+                  "is_correct": false
+                }
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
             }
           ],
           "motivation_text": "Have you ever wondered how astronomers know Sirius is about 8.6 light-years away, when nobody has ever traveled there? The answer begins with the same right-triangle trigonometry you already use in Class 11 - sine, cosine, tangent - just applied to the biggest triangle imaginable, with one side stretching across Earth's entire orbit. This method, called stellar parallax, has been used by astronomers for more than 180 years.",

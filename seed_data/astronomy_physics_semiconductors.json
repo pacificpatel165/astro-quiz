@@ -167,28 +167,29 @@
               ]
             },
             {
-              "question_text": "Why doesn't a plain piece of metal produce a useful electric current when sunlight strikes it, the way a solar cell does?",
+              "question_text": "Why might mission engineers deliberately choose to angle or 'tilt' a spacecraft's solar arrays toward the Sun, rather than leaving them in a fixed orientation?",
               "difficulty": "hard",
-              "hint_text": "Think about what's missing that would organize the motion of any freed electrons.",
-              "explanation_text": "Without an internal electric field like the one created by a p-n junction, any electrons freed by light simply move randomly and effectively cancel out, producing no net useful directed current.",
+              "hint_text": "Think about how a solar cell's power output depends on the angle at which sunlight strikes its surface, being greatest when light hits it directly, head-on.",
+              "explanation_text": "A solar cell's power output is greatest when sunlight strikes its surface directly, head-on (perpendicular to the panel) - actively tilting the array to track the Sun's position maximizes this direct exposure throughout the spacecraft's orbit, rather than accepting the reduced output that comes from sunlight striking the panel at an angle.",
               "options": [
                 {
-                  "text": "It lacks an internal electric field to organize electron motion into a directed current",
+                  "text": "Tilting maximizes direct, perpendicular sunlight exposure, which produces the greatest power output",
                   "is_correct": true
                 },
                 {
-                  "text": "Metal is completely incapable of absorbing any light at all",
+                  "text": "The angle of sunlight actually has no effect on a solar cell's power output at all",
                   "is_correct": false
                 },
                 {
-                  "text": "Metal already generates electricity constantly, with or without light",
+                  "text": "This tilting is purely a structural design choice, unrelated to power generation",
                   "is_correct": false
                 },
                 {
-                  "text": "This is simply untrue - metal produces identical current to a solar cell",
+                  "text": "Solar arrays are actually never angled or tilted on any real spacecraft",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Compared to solar panels on Earth's surface, spacecraft solar cells generally benefit from:",

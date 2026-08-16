@@ -310,28 +310,29 @@
               ]
             },
             {
-              "question_text": "Why does a telescope's aperture (mirror or lens diameter) matter more to astronomers than its magnification number?",
+              "question_text": "Why might astronomers deliberately combine data from an infrared telescope like Webb with data from an X-ray telescope observing the exact same object, rather than relying on just one telescope alone?",
               "difficulty": "hard",
-              "hint_text": "Think about what happens if you try to magnify an image built from too little collected light.",
-              "explanation_text": "Magnifying an image built from too little collected light simply produces a larger, blurrier, fainter image - it cannot add detail or reveal objects that weren't bright enough to be captured in the first place. Aperture, not magnification, fundamentally limits what a telescope can actually detect.",
+              "hint_text": "Think about how different wavelength ranges reveal genuinely different physical processes happening within the same object, like cool dust versus superheated gas.",
+              "explanation_text": "Different wavelength ranges reveal genuinely different physical processes happening within the same object - infrared light might reveal cool dust and newborn stars, while X-rays reveal superheated gas or violent energetic events - combining both gives a far more complete physical picture than either telescope could provide alone.",
               "options": [
                 {
-                  "text": "Magnification cannot reveal detail that wasn't captured due to insufficient light-gathering",
+                  "text": "Different wavelengths reveal genuinely different physical processes, giving a more complete picture combined",
                   "is_correct": true
                 },
                 {
-                  "text": "Magnification and aperture are always exactly proportional to each other",
+                  "text": "Combining data from different telescopes actually provides no genuine additional scientific value",
                   "is_correct": false
                 },
                 {
-                  "text": "Aperture size has no real effect on telescope performance",
+                  "text": "Infrared and X-ray telescopes actually always detect the exact same physical phenomena",
                   "is_correct": false
                 },
                 {
-                  "text": "Higher magnification always automatically means a larger aperture",
+                  "text": "This practice has no established basis in real observational astronomy",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "James Webb's 18 mirror segments each have their own individual actuators. The primary purpose of these actuators is to:",
@@ -382,52 +383,54 @@
               ]
             },
             {
-              "question_text": "A student argues that a telescope with higher magnification will always be 'better' than one with a larger mirror but lower magnification. What is the most accurate response?",
+              "question_text": "Why might ground-based telescopes need adaptive optics - rapidly deformable mirrors that counteract atmospheric turbulence - while space telescopes like Webb and Hubble don't require this technology at all?",
               "difficulty": "hard",
-              "hint_text": "Think about which property actually determines whether faint, distant objects can be detected at all.",
-              "explanation_text": "This is incorrect - light-gathering power (aperture), not magnification, determines whether a faint object can be detected at all. A telescope with a larger mirror but modest magnification can reveal objects a smaller, higher-magnification telescope simply cannot see, no matter how much it zooms in on empty darkness.",
+              "hint_text": "Think about how Earth's atmosphere itself distorts incoming starlight before it even reaches a ground-based telescope's mirror, a problem space telescopes simply don't encounter.",
+              "explanation_text": "Earth's atmosphere continuously distorts incoming starlight through turbulent air currents, blurring images before they even reach a ground-based telescope's mirror - adaptive optics rapidly counteracts this distortion in real time. Space telescopes orbit above the atmosphere entirely, so their incoming light is never distorted this way in the first place, making adaptive optics unnecessary for them.",
               "options": [
                 {
-                  "text": "Incorrect - aperture (light-gathering power), not magnification, determines what can be detected",
+                  "text": "Earth's atmosphere distorts starlight before it reaches ground telescopes; space telescopes orbit above this distortion entirely",
                   "is_correct": true
                 },
                 {
-                  "text": "Correct - magnification alone always determines a telescope's overall quality",
+                  "text": "Adaptive optics actually has no genuine connection to atmospheric conditions of any kind",
                   "is_correct": false
                 },
                 {
-                  "text": "Correct, but only for telescopes observing in visible light",
+                  "text": "Space telescopes actually also require adaptive optics, identical to ground-based telescopes",
                   "is_correct": false
                 },
                 {
-                  "text": "Neither magnification nor aperture matters for telescope performance",
+                  "text": "This distinction has no established basis in real telescope engineering",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
-              "question_text": "Two telescopes have the exact same magnification, but Telescope A has a much larger mirror than Telescope B. Which telescope will reveal fainter, more distant objects?",
+              "question_text": "Two ground-based observatories at different altitudes both have identical mirror sizes, but the higher-altitude observatory consistently produces sharper images. Why might altitude alone make a real difference here?",
               "difficulty": "medium",
-              "hint_text": "Apply the core light-gathering-power principle directly to this comparison.",
-              "explanation_text": "Telescope A, with the larger mirror, will reveal fainter objects - its greater light-gathering power lets it detect objects too dim for Telescope B to capture at all, regardless of their identical magnification settings.",
+              "hint_text": "Think about how a higher altitude means less atmosphere for incoming starlight to pass through, reducing the blurring and distortion caused by turbulent air.",
+              "explanation_text": "A higher-altitude observatory has less atmosphere above it for incoming starlight to travel through, reducing the amount of atmospheric turbulence and distortion the light encounters before reaching the mirror - this is exactly why major observatories are often built on remote mountaintops, despite the added logistical difficulty.",
               "options": [
                 {
-                  "text": "Telescope A (larger mirror)",
+                  "text": "Less atmosphere above a higher-altitude site means less turbulence and distortion for incoming starlight",
                   "is_correct": true
                 },
                 {
-                  "text": "Telescope B (smaller mirror)",
+                  "text": "Altitude actually has no genuine effect on image quality for ground-based telescopes",
                   "is_correct": false
                 },
                 {
-                  "text": "Both will reveal exactly the same objects",
+                  "text": "This consideration has no established basis in real observatory site selection",
                   "is_correct": false
                 },
                 {
-                  "text": "Magnification alone determines this, not mirror size",
+                  "text": "Higher altitude actually always produces blurrier, not sharper, images",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "application"
             },
             {
               "question_text": "Two telescopes have identical magnification, but Telescope A's mirror is much larger than Telescope B's. Why doesn't magnification alone determine which telescope performs better?",

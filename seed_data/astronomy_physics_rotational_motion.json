@@ -238,28 +238,29 @@
               ]
             },
             {
-              "question_text": "Why do nearly all planets in the solar system orbit the Sun in roughly the same flat plane?",
-              "difficulty": "medium",
-              "hint_text": "Think about what shape the material they formed from was already in.",
-              "explanation_text": "All planets formed from material within the same flattened, spinning protoplanetary disk - which itself flattened due to conservation of angular momentum as the original gas cloud collapsed. This shared origin explains the shared orbital plane.",
+              "question_text": "Comets from the distant Oort Cloud can approach the Sun from almost any random direction and angle, unlike the planets. Why might this difference in orbital orientation suggest a genuinely different formation history for these comets?",
+              "difficulty": "hard",
+              "hint_text": "Think about how the planets' shared flat orbital plane specifically reflects their shared origin within one co-rotating disk, while randomly-angled orbits would suggest no such shared disk origin.",
+              "explanation_text": "The planets' shared flat orbital plane specifically reflects their common origin within one flattened, co-rotating protoplanetary disk - Oort Cloud comets arriving from essentially random angles, by contrast, suggests they were never confined to that same flat disk, consistent with an origin scattered outward into a roughly spherical distribution rather than remaining within the disk itself.",
               "options": [
                 {
-                  "text": "They formed from the same flattened protoplanetary disk",
+                  "text": "Randomly-angled orbits suggest these objects were never confined to the same flat, co-rotating disk as the planets",
                   "is_correct": true
                 },
                 {
-                  "text": "The Sun's gravity only exists in one plane",
+                  "text": "This difference in orbital orientation actually has no genuine connection to formation history",
                   "is_correct": false
                 },
                 {
-                  "text": "It is a complete coincidence",
+                  "text": "Oort Cloud comets actually orbit in exactly the same flat plane as the planets",
                   "is_correct": false
                 },
                 {
-                  "text": "Planets always naturally align regardless of formation history",
+                  "text": "This observation has no established scientific or astronomical explanation",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "When a massive star's core collapses into a neutron star, its rotation rate:",

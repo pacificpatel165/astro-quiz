@@ -238,28 +238,29 @@
               ]
             },
             {
-              "question_text": "A severe geomagnetic storm caused auroras to be visible as far south as Texas in November 2023. This event demonstrates that:",
-              "difficulty": "medium",
-              "hint_text": "Think about what a stronger-than-normal solar disturbance does to the usual aurora pattern.",
-              "explanation_text": "This demonstrates that the aurora's visible range directly depends on the intensity of incoming solar activity - a severe geomagnetic storm can push the effect much farther from the poles than the normal range.",
+              "question_text": "Auroras are occasionally accompanied by a faint, crackling sound reported by some observers on the ground, even though the aurora itself occurs roughly 100 km up in the atmosphere. Why is this sound genuinely puzzling to researchers?",
+              "difficulty": "hard",
+              "hint_text": "Think about how sound would take a very noticeable amount of time to travel from 100 km up, yet observers often report hearing it in sync with what they see.",
+              "explanation_text": "Sound traveling from 100 km up would take several minutes to reach the ground, yet observers often report hearing the crackling sounds in sync with the visual aurora - this timing mismatch is genuinely puzzling, and researchers still debate whether the sound is instead generated much closer to the ground, by a separate mechanism entirely.",
               "options": [
                 {
-                  "text": "The aurora's range directly depends on the intensity of solar activity",
+                  "text": "Sound from 100 km up would take minutes to arrive, yet reports describe it in sync with the visible aurora",
                   "is_correct": true
                 },
                 {
-                  "text": "Auroras are actually unrelated to solar activity entirely",
+                  "text": "This phenomenon has actually never been reported by any observer in history",
                   "is_correct": false
                 },
                 {
-                  "text": "This event had no connection to Earth's magnetic field at all",
+                  "text": "Sound and light actually always travel at exactly the same speed through air",
                   "is_correct": false
                 },
                 {
-                  "text": "Auroras always appear at random locations regardless of conditions",
+                  "text": "This puzzle has no genuine connection to the physics of sound or auroras",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Astronauts aboard the International Space Station can photograph auroras from directly above. Compared to a ground-based view, this vantage point typically shows the aurora as:",

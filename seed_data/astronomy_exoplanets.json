@@ -382,28 +382,29 @@
               ]
             },
             {
-              "question_text": "TESS detects a star dimming on a perfectly regular schedule, but the dip is far deeper than any reasonable planet could cause, alongside a shift in the star's apparent temperature. What does this combination most likely indicate?",
+              "question_text": "A star's radial velocity measurements show a wobble that repeats every few days, but the wobble's magnitude is far larger than any planet's gravity could plausibly cause. What might this suggest instead of a genuine planet?",
               "difficulty": "hard",
-              "hint_text": "Think about what else, besides a planet, could periodically block a significant fraction of a star's light.",
-              "explanation_text": "A dip this deep, combined with a temperature signature change, is a classic sign of an eclipsing binary star system rather than a genuine planet - a second star is periodically passing in front of the first, blocking far more light than any planet could.",
+              "hint_text": "Think about what other astronomical object, more massive than a planet, could tug a star into a much larger wobble.",
+              "explanation_text": "A wobble this large more likely indicates the star has a companion star (a binary system) rather than a planet - a second star has vastly more mass than any planet, and would produce a correspondingly much larger gravitational tug and wobble in the primary star's motion.",
               "options": [
                 {
-                  "text": "It is likely an eclipsing binary star system, not a planet",
+                  "text": "It more likely indicates a companion star (binary system) rather than a planet",
                   "is_correct": true
                 },
                 {
-                  "text": "It confirms an unusually large, confirmed exoplanet",
+                  "text": "This finding confirms an unusually massive, record-breaking exoplanet",
                   "is_correct": false
                 },
                 {
-                  "text": "It indicates a fault in the telescope with no astronomical explanation",
+                  "text": "This result indicates a fault in the telescope with no astronomical explanation",
                   "is_correct": false
                 },
                 {
-                  "text": "It is definitive proof of life on the transiting object",
+                  "text": "A wobble of any size always indicates a genuine planet, with no other possible cause",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "tricky"
             },
             {
               "question_text": "Which best explains why real exoplanet detections always require careful follow-up observations before being confirmed, rather than accepting the first candidate signal?",

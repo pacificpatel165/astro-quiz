@@ -262,28 +262,29 @@
               ]
             },
             {
-              "question_text": "Why was Artemis II deliberately designed as a flyby mission rather than attempting an immediate Moon landing, unlike Apollo 11 in 1969?",
-              "difficulty": "hard",
-              "hint_text": "Think about the different priorities and pace driving the Apollo era versus the modern Artemis program.",
-              "explanation_text": "Artemis follows a staged, methodical approach, validating each new piece of hardware (SLS, Orion) individually and safely before attempting a landing - a different philosophy from Apollo's Cold War-driven urgency, which accepted higher risk to achieve a landing quickly.",
+              "question_text": "Why might NASA specifically choose to name its lunar return program 'Artemis' - the twin sister of Apollo in Greek mythology - rather than simply continuing to use the 'Apollo' name for this new effort?",
+              "difficulty": "medium",
+              "hint_text": "Think about how a related but distinct mythological name could symbolically signal both a genuine continuity with the earlier program and a deliberately new, distinct chapter.",
+              "explanation_text": "Choosing Artemis - Apollo's twin sister in Greek mythology - lets the program symbolically connect to the legacy and legitimacy of the original Moon-landing effort, while still signaling a genuinely new, distinct chapter with its own goals (including, notably, the stated aim of landing the first woman on the Moon), rather than presenting itself as a mere continuation of the exact same program.",
               "options": [
                 {
-                  "text": "Artemis follows a staged approach, validating hardware safely before attempting a landing",
+                  "text": "The related but distinct name symbolically connects to Apollo's legacy while signaling a genuinely new chapter",
                   "is_correct": true
                 },
                 {
-                  "text": "NASA currently lacks the technological capability to land on the Moon at all",
+                  "text": "This naming choice was actually entirely arbitrary, with no symbolic reasoning involved",
                   "is_correct": false
                 },
                 {
-                  "text": "There was no meaningful difference in approach between the two missions",
+                  "text": "Artemis and Apollo are actually unrelated names with no connection in Greek mythology",
                   "is_correct": false
                 },
                 {
-                  "text": "Landing on the Moon is now considered scientifically unnecessary",
+                  "text": "This program is actually officially still named 'Apollo,' not 'Artemis'",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "The approximately 12-year gap between Sputnik 1 (1957) and Apollo 11's Moon landing (1969) is notable because it demonstrates:",

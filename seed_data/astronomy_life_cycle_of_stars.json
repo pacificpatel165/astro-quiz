@@ -166,28 +166,29 @@
               ]
             },
             {
-              "question_text": "Compared to low-mass stars like the Sun, very massive stars have main-sequence lifespans that are:",
+              "question_text": "Why do astronomers describe the calcium in your bones and the iron in your blood as having originated inside long-dead stars?",
               "difficulty": "medium",
-              "hint_text": "This is a common misconception - bigger doesn't mean longer-lasting here.",
-              "explanation_text": "Massive stars burn through their fuel far faster than low-mass stars, due to their much stronger gravity and hotter cores. A star many times the Sun's mass may live only a few million years, while the Sun lives roughly 10 billion years.",
+              "hint_text": "Think about how elements heavier than hydrogen and helium are actually created, and how they eventually spread throughout the galaxy.",
+              "explanation_text": "Elements heavier than hydrogen and helium are forged through nuclear fusion inside stars, and massive elements up through iron are built up in the cores of dying massive stars - when those stars explode as supernovae, this material is scattered into space, eventually becoming part of new stars, planets, and living things, including the atoms in our own bodies.",
               "options": [
                 {
-                  "text": "Much shorter",
+                  "text": "Heavier elements are forged by stellar fusion and scattered into space when massive stars explode as supernovae",
                   "is_correct": true
                 },
                 {
-                  "text": "Much longer",
+                  "text": "This claim is actually a common misconception with no genuine scientific basis",
                   "is_correct": false
                 },
                 {
-                  "text": "Exactly the same",
+                  "text": "All elements, including calcium and iron, have existed unchanged since the universe's very beginning",
                   "is_correct": false
                 },
                 {
-                  "text": "Massive stars never reach the main sequence",
+                  "text": "These elements actually formed only on Earth itself, with no connection to stars",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "When a Sun-like star exhausts the hydrogen in its core, it:",

@@ -406,28 +406,29 @@
               ]
             },
             {
-              "question_text": "Two distant galaxies are observed: Galaxy A shows a small redshift, Galaxy B shows a much larger redshift. Which galaxy is farther away?",
-              "difficulty": "medium",
-              "hint_text": "Apply Hubble's Law directly to the relationship between redshift and distance.",
-              "explanation_text": "Galaxy B, with the larger redshift, is farther away. By Hubble's Law, larger redshift corresponds to greater recession velocity, which corresponds to greater distance.",
+              "question_text": "A star's spectrum shows both a small, steady overall redshift AND a tiny, rhythmically oscillating shift that repeats every few days. What two separate pieces of information does this combination reveal?",
+              "difficulty": "hard",
+              "hint_text": "Think about how a steady shift and a periodically repeating shift could arise from two genuinely different physical causes happening at once.",
+              "explanation_text": "The small, steady overall redshift indicates the star's general motion away from Earth, while the tiny, rhythmically repeating oscillation superimposed on top of it indicates the star is being gravitationally tugged back and forth by an orbiting companion, such as a planet - exactly the radial velocity method used to detect exoplanets.",
               "options": [
                 {
-                  "text": "Galaxy B (larger redshift)",
+                  "text": "The steady shift reveals the star's overall motion; the repeating oscillation reveals an orbiting companion, like a planet",
                   "is_correct": true
                 },
                 {
-                  "text": "Galaxy A (smaller redshift)",
+                  "text": "This combination of shifts has no genuine astronomical or physical explanation",
                   "is_correct": false
                 },
                 {
-                  "text": "They must be exactly the same distance away",
+                  "text": "Both shifts must actually come from exactly the same underlying physical cause",
                   "is_correct": false
                 },
                 {
-                  "text": "Redshift alone cannot indicate relative distance at all",
+                  "text": "A repeating, oscillating shift is actually impossible to detect using spectroscopy",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Two distant galaxies are observed: Galaxy A shows a small redshift; Galaxy B shows a much larger redshift. Based only on Hubble's Law, how confident can you be that Galaxy B is farther away?",

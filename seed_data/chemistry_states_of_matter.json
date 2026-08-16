@@ -174,17 +174,29 @@
               "question_type": "application"
             },
             {
-              "question_text": "Aerosol cans carry warning labels against being left in hot cars or thrown into fires because:",
+              "question_text": "A can of whipped cream (a pressurized aerosol) feels noticeably lighter after most of its contents have been dispensed, yet shaking it still reveals a sloshing liquid inside. What does this suggest about how the can actually operates?",
               "difficulty": "medium",
-              "hint_text": "Think about what happens to a fixed-volume, sealed container's internal pressure as temperature rises.",
-              "explanation_text": "Since the can is a sealed, fixed-volume container, heating it raises the internal gas pressure sharply (a consequence closely related to Charles's Law), potentially exceeding the can's structural strength and causing it to rupture or explode.",
+              "hint_text": "Think about how a pressurized propellant gas, dissolved in the remaining liquid, is what actually pushes the product out, rather than the product being pushed out by simple gravity or squeezing alone.",
+              "explanation_text": "The can relies on a pressurized propellant gas dissolved in the liquid product - this internal gas pressure, not gravity or manual squeezing, is what actually forces the remaining liquid contents out through the nozzle each time it's used, which is exactly why the can continues to dispense product effectively until the internal pressure eventually runs too low.",
               "options": [
-                {"text": "Heating a sealed, fixed-volume can raises internal pressure enough to risk rupture", "is_correct": true},
-                {"text": "Aerosol cans are actually unaffected by temperature changes", "is_correct": false},
-                {"text": "The warning exists purely as a legal formality with no physical basis", "is_correct": false},
-                {"text": "Heat causes the gas inside to disappear entirely", "is_correct": false}
+                {
+                  "text": "A pressurized propellant gas dissolved in the liquid is what actually forces the contents out, not gravity or squeezing",
+                  "is_correct": true
+                },
+                {
+                  "text": "Aerosol cans actually contain no pressurized gas of any kind",
+                  "is_correct": false
+                },
+                {
+                  "text": "This mechanism has no genuine connection to gas laws or pressure",
+                  "is_correct": false
+                },
+                {
+                  "text": "The can's contents are dispensed purely by the user manually squeezing the entire can",
+                  "is_correct": false
+                }
               ],
-              "question_type": "application"
+              "question_type": "fun_fact"
             },
             {
               "question_text": "A fixed volume of gas is heated in a sealed, rigid container (volume constant). What happens to its pressure?",

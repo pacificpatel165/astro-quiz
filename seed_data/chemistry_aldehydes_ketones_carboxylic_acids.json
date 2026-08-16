@@ -481,29 +481,29 @@
               ]
             },
             {
-              "question_text": "A student claims 'since carboxylic acids and aldehydes both contain a carbonyl group, they must behave identically toward nucleophiles, since the reactive group is the same.' What's wrong with this claim?",
+              "question_text": "Why might a food chemist deliberately use the distinctive, sharp smell of butanoic acid (found in rancid butter) as a practical indicator of fat spoilage, without needing a full laboratory test?",
               "difficulty": "medium",
-              "hint_text": "Think about whether sharing the same core functional group guarantees identical reactivity, given the carboxylic acid's adjacent -OH group's resonance effect.",
-              "explanation_text": "This claim is incorrect - despite sharing the carbonyl group, carboxylic acids strongly resist nucleophilic addition due to their adjacent -OH group's resonance donation, which reduces the carbonyl carbon's electrophilicity - a genuinely significant reactivity difference, not identical behavior.",
+              "hint_text": "Think about how the breakdown of fats releases free carboxylic acids, which then produce a detectable, characteristic smell well before other spoilage signs appear.",
+              "explanation_text": "As fats break down (hydrolyze) during spoilage, they release free carboxylic acids like butanoic acid, which have a distinctive, easily detectable smell - this sensory cue can serve as a quick, practical early-warning sign of spoilage, often noticeable before other visible signs of decay appear.",
               "options": [
                 {
-                  "text": "The adjacent -OH group's resonance donation makes carboxylic acids resist nucleophilic addition, unlike aldehydes",
+                  "text": "Fat breakdown releases free carboxylic acids with a distinctive smell, serving as an early, practical spoilage indicator",
                   "is_correct": true
                 },
                 {
-                  "text": "This claim is completely accurate, and these compounds truly behave identically",
+                  "text": "This smell actually has no genuine connection to fat spoilage or carboxylic acid chemistry",
                   "is_correct": false
                 },
                 {
-                  "text": "Carboxylic acids and aldehydes actually share no functional group similarity at all",
+                  "text": "Butanoic acid is actually completely odorless, contrary to what's described",
                   "is_correct": false
                 },
                 {
-                  "text": "Aldehydes are actually less reactive toward nucleophiles than carboxylic acids",
+                  "text": "This application has no established basis in real food chemistry",
                   "is_correct": false
                 }
               ],
-              "question_type": "tricky"
+              "question_type": "application"
             },
             {
               "question_text": "Why does a carboxylic acid, unlike an aldehyde or ketone, generally NOT react with Grignard reagents in the same simple, single-addition way?",

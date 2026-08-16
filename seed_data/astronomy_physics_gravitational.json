@@ -129,28 +129,29 @@
               ]
             },
             {
-              "question_text": "According to the orbital velocity formula v = √(GM/r), what happens to a satellite's orbital speed as its orbital radius increases?",
-              "difficulty": "medium",
-              "hint_text": "r is in the denominator, under a square root.",
-              "explanation_text": "As r increases, v decreases (since v is inversely proportional to √r). This is why satellites in low orbits (like the ISS) move very fast (~7.7 km/s) while satellites in much higher geostationary orbits move slower (~3.1 km/s), even though geostationary satellites take 24 hours to complete an orbit because their path is so much longer.",
+              "question_text": "Why did Newton's law of gravitation, despite successfully explaining planetary orbits for over two centuries, eventually need to be refined by Einstein's general relativity?",
+              "difficulty": "hard",
+              "hint_text": "Think about a specific, small but persistent discrepancy in Mercury's orbit that Newton's gravity alone couldn't fully account for.",
+              "explanation_text": "Newton's gravity couldn't fully explain a small, persistent anomaly in the precession (gradual shifting) of Mercury's orbit - Einstein's general relativity, treating gravity as a curvature of spacetime rather than a simple force, correctly predicted this exact discrepancy, revealing Newton's theory as an extremely accurate approximation rather than the complete, final picture.",
               "options": [
                 {
-                  "text": "Orbital speed decreases",
+                  "text": "Newton's gravity couldn't fully explain a small anomaly in Mercury's orbital precession, which general relativity correctly predicted",
                   "is_correct": true
                 },
                 {
-                  "text": "Orbital speed increases",
+                  "text": "Newton's law of gravitation actually required no refinement or correction of any kind",
                   "is_correct": false
                 },
                 {
-                  "text": "Orbital speed stays exactly constant",
+                  "text": "This historical refinement has no established scientific or observational basis",
                   "is_correct": false
                 },
                 {
-                  "text": "Orbital speed becomes zero",
+                  "text": "Einstein's general relativity actually contradicts and replaces Newton's gravity entirely, with no relationship between them",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "What is the formula for escape velocity from a planet's surface (mass M, radius R)?",
@@ -345,28 +346,30 @@
               ]
             },
             {
-              "question_text": "What is the formula for gravitational potential energy (U) between two masses m and M separated by distance r?",
+              "question_text": "A satellite is moved from a lower orbit to a much higher orbit around Earth. Without doing any calculation, does its orbital speed increase or decrease?",
               "difficulty": "medium",
-              "hint_text": "It's negative, and inversely proportional to r (not r²) - this is different from the force formula.",
-              "explanation_text": "U = -GMm/r. It's negative because gravity is an attractive force, and by convention, potential energy is taken to be zero at infinite separation - so it must be negative at any finite distance, becoming less negative (increasing) as the objects move farther apart, until it reaches zero at infinity.",
+              "hint_text": "Recall that orbital velocity v = √(GM/r), with r in the denominator under a square root.",
+              "explanation_text": "Its orbital speed decreases. From v = √(GM/r), orbital speed is inversely related to orbital radius - as r gets larger, v gets smaller. This is why low-orbit satellites like the ISS (~7.66 km/s) move much faster than geostationary satellites (~3.1 km/s), even though the geostationary satellite's path is far longer.",
               "options": [
                 {
-                  "text": "U = -GMm/r",
+                  "text": "Its orbital speed decreases",
                   "is_correct": true
                 },
                 {
-                  "text": "U = GMm/r²",
+                  "text": "Its orbital speed increases",
                   "is_correct": false
                 },
                 {
-                  "text": "U = GMm/r",
+                  "text": "Its orbital speed stays exactly the same, regardless of orbital radius",
                   "is_correct": false
                 },
                 {
-                  "text": "U = -GMm/r²",
+                  "text": "Orbital radius has no established mathematical relationship to orbital speed",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "tricky",
+              "is_challenge": true
             }
           ],
           "motivation_text": "Every time you use Google Maps, you're relying on GPS satellites - and every one of those satellites has to be placed at exactly the right height, moving at exactly the right speed, using the exact same gravitation formulas you're learning in Class 11 Physics. The same F = Gm1m2/r2 that explains why an apple falls also explains why the Moon doesn't fall into Earth, why the ISS never runs out of fuel just staying up there, and how engineers calculate the precise orbit for every satellite ever launched.",

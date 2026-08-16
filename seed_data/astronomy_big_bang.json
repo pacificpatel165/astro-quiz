@@ -214,28 +214,29 @@
               ]
             },
             {
-              "question_text": "Why is the convergence of three independent lines of evidence considered stronger support for the Big Bang than any single piece of evidence alone?",
+              "question_text": "Why can't astronomers simply build a more powerful telescope to see light from before the cosmic microwave background was released, the way better telescopes let us see fainter, more distant galaxies?",
               "difficulty": "hard",
-              "hint_text": "Think about the likelihood of multiple independent methods, each with different potential errors, agreeing purely by coincidence.",
-              "explanation_text": "Independent methods, each subject to entirely different potential sources of error, are extremely unlikely to all agree by coincidence - their convergence provides much stronger confirmation than any single measurement could offer alone.",
+              "hint_text": "Think about whether this is a limitation of telescope technology, or a fundamental physical barrier in how light itself behaved before that point.",
+              "explanation_text": "This isn't a limitation of telescope technology at all - before the cosmic microwave background was released, light physically could not travel in straight, unimpeded paths, since it was constantly scattered by charged particles; no amount of telescope sensitivity can recover light that was never able to travel freely from that era in the first place.",
               "options": [
                 {
-                  "text": "Independent methods with different potential errors are unlikely to all agree by coincidence",
+                  "text": "It's a fundamental physical barrier, not a technology limit - light couldn't travel freely before that point at all",
                   "is_correct": true
                 },
                 {
-                  "text": "More evidence is always automatically better, with no deeper reasoning involved",
+                  "text": "This is purely a matter of building a sufficiently powerful telescope, with no fundamental physical barrier",
                   "is_correct": false
                 },
                 {
-                  "text": "This convergence is actually just a coincidence with no scientific significance",
+                  "text": "Telescopes actually already can and do observe light from before the cosmic microwave background",
                   "is_correct": false
                 },
                 {
-                  "text": "Only one of the three lines of evidence is actually considered reliable",
+                  "text": "This distinction has no established physical or observational basis",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "The Planck space telescope's primary contribution to Big Bang cosmology was:",

@@ -358,28 +358,29 @@
               ]
             },
             {
-              "question_text": "Before relying on a specific fact from this topic for something important, what is the most responsible thing to do?",
+              "question_text": "Why might a science journalist writing about Saturn's moon count specifically cite the source and date of their figure, rather than just stating a number as if it were a permanently fixed fact?",
               "difficulty": "medium",
-              "hint_text": "Think about what piece of information on this topic tells you how trustworthy it currently is.",
-              "explanation_text": "Check this topic's stated 'last updated' date, and if it's been a while, verify the specific fact against a current, authoritative source like NASA's own news pages - exactly the same due diligence you'd apply to any other time-sensitive information.",
+              "hint_text": "Think about how citing a source and date gives readers exactly the information they'd need to judge whether the number might already be outdated by the time they read it.",
+              "explanation_text": "Citing the specific source and date gives readers exactly the information they'd need to judge whether the number might already be outdated by the time they read it - since Saturn's confirmed moon count is a live, still-climbing figure, presenting it without this context would misleadingly suggest a false sense of permanence.",
               "options": [
                 {
-                  "text": "Check the 'last updated' date and verify against a current source if it's old",
+                  "text": "Citing source and date lets readers judge whether a fast-changing figure might already be outdated",
                   "is_correct": true
                 },
                 {
-                  "text": "Assume it is permanently accurate, exactly like the other topics on this platform",
+                  "text": "This journalistic practice actually has no genuine connection to how current a figure is",
                   "is_correct": false
                 },
                 {
-                  "text": "Ignore the content entirely, since current affairs can never be trusted at all",
+                  "text": "Saturn's moon count is actually a permanently fixed number that never changes",
                   "is_correct": false
                 },
                 {
-                  "text": "Only trust it if it matches something you already believed beforehand",
+                  "text": "This practice has no established basis in responsible science journalism",
                   "is_correct": false
                 }
-              ]
+              ],
+              "question_type": "fun_fact"
             },
             {
               "question_text": "Artemis II is described as a critical step toward Artemis III. What is Artemis III specifically planned to achieve?",
